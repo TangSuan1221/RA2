@@ -1,4 +1,4 @@
-import {design,b,c,e,ring,legs} from './designs.mjs';
+import {design,b,c,e,ring,legs,part} from './designs.mjs';
 import {forms} from './forms.mjs';
 const make=design;
 make('pump-a','可装载泵 A','任务',[.56,.49,.45],()=>portable('red',1));
@@ -29,9 +29,9 @@ make('manifold','分水器','水带与维修',[.34,.19,.25],()=>{c('body','red',
 make('vise','台钳','水带与维修',[.31,.19,.17],()=>{c('base','iron',0,.11,0,.72,.22,.97);b('body','blue',0,.42,0,.87,.46,.47);for(const x of [-.25,.25])b('jaw','iron',x,.83,0,.23,.34,.91);c('handle','steel',.46,.45,0,.05,.79,.06)},'bench');
 make('hanging-rail','临时挂衣架','洗消',[1.12,1.53,.50],()=>{for(const x of [-.46,.46]){b('foot','steel',x,.035,0,.08,.07,1);c('post','steel',x,.5,0,.031,.95,.07)}c('rail','steel',0,.97,0,.96,.029,.06,'x')});
 make('stove','四眼灶台','厨房',[.76,.90,.72],()=>{forms.appliance('steel');for(const x of [-.24,.24])for(const z of [-.24,.24])ring('burner','black',x,1.01,z,.33,.025,.34,'y')});
-make('mug','马克杯','厨房',[.126,.102,.095],()=>{c('cup','white',-.105,.49,0,.76,.98,1);c('inside','oak',-.105,.985,0,.66,.015,.87);ring('handle','white',.275,.52,0,.44,.59,.12)},'counter');
-make('bowl','碗','厨房',[.16,.078,.16],()=>{e('bowl','white',0,.50,0,1,.98,1);c('interior','cloth',0,.76,0,.93,.06,.93)},'counter');
-make('toilet','坐便器','卫浴',[.41,.77,.71],()=>{b('tank','white',0,.75,-.33,.91,.5,.32);e('bowl','white',0,.46,.11,1,.48,.78);ring('seat','white',0,.63,.11,.93,.1,.73,'y');e('pedestal','white',0,.20,.0,.62,.4,.59)});
+make('mug','马克杯','厨房',[.126,.102,.095],()=>{part('open-mug-wall','container-cup','ceramic',-.105,.49,0,.76,.98,1);ring('handle','ceramic',.275,.52,0,.44,.59,.12)},'counter');
+make('bowl','碗','厨房',[.16,.078,.16],()=>{e('bowl','ceramic',0,.50,0,1,.98,1);c('interior','cloth',0,.76,0,.93,.06,.93)},'counter');
+make('toilet','坐便器','卫浴',[.41,.77,.71],()=>{b('tank','ceramic',0,.75,-.33,.91,.5,.32);e('bowl','ceramic',0,.46,.11,1,.48,.78);ring('seat','ceramic',0,.63,.11,.93,.1,.73,'y');e('pedestal','ceramic',0,.20,.0,.62,.4,.59)});
 make('safety-bar','无障碍扶手','卫浴',[.64,.08,.10],()=>{c('bar','steel',0,.5,.28,.94,.48,.36,'x');for(const x of [-.45,.45])c('base','steel',x,.5,-.08,.074,.86,.78,'z')},'wall');
 make('floor-lamp','落地灯','起居与宿舍',[.39,1.53,.39],()=>{c('foot','iron',0,.02,0,.76,.04,.76);c('stem','iron',0,.42,0,.06,.8,.06);c('shade','cloth',0,.89,0,1,.22,1)});
 make('uniform-hanger','制服衣架','起居与宿舍',[.43,.24,.024],()=>{b('left','oak',-.23,.46,0,.52,.12,.73,.35);b('right','oak',.23,.46,0,.52,.12,.73,-.35);b('cross','oak',0,.25,0,.9,.08,.66);ring('hook','steel',0,.84,0,.12,.30,.34)},'shelf');
@@ -43,15 +43,44 @@ for(const [id,label,m,w,h,d] of [['drywall-shard','断板','white',.44,.04,.31],
 }
 for(const [id,label,m] of [['engine','消防车','red'],['ambulance','救护车','white']]){
  make(id,label,'车厅',id==='engine'?[2.54,3.28,8.2]:[2.41,2.91,6.6],()=>{
- b('chassis','iron',0,.23,0,.83,.18,.91);b('body',m,0,.60,-.12,.95,.63,.70);b('cab',m,0,.56,.335,.94,.63,.30);
+ b('chassis','iron',0,.23,0,.68,.14,.91);
+ b('body-roof',m,0,.903,-.12,.95,.025,.70);b('rear-bulkhead',m,0,.59,-.46,.95,.62,.022);
+ b('compartment-floor','iron',0,.36,-.12,.92,.035,.68);
+ b('cab',m,0,.56,.335,.94,.63,.30);
+ for(const x of [-.445,.445])b('cab-door-seam','iron',x,.47,.218,.012,.28,.004);
+ for(const x of [-.34,.34])b('windshield-gasket','rubber',x,.725,.494,.018,.25,.024);
+ b('windshield-header','rubber',0,.849,.494,.88,.013,.021);
+ b('windshield-sill','rubber',0,.602,.494,.88,.013,.021);
+ for(const x of [-.22,.22])b('wiper','black',x,.642,.506,.24,.009,.004,.12);
  b('windshield','glass',0,.725,.49,.86,.245,.014);for(const x of [-.49,.49]){
- b('cab-glass','glass',x,.722,.33,.014,.23,.22);b('mirror','black',x*1.09,.70,.417,.067,.10,.04);
+ b('window-recess','rubber',x*.989,.722,.33,.018,.25,.24);
+ b('cab-glass','glass',x,.722,.33,.014,.23,.22);
+ b('side-window-stile',m,x*1.007,.725,.216,.022,.25,.012);
+ b('side-window-stile',m,x*1.007,.725,.447,.022,.25,.012);
+ b('door-handle','steel',x*1.014,.54,.245,.013,.014,.045);b('mirror','black',x*1.09,.70,.417,.067,.10,.04);
  b('running-board','steel',x,.26,.31,.085,.055,.32);
- for(const z of [-.32,.28]){c('tyre','rubber',x*.93,.16,z,.13,.32,.125,'x');c('rim','steel',x*1.045,.16,z,.025,.17,.07,'x')}
- for(let i=0;i<3;i++){let z=-.34+i*.20;b('locker','steel',x,.62,z,.029,.42,.173);b('pull','iron',x*1.04,.45,z,.013,.026,.056);}
+ for(const z of [-.32,.28]){
+  c('tyre','rubber',x*.93,.16,z,.13,.32,.125,'x');c('rim','steel',x*1.045,.16,z,.025,.17,.07,'x');
+  c('hub','iron',x*1.077,.16,z,.012,.074,.030,'x');
+  for(let k=0;k<8;k++){const a=k*Math.PI/4;c('lug','steel',x*1.091,.16+.056*Math.sin(a),z+.022*Math.cos(a),.007,.012,.005,'x');}
+  // Raised crown and independent mudflaps leave visible wheel clearance.
+  b('fender-crown',m,x,.345,z,.10,.035,.18);
+  for(const side of [-1,1])b('mudflap','rubber',x,.185,z+side*.091,.083,.24,.012);
+ }
+
+ for(let i=0;i<3;i++){let z=-.34+i*.20;
+ b('locker-recess','iron',x*.97,.62,z,.020,.44,.181);
+ b('locker','steel',x,.62,z,.029,.42,.173);
+ for(let rib=0;rib<15;rib++)b('shutter-rib','steel',x*1.035,.427+rib*.0275,z,.006,.004,.166);
+ b('pull','iron',x*1.04,.45,z,.013,.026,.056);}
  b('reflective','amber',x,.365,-.1,.031,.035,.69);}
  b('bumper','steel',0,.25,.495,1,.11,.027);b('grille','iron',0,.48,.494,.51,.18,.027);
  for(const x of [-.37,.37])b('headlight','white',x,.5,.5,.14,.10,.029);
- b('lightbar','red',0,.90,.33,.68,.055,.06);if(id==='engine'){for(const x of [-.25,.25])b('ladder-rail','steel',x,.94,-.1,.024,.04,.68);for(let i=0;i<16;i++)b('rung','steel',0,.94,-.42+i*.041,.51,.026,.012)}
+ b('lightbar-base','iron',0,.886,.33,.72,.016,.067);
+ for(const x of [-.24,.24])b('lightbar','red',x,.917,.33,.22,.049,.06);
+ b('lightbar-centre','white',0,.917,.33,.22,.049,.06);
+ for(const x of [-.44,.44]){b('rear-marker','red',x,.62,-.477,.055,.08,.012);b('rear-step','steel',x,.265,-.478,.16,.025,.055);}
+ for(let i=0;i<8;i++)b('grille-slat','steel',-.23+i*.066,.48,.51,.012,.16,.005);
+if(id==='engine'){for(const x of [-.25,.25])b('ladder-rail','steel',x,.94,-.1,.024,.04,.68);for(let i=0;i<16;i++)b('rung','steel',0,.94,-.42+i*.041,.51,.026,.012)}
  });
 }

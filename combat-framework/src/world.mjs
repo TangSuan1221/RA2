@@ -60,15 +60,27 @@ export class World {
         }
         clip=request.aim?'TPS_LongGun_'+gait:'Unv_Rifle_'+gait;
       }
-      const duration=this.animationClips.get(clip).duration;
+      // +local X is the character's left. Imported cycles keep facing forward.
+      if(moving && request.lookDriven && this.animationClips.has('EightWay_fwd')){
+        const x=a.vel[0], z=a.vel[2];
+        const side=x*Math.cos(a.yaw)-z*Math.sin(a.yaw), front=x*Math.sin(a.yaw)+z*Math.cos(a.yaw);
+        const sectors=['fwd','fwd_l','l','bwd_l','bwd','bwd_r','r','fwd_r'];
+        const sector=(Math.round(Math.atan2(side,front)/(Math.PI/4))+8)%8;
+        if(sector!==0 || !request.sprint){clip='EightWay_'+sectors[sector];nominal=CC.SPD_WALK;}
+      }
+      const metadata=this.animationClips.get(clip), duration=metadata.duration;
+      if(clip.startsWith('EightWay_')){
+        const first=metadata.rootPath[0],end=metadata.rootPath.at(-1);
+        nominal=Math.max(.1,Math.hypot(end[0]-first[0],end[2]-first[2])*(a.modelScale??1)/duration);
+      }
       const last=a.selectedMotion;
       let time=0;
       if(last && a.motionSelectedStep===this.step-1 && last.flatGround){
         if(last.clip===clip)time=last.time;
         else if(last.clip!=='Idle_Loop' && moving)time=last.time/this.animationClips.get(last.clip).duration*duration;
       }
-      const rate=moving?Math.max(.35,Math.min(1.12,speed/nominal)):1;
-      const reverse=request.backpedal && !(a.weapon && request.aim);
+      const rate=moving?Math.max(.35,Math.min(clip.startsWith('EightWay_')?3:1.12,speed/nominal)):1;
+      const reverse=request.backpedal && !clip.startsWith('EightWay_') && !(a.weapon && request.aim);
       time=(time+(reverse?-1:1)*dt*rate+duration)%duration;
       a.selectedMotion={clip,time,frame:null,flatGround:true};
       a.clip=clip;a.clipTime=time;a.motionSelectedStep=this.step;
@@ -137,7 +149,7 @@ export class World {
       if(s<p.staggerUntil){p.postureAction=null;p.posture='crouch';p.busyUntil=s;}
       else {const action=p.postureAction;p.vel=[0,0,0];if(s<p.hitstopUntil)return;action.elapsed=Math.min(2.5,action.elapsed+dt*(p.rateFor?.(action.enter?'Crouch_To_Prone':'@proneExit')??2));p.clip='Crouch_To_Prone';p.clipTime=action.enter?1.5+action.elapsed:4-action.elapsed;motor(p,{x:0,z:0,scale:0},dt,this.obstacles);if(action.elapsed>=2.5){p.postureAction=null;p.busyUntil=s;p.state='idle';p.posture=action.enter?'prone':fits(p.pos,p.radius,CC.STAND_H,this.obstacles)?'stand':'crouch';if(action.enter){p.height=CFG.proneHeight;p.heightTransition=null;}}return;}
     }
-    p.aim=!!i.aim;p.aimPitch=i.pitch??0;
+    p.aim=!!i.aim;p.aimPitch=i.pitch??0;p.aimYaw=i.yaw??p.yaw;
     updateTraversalCandidate(p,this.obstacles,s,Math.hypot(i.x||0,i.z||0)>.1||!!this.buffer.peek('execute',s));
     p.executionHint=p.posture==='crouch'&&this.enemies.some(e=>executionEligibility(p,e,this.executionContext()).stealth);
     if(i.commands?.includes('execute')){let target=null,attempt={ok:false,reason:'no_target'};const candidates=this.enemies.filter(e=>e.hp>0).sort((a,b)=>distance(p,a)-distance(p,b)||(a.id<b.id?-1:1));for(const candidate of candidates){const context=this.executionContext();const timing=context.pairedDuration&&this.executionTiming?.(pairIds(p.executionTool)[0],context.pairedDuration);if(timing)context.pairedDuration=timing.duration;const result=beginExecutionPair(p,candidate,context,CFG.executionSteps*DT);if(result.ok&&result.pair.stealth&&timing)result.pair.sampleTime=timing.sample;if(result.ok){target=candidate;attempt=result;break;}if(attempt.reason==='no_target')attempt=result;}
@@ -219,7 +231,7 @@ export class World {
     const reloadDuration=a.state==='reload'?this.animationClips?.get(a.clip)?.duration:0;
     a.clipTime+=reloadDuration?dt*reloadDuration/((a.busyUntil-a.reloadStart)*DT):dt;
     a.upperTime=(a.upperTime??0)+dt;
-    if(s>=(a.upperUntil??0)){a.upperClip=a.aim?(a.weapon?'TPS_LongGun_Aim_Center':'Pistol_Aim_Neutral'):null;a.upperTime=0;}
+    if(s>=(a.upperUntil??0)){a.upperClip=a.aim?(a.weapon?'TPS_LongGun_Aim_Center':'Pistol_Aim_Neutral'):(a.weapon&&a.clip.startsWith('EightWay_')?'TPS_LongGun_Aim_Center':null);a.upperTime=0;}
     if(a.execLock)return;
     if(s<a.stunUntil){a.attack=null;if(a.state!=='stun'){a.state='stun';a.clip='Hit_Head';a.clipTime=0;}return;}
     if(a.knockback){moveCapsule(a,a.knockback.map(v=>v*dt),this.obstacles,0);a.knockback=a.knockback.map(v=>v*Math.exp(-12*dt));}

@@ -1,0 +1,24 @@
+{
+  "mode": "read-only-current-layout",
+  "rooms": 13,
+  "instances": 374,
+  "uniqueAssets": 180,
+  "layoutSha256": "b4bb625115b9df3181134211c49f8bda82ab4f2e22f1076848ed16b679329133",
+  "savedSha256": "a5c8bfec0170a67c3742a0948243790e8aa371dc7d0dcd6d35d3f5fe297a33c4",
+  "modelManifestSha256": "7b5deafef39822c4cc5a3aa905076ea633e3c1ccce6dff875e19d9686b5b8079",
+  "roomCounts": {
+    "workshop": 51,
+    "garage": 29,
+    "storage": 35,
+    "gear": 25,
+    "decon": 30,
+    "passage": 3,
+    "kitchen": 45,
+    "lounge": 33,
+    "dorm": 24,
+    "bath": 20,
+    "meeting": 31,
+    "watch": 22,
+    "foyer": 26
+  }
+}

@@ -1,5 +1,6 @@
 import {CAM,CC} from '../core/constants.mjs';
 import {trace} from '../character/collision.mjs';
+import {AutoShoulder,autoShoulderDefaults,shoulderClearance} from './auto-shoulder.mjs';
 import {createSpringArmState,solveSpringArm,fovFor,stepFov,fovTransition} from './springarm.mjs';
 
 export const executionCameraDefaults={angle:55,distance:2.05,height:1.45,hold:.45,duration:.85,curve:"smootherstep"};
@@ -16,6 +17,10 @@ export function vaultFollow(seconds,hold){
 
 /** Camera dynamics run on the same fixed clock as movement; render interpolates. */
 export class CameraRig {
+  autoShoulder=new AutoShoulder();
+  cameraSettings=autoShoulderDefaults;
+  get selectedShoulder(){return this.autoShoulder.side;}
+  swapShoulder(){return this.autoShoulder.manual(-this.selectedShoulder,this.cameraSettings);}
   followPosition(actor,dt){
     const vault=actor.traversal?.type==='vault'?actor.traversal:null;
     if(vault && vault!==this.vault){
@@ -41,10 +46,16 @@ export class CameraRig {
     this.executionBlend=actor.execLock?blend:(this.executionBlend??0)*Math.exp(-dt/.2);
     yaw+=this.executionBlend*Math.atan2(Math.sin(actor.yaw+settings.angle*Math.PI/180-yaw),Math.cos(actor.yaw+settings.angle*Math.PI/180-yaw));
 
-    this.shoulder+=(-(aim?.31*Math.min(1.4,Math.max(.65,aspect/(16/9))):CAM.SHOULDER_X)*shoulder-this.shoulder)*(1-Math.exp(-dt/.12));
     const [x,y,z]=this.followPosition(actor,dt);
     const aimHeight=actor.weapon==='sniper'?-.135:actor.weapon==='rifle'?-.075:.045;
     let center=[x,y+Math.max(.85,(CAM.PIVOT_H+(aim?aimHeight:0))*actor.height/CC.STAND_H),z];center[1]+=(y+settings.height-center[1])*this.executionBlend;
+    const width=aim?.31*Math.min(1.4,Math.max(.65,aspect/(16/9))):CAM.SHOULDER_X;
+    const direction=[Math.sin(yaw)*Math.cos(pitch),Math.sin(pitch),Math.cos(yaw)*Math.cos(pitch)],right=[Math.cos(yaw),0,-Math.sin(yaw)];
+    const auto=this.cameraSettings,scores={};
+    if(aim&&auto.autoShoulder&&!actor.execLock)for(const candidate of [-1,1])scores[candidate]=shoulderClearance(center,direction,right,-width*candidate,.76,obstacles,auto.shoulderProbe,CAM.PROBE_R);
+    shoulder=this.autoShoulder.update(shoulder,aim&&!actor.execLock,scores,auto,dt);
+    this.shoulder+=(-width*shoulder-this.shoulder)*(1-Math.exp(-dt*auto.shoulderResponse));
+    actor.aimShoulder=Math.max(-1,Math.min(1,-this.shoulder/width));actor.aimSettings=auto;
     let side=[Math.cos(yaw)*Math.sign(this.shoulder),0,-Math.sin(yaw)*Math.sign(this.shoulder)],distance=trace(center,side,Math.abs(this.shoulder),obstacles,CAM.PROBE_R).distance,pivot=center.map((v,i)=>v+side[i]*Math.max(0,distance-.005)),dir=[Math.sin(yaw)*Math.cos(pitch),Math.sin(pitch),Math.cos(yaw)*Math.cos(pitch)];
     // Preserve the requested rear-facing azimuth. Nearby scenery fades instead of forcing an orbit.
     const desiredLength=this.executionBlend>.001?CAM.ARM_LEN+(settings.distance-CAM.ARM_LEN)*this.executionBlend:aim?.76:this.anchor?(actor.vaultCamera?.distance ?? CAM.ARM_LEN):CAM.ARM_LEN,minimumDistance=aim?.62:Math.min(1.7,desiredLength);

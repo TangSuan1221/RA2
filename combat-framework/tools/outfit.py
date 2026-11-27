@@ -35,7 +35,7 @@ garment('Combat_Field_Boots',['foot','ball'],(.055,.035,.02),.012)
 for obj in scene.objects:obj.select_set(False)
 target.select_set(True)
 for obj in target.children_recursive:
-    if obj.type=='MESH':obj.select_set(True)
+    if obj.type=='MESH' and not obj.name.startswith(('Combat_Hair', 'Eyebrows')):obj.select_set(True)
 for track in target.animation_data.nla_tracks:track.mute=False
 bpy.ops.export_scene.gltf(filepath=str(BASE/'public/assets/combat/character-female.glb'),export_format='GLB',use_selection=True,use_active_scene=True,export_animation_mode='NLA_TRACKS',export_frame_range=False,export_force_sampling=True)
 for track in target.animation_data.nla_tracks:track.mute=True

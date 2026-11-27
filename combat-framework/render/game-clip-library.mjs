@@ -8,10 +8,10 @@ async function resource(path,type){
   return response[type]();
 }
 export async function gameClips(){
-  const [runtime,longGun,rifle]=await Promise.all(['runtime-animations','tps-longgun','unv-rifle'].map(id=>resource(id+'.json','json')));
+  const [runtime,longGun,rifle,eightWay]=await Promise.all(['runtime-animations','tps-longgun','unv-rifle','eight-way'].map(id=>resource(id+'.json','json')));
   const executions=Object.entries(toolNames).flatMap(([tool,label])=>
     pairIds(tool).map((id,i)=>({id,label:label+'处决 · '+(i===0?'玩家':'哨兵')+' · '+id})));
-  return [...runtime.clips,...longGun,...rifle,{id:diveId},...executions];
+  return [...runtime.clips,...longGun,...rifle,...eightWay,{id:diveId},...executions];
 }
 export async function loadGameClip(id,bones){
   if(id===diveId){

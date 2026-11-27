@@ -6,6 +6,8 @@ export const palette = {
   glass:'#94babb', tile:'#cac9bb', brick:'#966a54', gray:'#99968c', amber:'#dfad44',
   black:'#282e30', paper:'#e1d7b9', green:'#748576', skin:'#aa8168'
 };
+for(const color of ['blue','black','white','green','gray','olive','red','amber'])palette['fabric-'+color]=palette[color];
+palette.ceramic='#d8d5c9';palette['plastic-white']=palette.white;
 let parts;
 export function design(id,label,group,size,recipe,host='floor'){
   parts=[];recipe();designs.push({id,label,group,size,host,parts});
@@ -22,11 +24,18 @@ export function legs(top=1,mat='iron'){
  for(const x of sides)for(const z of sides)b('leg',mat,x,top/2,z,.055,top,.065);
 }
 export function shelves(n=4,m='steel'){
- legs();for(let i=0;i<n;i++)b('shelf',m,0,.05+.9*i/(n-1),0,1,.04,1);
+ legs();for(let i=0;i<n;i++){const y=.05+.9*i/(n-1);b('shelf',m,0,y,0,1,.026,1);b('folded-front',m,0,y-.018,.477,1,.035,.026);}
+ for(const x of [-.43,.43])for(let i=0;i<9;i++)b('upright-slot','black',x,.08+i*.10,.436,.018,.026,.006);
+ b('rear-brace','iron',0,.50,-.44,.035,.99,.018,.62);b('rear-brace','iron',0,.50,-.44,.035,.99,.018,-.62);
 }
 export function cabinet(m='olive',n=3){
- b('case',m,0,.5,0,1,1,.92);
- for(let i=0;i<n;i++){let y=(i+.5)/n;b('front',m,0,y,.474,.96,.94/n,.045);b('pull','steel',0,y+.12/n,.515,.24,.035,.05);}
+ // Folded shell with real cavity: independent cheeks, rear, top and plinth.
+ for(const x of [-.483,.483])b('case-side',m,x,.5,-.014,.034,1,.92);
+ b('case-rear',m,0,.5,-.457,.932,1,.026);
+ for(const y of [.024,.976])b('case-end',m,0,y,-.014,.932,.048,.92);
+ for(const x of [-.43,.43])b('plinth-foot','iron',x,.02,.31,.09,.04,.18);
+ for(let i=0;i<n;i++){let y=(i+.5)/n;b('drawer-pan',m,0,y-.36/n,0,.90,.025,.84);b('front',m,0,y,.474,.928,.90/n,.045);b('pull','steel',0,y+.12/n,.515,.24,.035,.05);
+ for(const x of [-.39,.39])c('rivet','steel',x,y+.34/n,.503,.014,.014,.012,'z');}
 }
 function wheels(){for(const x of [-.445,.445])for(const z of [-.33,.33]){
  c('wheel','rubber',x,.145,z,.11,.29,.29,'x');c('hub','steel',x*1.11,.145,z,.025,.135,.135,'x');

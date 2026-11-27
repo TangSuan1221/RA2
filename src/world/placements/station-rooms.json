@@ -10,7 +10,8 @@
         -3.75
       ],
       "usage": "试泵台朝向车厅入口；手工具收在侧台，跨房门的维护通道保持连续。",
-      "source": "BD"
+      "source": "BD",
+      "aftermathNotes": "保留主通路和现有门口；损坏、受潮、遗留物按房间用途分簇。新增尺寸为本关美术设计值，通行与三视图验收独立记录。"
     },
     {
       "id": "garage",
@@ -22,7 +23,8 @@
         10.5
       ],
       "usage": "两车朝南，水带推车停在东侧地面带；墙边收纳给车身周围留出作业面。",
-      "source": "BC"
+      "source": "BC",
+      "aftermathNotes": "保留主通路和现有门口；损坏、受潮、遗留物按房间用途分簇。新增尺寸为本关美术设计值，通行与三视图验收独立记录。"
     },
     {
       "id": "storage",
@@ -34,7 +36,8 @@
         -6.25
       ],
       "usage": "靠北放深架，南侧为周转与急救补给，员工从东门取用。",
-      "source": "AC"
+      "source": "AC",
+      "aftermathNotes": "保留主通路和现有门口；损坏、受潮、遗留物按房间用途分簇。新增尺寸为本关美术设计值，通行与三视图验收独立记录。"
     },
     {
       "id": "gear",
@@ -46,7 +49,8 @@
         0.75
       ],
       "usage": "出勤柜沿西墙连续排列，长凳居中偏南；装备取用后可直接转入员工通道。",
-      "source": "BC"
+      "source": "BC",
+      "aftermathNotes": "保留主通路和现有门口；损坏、受潮、遗留物按房间用途分簇。新增尺寸为本关美术设计值，通行与三视图验收独立记录。"
     },
     {
       "id": "decon",
@@ -58,7 +62,8 @@
         10.5
       ],
       "usage": "车厅侧接收污装，洗脱、烘干和沥水依次布置；东侧两个门口预留转身空间。",
-      "source": "AD"
+      "source": "AD",
+      "aftermathNotes": "保留主通路和现有门口；损坏、受潮、遗留物按房间用途分簇。新增尺寸为本关美术设计值，通行与三视图验收独立记录。"
     },
     {
       "id": "passage",
@@ -70,7 +75,8 @@
         10.5
       ],
       "usage": "贯通南北的 2.5 米带状空间只安装薄型墙件；各房门前留空。",
-      "source": "A"
+      "source": "A",
+      "aftermathNotes": "保留主通路和现有门口；损坏、受潮、遗留物按房间用途分簇。新增尺寸为本关美术设计值，通行与三视图验收独立记录。"
     },
     {
       "id": "kitchen",
@@ -82,7 +88,8 @@
         -3.75
       ],
       "usage": "靠北布置备餐线，餐桌四周设座位；西侧员工入口与北门相通。",
-      "source": "AB"
+      "source": "AB",
+      "aftermathNotes": "保留主通路和现有门口；损坏、受潮、遗留物按房间用途分簇。新增尺寸为本关美术设计值，通行与三视图验收独立记录。"
     },
     {
       "id": "lounge",
@@ -94,7 +101,8 @@
         -3.75
       ],
       "usage": "沙发和休闲椅围绕矮桌，阅读区靠窗；厨房破口和西南方向出入口留空。",
-      "source": "B"
+      "source": "B",
+      "aftermathNotes": "保留主通路和现有门口；损坏、受潮、遗留物按房间用途分簇。新增尺寸为本关美术设计值，通行与三视图验收独立记录。"
     },
     {
       "id": "dorm",
@@ -106,7 +114,8 @@
         0.75
       ],
       "usage": "床侧保留上下床空间；个人柜集中在北墙，两张床各配一个床边置物点。",
-      "source": "AB"
+      "source": "AB",
+      "aftermathNotes": "保留主通路和现有门口；损坏、受潮、遗留物按房间用途分簇。新增尺寸为本关美术设计值，通行与三视图验收独立记录。"
     },
     {
       "id": "bath",
@@ -118,7 +127,8 @@
         4.25
       ],
       "usage": "洁具集中在两端，隔断遮挡淋浴视线；从员工廊到东门留有贯通带。",
-      "source": "AC"
+      "source": "AC",
+      "aftermathNotes": "保留主通路和现有门口；损坏、受潮、遗留物按房间用途分簇。新增尺寸为本关美术设计值，通行与三视图验收独立记录。"
     },
     {
       "id": "meeting",
@@ -130,7 +140,8 @@
         10.5
       ],
       "usage": "会议桌两侧对坐，讨论板在北墙；东西门之间的横向通道经过桌北。",
-      "source": "AC"
+      "source": "AC",
+      "aftermathNotes": "保留主通路和现有门口；损坏、受潮、遗留物按房间用途分簇。新增尺寸为本关美术设计值，通行与三视图验收独立记录。"
     },
     {
       "id": "watch",
@@ -142,7 +153,8 @@
         1.4
       ],
       "usage": "值守桌朝门内布置，交班记录和显示器放在同一工作面；文件柜靠内墙。",
-      "source": "AC"
+      "source": "AC",
+      "aftermathNotes": "保留主通路和现有门口；损坏、受潮、遗留物按房间用途分簇。新增尺寸为本关美术设计值，通行与三视图验收独立记录。"
     },
     {
       "id": "foyer",
@@ -154,7 +166,8 @@
         8.5
       ],
       "usage": "南门正前留出迎客面；接待台、等候椅和宣传册靠东，沿西边可进入员工区。",
-      "source": "AC"
+      "source": "AC",
+      "aftermathNotes": "保留主通路和现有门口；损坏、受潮、遗留物按房间用途分簇。新增尺寸为本关美术设计值，通行与三视图验收独立记录。"
     }
   ],
   "objects": [
@@ -320,7 +333,7 @@
       "size": [
         0.69,
         0.84,
-        0.49
+        0.4969
       ]
     },
     {
@@ -390,7 +403,7 @@
       "size": [
         2.8834,
         3.1488,
-        8.1754
+        8.364
       ],
       "bind": "truck"
     },
@@ -407,8 +420,8 @@
       "yaw": 0,
       "size": [
         2.7358,
-        2.699,
-        6.5802
+        2.7398,
+        6.732
       ],
       "bind": "ambulance"
     },
@@ -623,9 +636,9 @@
       "z": -6.72,
       "yaw": 180,
       "size": [
-        0.53,
-        0.3283,
-        0.31
+        0.5141,
+        0.3267,
+        0.2933
       ],
       "socket": "支撑面",
       "solid": false
@@ -680,7 +693,7 @@
       "size": [
         0.12,
         0.05,
-        0.0014
+        0.0012
       ],
       "socket": "墙面",
       "solid": false
@@ -699,7 +712,7 @@
       "size": [
         1.65,
         0.45,
-        0.4
+        0.398
       ],
       "bind": "lockers"
     },
@@ -819,7 +832,7 @@
       "size": [
         0.35,
         0.24,
-        0.0102
+        0.0093
       ],
       "socket": "墙面",
       "solid": false
@@ -908,7 +921,7 @@
       "size": [
         0.91,
         1.9,
-        0.72
+        0.7301
       ]
     },
     {
@@ -980,7 +993,7 @@
       "size": [
         0.48,
         0.13,
-        0.0102
+        0.0093
       ],
       "socket": "墙面",
       "solid": false
@@ -999,7 +1012,7 @@
       "size": [
         0.18,
         0.1,
-        0.0102
+        0.0093
       ],
       "socket": "墙面",
       "solid": false
@@ -1092,8 +1105,8 @@
       "yaw": 0,
       "size": [
         2.4,
-        0.76,
-        1.02
+        0.73,
+        1.018
       ],
       "bind": "table"
     },
@@ -1105,7 +1118,7 @@
       "parent": "table",
       "profile": "semantic",
       "x": 6,
-      "y": 0.76,
+      "y": 0.73,
       "z": -6.199999999999999,
       "yaw": 0,
       "size": [
@@ -1124,12 +1137,12 @@
       "parent": "table",
       "profile": "semantic",
       "x": 5.38,
-      "y": 0.76,
+      "y": 0.73,
       "z": -5.989999999999999,
       "yaw": 0,
       "size": [
         0.1235,
-        0.1012,
+        0.1,
         0.095
       ],
       "socket": "支撑面",
@@ -1143,12 +1156,12 @@
       "parent": "table",
       "profile": "semantic",
       "x": 6.65,
-      "y": 0.76,
+      "y": 0.73,
       "z": -6.379999999999999,
       "yaw": 0,
       "size": [
         0.16,
-        0.0746,
+        0.078,
         0.16
       ],
       "socket": "支撑面",
@@ -1166,9 +1179,9 @@
       "z": -7.08,
       "yaw": 0,
       "size": [
-        0.4554,
+        0.46,
         0.88,
-        0.48
+        0.466
       ]
     },
     {
@@ -1183,9 +1196,9 @@
       "z": -5.32,
       "yaw": 180,
       "size": [
-        0.4554,
+        0.46,
         0.88,
-        0.48
+        0.466
       ]
     },
     {
@@ -1200,9 +1213,9 @@
       "z": -7.08,
       "yaw": 0,
       "size": [
-        0.4554,
+        0.46,
         0.88,
-        0.48
+        0.466
       ]
     },
     {
@@ -1217,9 +1230,9 @@
       "z": -5.32,
       "yaw": 180,
       "size": [
-        0.4554,
+        0.46,
         0.88,
-        0.48
+        0.466
       ]
     },
     {
@@ -1270,7 +1283,7 @@
       "size": [
         0.6,
         1.82,
-        0.49
+        0.4969
       ]
     },
     {
@@ -1302,9 +1315,9 @@
       "z": -9.8,
       "yaw": 0,
       "size": [
-        2.03,
+        2.0402,
         0.85,
-        0.8712
+        0.8624
       ],
       "bind": "sofa"
     },
@@ -1320,9 +1333,9 @@
       "z": -8.55,
       "yaw": -90,
       "size": [
-        0.902,
+        0.9042,
         0.94,
-        0.8811
+        0.8722
       ]
     },
     {
@@ -1392,7 +1405,7 @@
       "z": -4.63,
       "yaw": -90,
       "size": [
-        0.91,
+        1.0096,
         1.71,
         0.32
       ]
@@ -1427,7 +1440,7 @@
       "yaw": 0,
       "size": [
         0.1235,
-        0.1012,
+        0.1,
         0.095
       ],
       "socket": "支撑面",
@@ -1462,8 +1475,8 @@
       "z": -0.15000000000000036,
       "yaw": 90,
       "size": [
-        0.99,
-        0.6008,
+        0.9702,
+        0.552,
         2.03
       ],
       "bind": "bed1"
@@ -1480,8 +1493,8 @@
       "z": -1.5,
       "yaw": 0,
       "size": [
-        0.99,
-        0.6008,
+        0.9702,
+        0.552,
         2.03
       ],
       "bind": "bed2"
@@ -1500,7 +1513,7 @@
       "size": [
         0.43,
         0.55,
-        0.39
+        0.3955
       ]
     },
     {
@@ -1515,7 +1528,7 @@
       "z": -0.18,
       "yaw": 0,
       "size": [
-        0.13,
+        0.1261,
         0.12,
         0.0442
       ],
@@ -1536,7 +1549,7 @@
       "size": [
         0.43,
         0.55,
-        0.39
+        0.3955
       ]
     },
     {
@@ -1572,7 +1585,7 @@
       "size": [
         0.52,
         1.82,
-        0.52
+        0.5273
       ]
     },
     {
@@ -1589,7 +1602,7 @@
       "size": [
         0.52,
         1.82,
-        0.52
+        0.5273
       ]
     },
     {
@@ -1678,8 +1691,8 @@
       "yaw": 180,
       "size": [
         0.29,
-        0.34,
-        0.1139
+        0.3383,
+        0.11
       ],
       "socket": "墙面",
       "solid": false
@@ -1696,9 +1709,9 @@
       "z": 0.8963,
       "yaw": 0,
       "size": [
-        0.13,
-        0.13,
-        0.0486
+        0.1261,
+        0.1261,
+        0.057
       ],
       "socket": "墙面",
       "solid": false
@@ -1753,7 +1766,7 @@
       "yaw": 0,
       "size": [
         1.8,
-        0.74,
+        0.73,
         0.63
       ],
       "bind": "conference"
@@ -1766,7 +1779,7 @@
       "parent": "conference",
       "profile": "semantic",
       "x": 5.53,
-      "y": 0.74,
+      "y": 0.73,
       "z": 8,
       "yaw": 0,
       "size": [
@@ -1785,7 +1798,7 @@
       "parent": "conference",
       "profile": "semantic",
       "x": 6.49,
-      "y": 0.74,
+      "y": 0.73,
       "z": 8,
       "yaw": 0,
       "size": [
@@ -1808,9 +1821,9 @@
       "z": 7.22,
       "yaw": 0,
       "size": [
-        0.4455,
+        0.45,
         0.8,
-        0.47
+        0.456
       ]
     },
     {
@@ -1825,9 +1838,9 @@
       "z": 8.78,
       "yaw": 180,
       "size": [
-        0.4455,
+        0.45,
         0.8,
-        0.47
+        0.456
       ]
     },
     {
@@ -1842,9 +1855,9 @@
       "z": 7.22,
       "yaw": 0,
       "size": [
-        0.4455,
+        0.45,
         0.8,
-        0.47
+        0.456
       ]
     },
     {
@@ -1859,9 +1872,9 @@
       "z": 8.78,
       "yaw": 180,
       "size": [
-        0.4455,
+        0.45,
         0.8,
-        0.47
+        0.456
       ]
     },
     {
@@ -1897,7 +1910,7 @@
       "size": [
         0.49,
         1.22,
-        0.62
+        0.6287
       ]
     },
     {
@@ -1931,7 +1944,7 @@
       "size": [
         1.5,
         0.75,
-        0.73
+        0.728
       ],
       "bind": "desk"
     },
@@ -2004,9 +2017,9 @@
       "z": -0.54,
       "yaw": 180,
       "size": [
-        0.5096,
+        0.56,
         0.92,
-        0.5076
+        0.528
       ]
     },
     {
@@ -2023,7 +2036,7 @@
       "size": [
         0.49,
         1.22,
-        0.62
+        0.6287
       ]
     },
     {
@@ -2040,7 +2053,7 @@
       "size": [
         0.44,
         0.61,
-        0.52
+        0.5273
       ]
     },
     {
@@ -2057,7 +2070,7 @@
       "size": [
         0.21,
         0.29,
-        0.002
+        0.0019
       ],
       "socket": "墙面",
       "solid": false
@@ -2200,8 +2213,8 @@
       "yaw": 0,
       "size": [
         0.27,
-        0.065,
-        0.1863
+        0.0489,
+        0.184
       ],
       "socket": "支撑面",
       "solid": false
@@ -2218,9 +2231,9 @@
       "z": -6.5600000000000005,
       "yaw": 0,
       "size": [
-        0.266,
-        0.0396,
-        0.2016
+        0.2646,
+        0.0376,
+        0.2058
       ],
       "socket": "支撑面",
       "solid": false
@@ -2256,9 +2269,9 @@
       "z": -9.99,
       "yaw": 0,
       "size": [
-        0.17,
-        0.2686,
-        0.1
+        0.1598,
+        0.2646,
+        0.0948
       ],
       "socket": "支撑面",
       "solid": false
@@ -2351,9 +2364,9 @@
       "z": -0.09999999999999964,
       "yaw": 0,
       "size": [
-        0.26,
-        0.0297,
-        0.1888
+        0.2496,
+        0.0182,
+        0.245
       ],
       "socket": "支撑面",
       "solid": false
@@ -2372,7 +2385,7 @@
       "size": [
         0.23,
         0.06,
-        0.0027
+        0.0025
       ],
       "socket": "墙面",
       "solid": false
@@ -2429,7 +2442,7 @@
       "size": [
         0.1,
         0.13,
-        0.0014
+        0.0012
       ],
       "socket": "墙面",
       "solid": false
@@ -2448,7 +2461,7 @@
       "size": [
         0.81,
         0.9,
-        0.6
+        0.6084
       ]
     },
     {
@@ -2503,7 +2516,7 @@
       "size": [
         0.8,
         0.69,
-        0.34
+        0.3448
       ],
       "socket": "墙面",
       "solid": false
@@ -2522,7 +2535,7 @@
       "size": [
         0.21,
         0.3,
-        0.002
+        0.0019
       ],
       "socket": "墙面",
       "solid": false
@@ -2535,7 +2548,7 @@
       "parent": "table",
       "profile": "semantic",
       "x": 6.55,
-      "y": 0.76,
+      "y": 0.73,
       "z": -5.969999999999999,
       "yaw": 0,
       "size": [
@@ -2554,12 +2567,12 @@
       "parent": "table",
       "profile": "semantic",
       "x": 5.55,
-      "y": 0.76,
+      "y": 0.73,
       "z": -6.43,
       "yaw": 0,
       "size": [
         0.1235,
-        0.1012,
+        0.1,
         0.095
       ],
       "socket": "支撑面",
@@ -2636,7 +2649,7 @@
       "size": [
         0.34,
         0.27,
-        0.024
+        0.0284
       ],
       "socket": "墙面",
       "solid": false
@@ -2691,9 +2704,9 @@
       "z": -3.18,
       "yaw": 0,
       "size": [
-        0.36,
-        0.5273,
-        0.32
+        0.3492,
+        0.5022,
+        0.2931
       ]
     },
     {
@@ -2759,7 +2772,7 @@
       "parent": "conference",
       "profile": "semantic",
       "x": 6.17,
-      "y": 0.74,
+      "y": 0.73,
       "z": 8.04,
       "yaw": 0,
       "size": [
@@ -2821,8 +2834,8 @@
       "yaw": 0,
       "size": [
         0.43,
-        0.25,
-        0.3705
+        0.2475,
+        0.3762
       ],
       "socket": "支撑面",
       "solid": false
@@ -2860,7 +2873,7 @@
       "size": [
         0.42,
         0.59,
-        0.002
+        0.0019
       ],
       "socket": "墙面",
       "solid": false
@@ -2883,6 +2896,4815 @@
       ],
       "socket": "墙面",
       "solid": false
+    },
+    {
+      "asset": "dead-generator",
+      "name": "断电便携机组",
+      "room": "workshop",
+      "parent": "site",
+      "profile": "prop",
+      "x": -19,
+      "y": 0,
+      "z": -9.4,
+      "yaw": -8,
+      "size": [
+        0.6685,
+        0.5087,
+        0.4488
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "中断的应急发电与拆泵维修",
+      "id": "room/workshop/aftermath/dead-generator-1"
+    },
+    {
+      "asset": "stripped-parts",
+      "name": "拆卸的设备零件",
+      "room": "workshop",
+      "parent": "site",
+      "profile": "prop",
+      "x": -18.12,
+      "y": 0,
+      "z": -9.4,
+      "yaw": 16,
+      "size": [
+        0.551,
+        0.1253,
+        0.38
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "中断的应急发电与拆泵维修",
+      "id": "room/workshop/aftermath/stripped-parts-1"
+    },
+    {
+      "asset": "ruined-crate",
+      "name": "开裂补给木箱",
+      "room": "workshop",
+      "parent": "site",
+      "profile": "prop",
+      "x": -19,
+      "y": 0,
+      "z": -8.72,
+      "yaw": -23,
+      "size": [
+        0.6,
+        0.4158,
+        0.45
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "中断的应急发电与拆泵维修",
+      "id": "room/workshop/aftermath/ruined-crate-1"
+    },
+    {
+      "asset": "rotten-planks",
+      "name": "朽木板束",
+      "room": "workshop",
+      "parent": "site",
+      "profile": "prop",
+      "x": -17.96,
+      "y": 0,
+      "z": -8.72,
+      "yaw": 7,
+      "size": [
+        0.8775,
+        0.0837,
+        0.28
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "中断的应急发电与拆泵维修",
+      "id": "room/workshop/aftermath/rotten-planks-1"
+    },
+    {
+      "asset": "plaster-fall",
+      "name": "脱落抹灰残片",
+      "room": "workshop",
+      "parent": "site",
+      "profile": "prop",
+      "x": -19,
+      "y": 0,
+      "z": -5,
+      "yaw": -8,
+      "size": [
+        0.7378,
+        0.2375,
+        0.5196
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "西侧墙脚漏水和抹灰剥落",
+      "id": "room/workshop/aftermath/plaster-fall-1"
+    },
+    {
+      "asset": "brick-fall",
+      "name": "墙脚碎砖",
+      "room": "workshop",
+      "parent": "site",
+      "profile": "prop",
+      "x": -18.12,
+      "y": 0,
+      "z": -5,
+      "yaw": 16,
+      "size": [
+        0.6456,
+        0.0958,
+        0.3897
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "西侧墙脚漏水和抹灰剥落",
+      "id": "room/workshop/aftermath/brick-fall-1"
+    },
+    {
+      "asset": "leak-bucket",
+      "name": "接漏水的旧桶",
+      "room": "workshop",
+      "parent": "site",
+      "profile": "prop",
+      "x": -19,
+      "y": 0,
+      "z": -4.32,
+      "yaw": -23,
+      "size": [
+        0.3196,
+        0.38,
+        0.3196
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "西侧墙脚漏水和抹灰剥落",
+      "id": "room/workshop/aftermath/leak-bucket-1"
+    },
+    {
+      "asset": "rag",
+      "name": "擦布",
+      "room": "workshop",
+      "parent": "site",
+      "profile": "prop",
+      "x": -18.28,
+      "y": 0,
+      "z": -4.32,
+      "yaw": 7,
+      "size": [
+        0.2646,
+        0.0376,
+        0.2058
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "西侧墙脚漏水和抹灰剥落",
+      "id": "room/workshop/aftermath/rag-1"
+    },
+    {
+      "asset": "coupling",
+      "name": "水带接口",
+      "room": "workshop",
+      "parent": "site",
+      "profile": "prop",
+      "x": -13.5,
+      "y": 0,
+      "z": -9.1,
+      "yaw": -8,
+      "size": [
+        0.11,
+        0.1,
+        0.1
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "架下零件与遗留值勤单",
+      "id": "room/workshop/aftermath/coupling-1"
+    },
+    {
+      "asset": "nozzle",
+      "name": "喷嘴",
+      "room": "workshop",
+      "parent": "site",
+      "profile": "prop",
+      "x": -12.78,
+      "y": 0,
+      "z": -9.1,
+      "yaw": 16,
+      "size": [
+        0.32,
+        0.1,
+        0.1
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "架下零件与遗留值勤单",
+      "id": "room/workshop/aftermath/nozzle-1"
+    },
+    {
+      "asset": "food-can",
+      "name": "罐头",
+      "room": "workshop",
+      "parent": "site",
+      "profile": "prop",
+      "x": -13.5,
+      "y": 0,
+      "z": -8.42,
+      "yaw": -23,
+      "size": [
+        0.084,
+        0.11,
+        0.084
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "架下零件与遗留值勤单",
+      "id": "room/workshop/aftermath/food-can-1"
+    },
+    {
+      "asset": "damp-records",
+      "name": "散落受潮值勤文件",
+      "room": "workshop",
+      "parent": "site",
+      "profile": "prop",
+      "x": -12.78,
+      "y": 0,
+      "z": -8.42,
+      "yaw": 7,
+      "size": [
+        0.5395,
+        0.0251,
+        0.3803
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "架下零件与遗留值勤单",
+      "id": "room/workshop/aftermath/damp-records-1"
+    },
+    {
+      "asset": "scba-reserve",
+      "name": "备用呼吸器瓶架",
+      "room": "garage",
+      "parent": "site",
+      "profile": "prop",
+      "x": -19.9,
+      "y": 0,
+      "z": -0.7,
+      "yaw": -8,
+      "size": [
+        1.17,
+        1,
+        0.4118
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "北西侧待整备消防器材",
+      "id": "room/garage/aftermath/scba-reserve-1"
+    },
+    {
+      "asset": "loose-hose",
+      "name": "解开的消防水带",
+      "room": "garage",
+      "parent": "site",
+      "profile": "prop",
+      "x": -18.7,
+      "y": 0,
+      "z": -0.7,
+      "yaw": 16,
+      "size": [
+        0.78,
+        0.117,
+        0.624
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "北西侧待整备消防器材",
+      "id": "room/garage/aftermath/loose-hose-1"
+    },
+    {
+      "asset": "packed-hose",
+      "name": "折叠水带",
+      "room": "garage",
+      "parent": "site",
+      "profile": "prop",
+      "x": -19.9,
+      "y": 0,
+      "z": -0.02,
+      "yaw": -23,
+      "size": [
+        0.7388,
+        0.2376,
+        0.192
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "北西侧待整备消防器材",
+      "id": "room/garage/aftermath/packed-hose-1"
+    },
+    {
+      "asset": "chock",
+      "name": "轮挡",
+      "room": "garage",
+      "parent": "site",
+      "profile": "prop",
+      "x": -19.18,
+      "y": 0,
+      "z": -0.02,
+      "yaw": 7,
+      "size": [
+        0.2277,
+        0.15,
+        0.2584
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "北西侧待整备消防器材",
+      "id": "room/garage/aftermath/chock-1"
+    },
+    {
+      "asset": "dead-generator",
+      "name": "断电便携机组",
+      "room": "garage",
+      "parent": "site",
+      "profile": "prop",
+      "x": -7,
+      "y": 0,
+      "z": -2.6,
+      "yaw": -8,
+      "size": [
+        0.6685,
+        0.5087,
+        0.4488
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "停电后被废弃的机组角",
+      "id": "room/garage/aftermath/dead-generator-1"
+    },
+    {
+      "asset": "ruined-crate",
+      "name": "开裂补给木箱",
+      "room": "garage",
+      "parent": "site",
+      "profile": "prop",
+      "x": -6.68,
+      "y": 0,
+      "z": -1.9072,
+      "yaw": 16,
+      "size": [
+        0.6,
+        0.4158,
+        0.45
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "停电后被废弃的机组角",
+      "id": "room/garage/aftermath/ruined-crate-1"
+    },
+    {
+      "asset": "rotten-planks",
+      "name": "朽木板束",
+      "room": "garage",
+      "parent": "site",
+      "profile": "prop",
+      "x": -6.8889,
+      "y": 0,
+      "z": -1.2897,
+      "yaw": -23,
+      "size": [
+        0.8775,
+        0.0837,
+        0.28
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "停电后被废弃的机组角",
+      "id": "room/garage/aftermath/rotten-planks-1"
+    },
+    {
+      "asset": "plaster-fall",
+      "name": "脱落抹灰残片",
+      "room": "garage",
+      "parent": "site",
+      "profile": "prop",
+      "x": -19.9,
+      "y": 0,
+      "z": 7,
+      "yaw": -8,
+      "size": [
+        0.7378,
+        0.2375,
+        0.5196
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "外墙渗漏的备用水带角",
+      "id": "room/garage/aftermath/plaster-fall-1"
+    },
+    {
+      "asset": "leak-bucket",
+      "name": "接漏水的旧桶",
+      "room": "garage",
+      "parent": "site",
+      "profile": "prop",
+      "x": -19.18,
+      "y": 0,
+      "z": 7,
+      "yaw": 16,
+      "size": [
+        0.3196,
+        0.38,
+        0.3196
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "外墙渗漏的备用水带角",
+      "id": "room/garage/aftermath/leak-bucket-1"
+    },
+    {
+      "asset": "coupling",
+      "name": "水带接口",
+      "room": "garage",
+      "parent": "site",
+      "profile": "prop",
+      "x": -19.9,
+      "y": 0,
+      "z": 7.68,
+      "yaw": -23,
+      "size": [
+        0.11,
+        0.1,
+        0.1
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "外墙渗漏的备用水带角",
+      "id": "room/garage/aftermath/coupling-1"
+    },
+    {
+      "asset": "nozzle",
+      "name": "喷嘴",
+      "room": "garage",
+      "parent": "site",
+      "profile": "prop",
+      "x": -19.18,
+      "y": 0,
+      "z": 7.68,
+      "yaw": 7,
+      "size": [
+        0.32,
+        0.1,
+        0.1
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "外墙渗漏的备用水带角",
+      "id": "room/garage/aftermath/nozzle-1"
+    },
+    {
+      "asset": "ruined-crate",
+      "name": "开裂补给木箱",
+      "room": "storage",
+      "parent": "site",
+      "profile": "prop",
+      "x": -5.3,
+      "y": 0,
+      "z": -8.2,
+      "yaw": -8,
+      "size": [
+        0.6,
+        0.4158,
+        0.45
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "补给箱被拆封后遗留的空包装",
+      "id": "room/storage/aftermath/ruined-crate-1"
+    },
+    {
+      "asset": "empty-aid-tray",
+      "name": "拆封急救补给托盘",
+      "room": "storage",
+      "parent": "site",
+      "profile": "prop",
+      "x": -4.58,
+      "y": 0,
+      "z": -8.2,
+      "yaw": 16,
+      "size": [
+        0.44,
+        0.1034,
+        0.32
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "补给箱被拆封后遗留的空包装",
+      "id": "room/storage/aftermath/empty-aid-tray-1"
+    },
+    {
+      "asset": "medical-box",
+      "name": "密封补给箱",
+      "room": "storage",
+      "parent": "site",
+      "profile": "prop",
+      "x": -5.3,
+      "y": 0,
+      "z": -7.52,
+      "yaw": -23,
+      "size": [
+        0.35,
+        0.18,
+        0.2381
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "补给箱被拆封后遗留的空包装",
+      "id": "room/storage/aftermath/medical-box-1"
+    },
+    {
+      "asset": "damp-records",
+      "name": "散落受潮值勤文件",
+      "room": "storage",
+      "parent": "site",
+      "profile": "prop",
+      "x": -4.58,
+      "y": 0,
+      "z": -7.52,
+      "yaw": 7,
+      "size": [
+        0.5395,
+        0.0251,
+        0.3803
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "补给箱被拆封后遗留的空包装",
+      "id": "room/storage/aftermath/damp-records-1"
+    },
+    {
+      "asset": "plaster-fall",
+      "name": "脱落抹灰残片",
+      "room": "storage",
+      "parent": "site",
+      "profile": "prop",
+      "x": -2,
+      "y": 0,
+      "z": -9.6,
+      "yaw": -8,
+      "size": [
+        0.7378,
+        0.2375,
+        0.5196
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "墙角被雨水浸湿的储备",
+      "id": "room/storage/aftermath/plaster-fall-1"
+    },
+    {
+      "asset": "food-bag",
+      "name": "食品袋",
+      "room": "storage",
+      "parent": "site",
+      "profile": "prop",
+      "x": -1.28,
+      "y": 0,
+      "z": -9.6,
+      "yaw": 16,
+      "size": [
+        0.1598,
+        0.2646,
+        0.0948
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "墙角被雨水浸湿的储备",
+      "id": "room/storage/aftermath/food-bag-1"
+    },
+    {
+      "asset": "food-can",
+      "name": "罐头",
+      "room": "storage",
+      "parent": "site",
+      "profile": "prop",
+      "x": -2,
+      "y": 0,
+      "z": -8.92,
+      "yaw": -23,
+      "size": [
+        0.084,
+        0.11,
+        0.084
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "墙角被雨水浸湿的储备",
+      "id": "room/storage/aftermath/food-can-1"
+    },
+    {
+      "asset": "dressing",
+      "name": "敷料包",
+      "room": "storage",
+      "parent": "site",
+      "profile": "prop",
+      "x": -1.28,
+      "y": 0,
+      "z": -8.92,
+      "yaw": 7,
+      "size": [
+        0.197,
+        0.0693,
+        0.144
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "墙角被雨水浸湿的储备",
+      "id": "room/storage/aftermath/dressing-1"
+    },
+    {
+      "asset": "scba-reserve",
+      "name": "备用呼吸器瓶架",
+      "room": "gear",
+      "parent": "site",
+      "profile": "prop",
+      "x": -4.3,
+      "y": 0,
+      "z": -5.3,
+      "yaw": -8,
+      "size": [
+        1.17,
+        1,
+        0.4118
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "撤离前遗留的个人呼吸装备",
+      "id": "room/gear/aftermath/scba-reserve-1"
+    },
+    {
+      "asset": "mask-bag",
+      "name": "面罩袋",
+      "room": "gear",
+      "parent": "site",
+      "profile": "prop",
+      "x": -3.5,
+      "y": 0,
+      "z": -5.51,
+      "yaw": 16,
+      "size": [
+        0.2813,
+        0.3564,
+        0.1282
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "撤离前遗留的个人呼吸装备",
+      "id": "room/gear/aftermath/mask-bag-1"
+    },
+    {
+      "asset": "boots",
+      "name": "出勤靴",
+      "room": "gear",
+      "parent": "site",
+      "profile": "prop",
+      "x": -4.3,
+      "y": 0,
+      "z": -4.62,
+      "yaw": -23,
+      "size": [
+        0.35,
+        0.42,
+        0.312
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "撤离前遗留的个人呼吸装备",
+      "id": "room/gear/aftermath/boots-1"
+    },
+    {
+      "asset": "helmet",
+      "name": "消防头盔",
+      "room": "gear",
+      "parent": "site",
+      "profile": "prop",
+      "x": -3.94,
+      "y": 0,
+      "z": -4.19,
+      "yaw": 7,
+      "size": [
+        0.32,
+        0.234,
+        0.38
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "撤离前遗留的个人呼吸装备",
+      "id": "room/gear/aftermath/helmet-1"
+    },
+    {
+      "asset": "abandoned-duffel",
+      "name": "遗留布包",
+      "room": "gear",
+      "parent": "site",
+      "profile": "prop",
+      "x": -4.3,
+      "y": 0,
+      "z": -1.1,
+      "yaw": -8,
+      "size": [
+        0.5044,
+        0.2772,
+        0.2931
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "无人认领的装备与展开水带",
+      "id": "room/gear/aftermath/abandoned-duffel-1"
+    },
+    {
+      "asset": "trousers",
+      "name": "折叠防护裤",
+      "room": "gear",
+      "parent": "site",
+      "profile": "prop",
+      "x": -3.58,
+      "y": 0,
+      "z": -1.1,
+      "yaw": 16,
+      "size": [
+        0.3936,
+        0.2,
+        0.3474
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "无人认领的装备与展开水带",
+      "id": "room/gear/aftermath/trousers-1"
+    },
+    {
+      "asset": "gloves",
+      "name": "消防手套",
+      "room": "gear",
+      "parent": "site",
+      "profile": "prop",
+      "x": -4.3,
+      "y": 0,
+      "z": -0.42,
+      "yaw": -23,
+      "size": [
+        0.1104,
+        0.0273,
+        0.2548
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "无人认领的装备与展开水带",
+      "id": "room/gear/aftermath/gloves-1"
+    },
+    {
+      "asset": "loose-hose",
+      "name": "解开的消防水带",
+      "room": "gear",
+      "parent": "site",
+      "profile": "prop",
+      "x": -4.3154,
+      "y": 0,
+      "z": 0.1971,
+      "yaw": 7,
+      "size": [
+        0.78,
+        0.117,
+        0.624
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "无人认领的装备与展开水带",
+      "id": "room/gear/aftermath/loose-hose-1"
+    },
+    {
+      "asset": "leak-bucket",
+      "name": "接漏水的旧桶",
+      "room": "decon",
+      "parent": "site",
+      "profile": "prop",
+      "x": -4.38,
+      "y": 0,
+      "z": 3.47,
+      "yaw": -8,
+      "size": [
+        0.3196,
+        0.38,
+        0.3196
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "清洗流程中断与滴水收集",
+      "id": "room/decon/aftermath/leak-bucket-1"
+    },
+    {
+      "asset": "laundry-bag",
+      "name": "污衣袋",
+      "room": "decon",
+      "parent": "site",
+      "profile": "prop",
+      "x": -3.28,
+      "y": 0,
+      "z": 3.25,
+      "yaw": 16,
+      "size": [
+        0.4268,
+        0.6064,
+        0.3572
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "清洗流程中断与滴水收集",
+      "id": "room/decon/aftermath/laundry-bag-1"
+    },
+    {
+      "asset": "wash-gloves",
+      "name": "厚手套",
+      "room": "decon",
+      "parent": "site",
+      "profile": "prop",
+      "x": -4.5,
+      "y": 0,
+      "z": 3.08,
+      "yaw": -23,
+      "size": [
+        0.1196,
+        0.021,
+        0.2842
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "清洗流程中断与滴水收集",
+      "id": "room/decon/aftermath/wash-gloves-1"
+    },
+    {
+      "asset": "rag",
+      "name": "擦布",
+      "room": "decon",
+      "parent": "site",
+      "profile": "prop",
+      "x": -3.78,
+      "y": 0,
+      "z": 3.08,
+      "yaw": 7,
+      "size": [
+        0.2646,
+        0.0376,
+        0.2058
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "清洗流程中断与滴水收集",
+      "id": "room/decon/aftermath/rag-1"
+    },
+    {
+      "asset": "empty-aid-tray",
+      "name": "拆封急救补给托盘",
+      "room": "decon",
+      "parent": "site",
+      "profile": "prop",
+      "x": -2.18,
+      "y": 0,
+      "z": 8.31,
+      "yaw": -8,
+      "size": [
+        0.44,
+        0.1034,
+        0.32
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "弃用的洗消耗材和墙脚残片",
+      "id": "room/decon/aftermath/empty-aid-tray-1"
+    },
+    {
+      "asset": "plaster-fall",
+      "name": "脱落抹灰残片",
+      "room": "decon",
+      "parent": "site",
+      "profile": "prop",
+      "x": -1.68,
+      "y": 0,
+      "z": 8.7928,
+      "yaw": 16,
+      "size": [
+        0.7378,
+        0.2375,
+        0.5196
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "弃用的洗消耗材和墙脚残片",
+      "id": "room/decon/aftermath/plaster-fall-1"
+    },
+    {
+      "asset": "detergent",
+      "name": "洗剂桶",
+      "room": "decon",
+      "parent": "site",
+      "profile": "prop",
+      "x": -2.2451,
+      "y": 0,
+      "z": 8.9857,
+      "yaw": -23,
+      "size": [
+        0.21,
+        0.38,
+        0.15
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "弃用的洗消耗材和墙脚残片",
+      "id": "room/decon/aftermath/detergent-1"
+    },
+    {
+      "asset": "apron",
+      "name": "围裙",
+      "room": "decon",
+      "parent": "site",
+      "profile": "prop",
+      "x": -1.3911,
+      "y": 0,
+      "z": 9.4103,
+      "yaw": 7,
+      "size": [
+        0.4,
+        0.0208,
+        0.3332
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "弃用的洗消耗材和墙脚残片",
+      "id": "room/decon/aftermath/apron-1"
+    },
+    {
+      "asset": "ruined-crate",
+      "name": "开裂补给木箱",
+      "room": "kitchen",
+      "parent": "site",
+      "profile": "prop",
+      "x": 8.8,
+      "y": 0,
+      "z": -8.4,
+      "yaw": -8,
+      "size": [
+        0.6,
+        0.4158,
+        0.45
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "撤离后只剩空罐与受潮食物",
+      "id": "room/kitchen/aftermath/ruined-crate-1"
+    },
+    {
+      "asset": "food-bag",
+      "name": "食品袋",
+      "room": "kitchen",
+      "parent": "site",
+      "profile": "prop",
+      "x": 9.52,
+      "y": 0,
+      "z": -8.4,
+      "yaw": 16,
+      "size": [
+        0.1598,
+        0.2646,
+        0.0948
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "撤离后只剩空罐与受潮食物",
+      "id": "room/kitchen/aftermath/food-bag-1"
+    },
+    {
+      "asset": "food-can",
+      "name": "罐头",
+      "room": "kitchen",
+      "parent": "site",
+      "profile": "prop",
+      "x": 8.8,
+      "y": 0,
+      "z": -7.72,
+      "yaw": -23,
+      "size": [
+        0.084,
+        0.11,
+        0.084
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "撤离后只剩空罐与受潮食物",
+      "id": "room/kitchen/aftermath/food-can-1"
+    },
+    {
+      "asset": "plaster-fall",
+      "name": "脱落抹灰残片",
+      "room": "kitchen",
+      "parent": "site",
+      "profile": "prop",
+      "x": 9.3974,
+      "y": 0,
+      "z": -7.6172,
+      "yaw": 7,
+      "size": [
+        0.7378,
+        0.2375,
+        0.5196
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "撤离后只剩空罐与受潮食物",
+      "id": "room/kitchen/aftermath/plaster-fall-1"
+    },
+    {
+      "asset": "leak-bucket",
+      "name": "接漏水的旧桶",
+      "room": "kitchen",
+      "parent": "site",
+      "profile": "prop",
+      "x": 2.2,
+      "y": 0,
+      "z": -5.1,
+      "yaw": -8,
+      "size": [
+        0.3196,
+        0.38,
+        0.3196
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "临时接漏与散落配给记录",
+      "id": "room/kitchen/aftermath/leak-bucket-1"
+    },
+    {
+      "asset": "dishcloth",
+      "name": "抹布",
+      "room": "kitchen",
+      "parent": "site",
+      "profile": "prop",
+      "x": 2.92,
+      "y": 0,
+      "z": -5.1,
+      "yaw": 16,
+      "size": [
+        0.245,
+        0.0282,
+        0.2058
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "临时接漏与散落配给记录",
+      "id": "room/kitchen/aftermath/dishcloth-1"
+    },
+    {
+      "asset": "damp-records",
+      "name": "散落受潮值勤文件",
+      "room": "kitchen",
+      "parent": "site",
+      "profile": "prop",
+      "x": 2.2,
+      "y": 0,
+      "z": -4.42,
+      "yaw": -23,
+      "size": [
+        0.5395,
+        0.0251,
+        0.3803
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "临时接漏与散落配给记录",
+      "id": "room/kitchen/aftermath/damp-records-1"
+    },
+    {
+      "asset": "dry-food",
+      "name": "干粮箱",
+      "room": "kitchen",
+      "parent": "site",
+      "profile": "prop",
+      "x": 2.92,
+      "y": 0,
+      "z": -4.42,
+      "yaw": 7,
+      "size": [
+        0.29,
+        0.23,
+        0.1966
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "临时接漏与散落配给记录",
+      "id": "room/kitchen/aftermath/dry-food-1"
+    },
+    {
+      "asset": "floor-bedroll",
+      "name": "临时地铺",
+      "room": "lounge",
+      "parent": "site",
+      "profile": "prop",
+      "x": 11.08,
+      "y": 0,
+      "z": -9.3614,
+      "yaw": -8,
+      "size": [
+        0.735,
+        0.1053,
+        1.813
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "临时收留人员睡过的西侧角落",
+      "id": "room/lounge/aftermath/floor-bedroll-1"
+    },
+    {
+      "asset": "abandoned-duffel",
+      "name": "遗留布包",
+      "room": "lounge",
+      "parent": "site",
+      "profile": "prop",
+      "x": 11.88,
+      "y": 0,
+      "z": -9.5,
+      "yaw": 16,
+      "size": [
+        0.5044,
+        0.2772,
+        0.2931
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "临时收留人员睡过的西侧角落",
+      "id": "room/lounge/aftermath/abandoned-duffel-1"
+    },
+    {
+      "asset": "food-can",
+      "name": "罐头",
+      "room": "lounge",
+      "parent": "site",
+      "profile": "prop",
+      "x": 11.64,
+      "y": 0,
+      "z": -8.82,
+      "yaw": -23,
+      "size": [
+        0.084,
+        0.11,
+        0.084
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "临时收留人员睡过的西侧角落",
+      "id": "room/lounge/aftermath/food-can-1"
+    },
+    {
+      "asset": "cup",
+      "name": "床头水杯",
+      "room": "lounge",
+      "parent": "site",
+      "profile": "prop",
+      "x": 11.88,
+      "y": 0,
+      "z": -8.82,
+      "yaw": 7,
+      "size": [
+        0.081,
+        0.115,
+        0.081
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "临时收留人员睡过的西侧角落",
+      "id": "room/lounge/aftermath/cup-1"
+    },
+    {
+      "asset": "plaster-fall",
+      "name": "脱落抹灰残片",
+      "room": "lounge",
+      "parent": "site",
+      "profile": "prop",
+      "x": 17.3,
+      "y": 0,
+      "z": -6,
+      "yaw": -8,
+      "size": [
+        0.7378,
+        0.2375,
+        0.5196
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "窗边受潮书籍与天花板碎落",
+      "id": "room/lounge/aftermath/plaster-fall-1"
+    },
+    {
+      "asset": "damp-records",
+      "name": "散落受潮值勤文件",
+      "room": "lounge",
+      "parent": "site",
+      "profile": "prop",
+      "x": 17.62,
+      "y": 0,
+      "z": -6.6928,
+      "yaw": 16,
+      "size": [
+        0.5395,
+        0.0251,
+        0.3803
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "窗边受潮书籍与天花板碎落",
+      "id": "room/lounge/aftermath/damp-records-1"
+    },
+    {
+      "asset": "book",
+      "name": "书",
+      "room": "lounge",
+      "parent": "site",
+      "profile": "prop",
+      "x": 17.3,
+      "y": 0,
+      "z": -5.32,
+      "yaw": -23,
+      "size": [
+        0.16,
+        0.039,
+        0.23
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "窗边受潮书籍与天花板碎落",
+      "id": "room/lounge/aftermath/book-1"
+    },
+    {
+      "asset": "magazine",
+      "name": "杂志",
+      "room": "lounge",
+      "parent": "site",
+      "profile": "prop",
+      "x": 17.94,
+      "y": 0,
+      "z": -5.1814,
+      "yaw": 7,
+      "size": [
+        0.21,
+        0.015,
+        0.28
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "窗边受潮书籍与天花板碎落",
+      "id": "room/lounge/aftermath/magazine-1"
+    },
+    {
+      "asset": "abandoned-duffel",
+      "name": "遗留布包",
+      "room": "dorm",
+      "parent": "site",
+      "profile": "prop",
+      "x": 6.86,
+      "y": 0,
+      "z": -2.7229,
+      "yaw": -8,
+      "size": [
+        0.5044,
+        0.2772,
+        0.2931
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "离开前未带走的衣物和行李",
+      "id": "room/dorm/aftermath/abandoned-duffel-1"
+    },
+    {
+      "asset": "boots",
+      "name": "出勤靴",
+      "room": "dorm",
+      "parent": "site",
+      "profile": "prop",
+      "x": 7.42,
+      "y": 0,
+      "z": -3,
+      "yaw": 16,
+      "size": [
+        0.35,
+        0.42,
+        0.312
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "离开前未带走的衣物和行李",
+      "id": "room/dorm/aftermath/boots-1"
+    },
+    {
+      "asset": "uniform",
+      "name": "制服",
+      "room": "dorm",
+      "parent": "site",
+      "profile": "prop",
+      "x": 7.1511,
+      "y": 0,
+      "z": -2.1558,
+      "yaw": -23,
+      "size": [
+        0.392,
+        0.0427,
+        0.3136
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "离开前未带走的衣物和行李",
+      "id": "room/dorm/aftermath/uniform-1"
+    },
+    {
+      "asset": "damp-records",
+      "name": "散落受潮值勤文件",
+      "room": "dorm",
+      "parent": "site",
+      "profile": "prop",
+      "x": 7.82,
+      "y": 0,
+      "z": -1.6272,
+      "yaw": 7,
+      "size": [
+        0.5395,
+        0.0251,
+        0.3803
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "离开前未带走的衣物和行李",
+      "id": "room/dorm/aftermath/damp-records-1"
+    },
+    {
+      "asset": "leak-bucket",
+      "name": "接漏水的旧桶",
+      "room": "dorm",
+      "parent": "site",
+      "profile": "prop",
+      "x": 2.2,
+      "y": 0,
+      "z": -2.7,
+      "yaw": -8,
+      "size": [
+        0.3196,
+        0.38,
+        0.3196
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "床侧渗水和搬开的寝具",
+      "id": "room/dorm/aftermath/leak-bucket-1"
+    },
+    {
+      "asset": "plaster-fall",
+      "name": "脱落抹灰残片",
+      "room": "dorm",
+      "parent": "site",
+      "profile": "prop",
+      "x": 2.92,
+      "y": 0,
+      "z": -2.7,
+      "yaw": 16,
+      "size": [
+        0.7378,
+        0.2375,
+        0.5196
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "床侧渗水和搬开的寝具",
+      "id": "room/dorm/aftermath/plaster-fall-1"
+    },
+    {
+      "asset": "blanket",
+      "name": "叠毯",
+      "room": "dorm",
+      "parent": "site",
+      "profile": "prop",
+      "x": 2.24,
+      "y": 0,
+      "z": -3.23,
+      "yaw": -23,
+      "size": [
+        0.5194,
+        0.1034,
+        0.3822
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "床侧渗水和搬开的寝具",
+      "id": "room/dorm/aftermath/blanket-1"
+    },
+    {
+      "asset": "earplug-case",
+      "name": "耳塞盒",
+      "room": "dorm",
+      "parent": "site",
+      "profile": "prop",
+      "x": 2.92,
+      "y": 0,
+      "z": -2.02,
+      "yaw": 7,
+      "size": [
+        0.066,
+        0.036,
+        0.0466
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "床侧渗水和搬开的寝具",
+      "id": "room/dorm/aftermath/earplug-case-1"
+    },
+    {
+      "asset": "leak-bucket",
+      "name": "接漏水的旧桶",
+      "room": "bath",
+      "parent": "site",
+      "profile": "prop",
+      "x": 8.8,
+      "y": 0,
+      "z": 1.3,
+      "yaw": -8,
+      "size": [
+        0.3196,
+        0.38,
+        0.3196
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "湿区墙脚剥落与接漏",
+      "id": "room/bath/aftermath/leak-bucket-1"
+    },
+    {
+      "asset": "plaster-fall",
+      "name": "脱落抹灰残片",
+      "room": "bath",
+      "parent": "site",
+      "profile": "prop",
+      "x": 7.96,
+      "y": 0,
+      "z": 1.49,
+      "yaw": 0,
+      "size": [
+        0.7378,
+        0.2375,
+        0.5196
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "湿区墙脚剥落与接漏",
+      "id": "room/bath/aftermath/plaster-fall-1"
+    },
+    {
+      "asset": "dishcloth",
+      "name": "抹布",
+      "room": "bath",
+      "parent": "site",
+      "profile": "prop",
+      "x": 8.64,
+      "y": 0,
+      "z": 2.2571,
+      "yaw": -23,
+      "size": [
+        0.245,
+        0.0282,
+        0.2058
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "湿区墙脚剥落与接漏",
+      "id": "room/bath/aftermath/dishcloth-1"
+    },
+    {
+      "asset": "floor-bedroll",
+      "name": "临时地铺",
+      "room": "meeting",
+      "parent": "site",
+      "profile": "prop",
+      "x": 8.84,
+      "y": 0,
+      "z": 4.99,
+      "yaw": 90,
+      "size": [
+        0.735,
+        0.1053,
+        1.813
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "会议室临时避难休息位",
+      "id": "room/meeting/aftermath/floor-bedroll-1"
+    },
+    {
+      "asset": "damp-records",
+      "name": "散落受潮值勤文件",
+      "room": "meeting",
+      "parent": "site",
+      "profile": "prop",
+      "x": 8.06,
+      "y": 0,
+      "z": 5.88,
+      "yaw": -23,
+      "size": [
+        0.5395,
+        0.0251,
+        0.3803
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "会议室临时避难休息位",
+      "id": "room/meeting/aftermath/damp-records-1"
+    },
+    {
+      "asset": "food-can",
+      "name": "罐头",
+      "room": "meeting",
+      "parent": "site",
+      "profile": "prop",
+      "x": 9.5,
+      "y": 0,
+      "z": 5.65,
+      "yaw": 7,
+      "size": [
+        0.084,
+        0.11,
+        0.084
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "会议室临时避难休息位",
+      "id": "room/meeting/aftermath/food-can-1"
+    },
+    {
+      "asset": "ruined-crate",
+      "name": "开裂补给木箱",
+      "room": "meeting",
+      "parent": "site",
+      "profile": "prop",
+      "x": 2.3,
+      "y": 0,
+      "z": 9.6,
+      "yaw": -8,
+      "size": [
+        0.6,
+        0.4158,
+        0.45
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "撤离物资暂存角",
+      "id": "room/meeting/aftermath/ruined-crate-1"
+    },
+    {
+      "asset": "rotten-planks",
+      "name": "朽木板束",
+      "room": "meeting",
+      "parent": "site",
+      "profile": "prop",
+      "x": 3.18,
+      "y": 0,
+      "z": 9.6,
+      "yaw": 16,
+      "size": [
+        0.8775,
+        0.0837,
+        0.28
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "撤离物资暂存角",
+      "id": "room/meeting/aftermath/rotten-planks-1"
+    },
+    {
+      "asset": "book",
+      "name": "书",
+      "room": "meeting",
+      "parent": "site",
+      "profile": "prop",
+      "x": 2.1774,
+      "y": 0,
+      "z": 10.1772,
+      "yaw": -23,
+      "size": [
+        0.16,
+        0.039,
+        0.23
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "撤离物资暂存角",
+      "id": "room/meeting/aftermath/book-1"
+    },
+    {
+      "asset": "damp-records",
+      "name": "散落受潮值勤文件",
+      "room": "watch",
+      "parent": "site",
+      "profile": "prop",
+      "x": 19.3774,
+      "y": 0,
+      "z": -2.8972,
+      "yaw": -8,
+      "size": [
+        0.5395,
+        0.0251,
+        0.3803
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "失联后留下的记录与消耗品",
+      "id": "room/watch/aftermath/damp-records-1"
+    },
+    {
+      "asset": "empty-aid-tray",
+      "name": "拆封急救补给托盘",
+      "room": "watch",
+      "parent": "site",
+      "profile": "prop",
+      "x": 20.1922,
+      "y": 0,
+      "z": -3.1576,
+      "yaw": 16,
+      "size": [
+        0.44,
+        0.1034,
+        0.32
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "失联后留下的记录与消耗品",
+      "id": "room/watch/aftermath/empty-aid-tray-1"
+    },
+    {
+      "asset": "abandoned-duffel",
+      "name": "遗留布包",
+      "room": "watch",
+      "parent": "site",
+      "profile": "prop",
+      "x": 19.58,
+      "y": 0,
+      "z": -2.1814,
+      "yaw": -23,
+      "size": [
+        0.5044,
+        0.2772,
+        0.2931
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "失联后留下的记录与消耗品",
+      "id": "room/watch/aftermath/abandoned-duffel-1"
+    },
+    {
+      "asset": "food-can",
+      "name": "罐头",
+      "room": "watch",
+      "parent": "site",
+      "profile": "prop",
+      "x": 20.3704,
+      "y": 0,
+      "z": -2.2653,
+      "yaw": 7,
+      "size": [
+        0.084,
+        0.11,
+        0.084
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "失联后留下的记录与消耗品",
+      "id": "room/watch/aftermath/food-can-1"
+    },
+    {
+      "asset": "plaster-fall",
+      "name": "脱落抹灰残片",
+      "room": "watch",
+      "parent": "site",
+      "profile": "prop",
+      "x": 13.7,
+      "y": 0,
+      "z": -2.8,
+      "yaw": -8,
+      "size": [
+        0.7378,
+        0.2375,
+        0.5196
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "办公室西北角受潮",
+      "id": "room/watch/aftermath/plaster-fall-1"
+    },
+    {
+      "asset": "leak-bucket",
+      "name": "接漏水的旧桶",
+      "room": "watch",
+      "parent": "site",
+      "profile": "prop",
+      "x": 14.42,
+      "y": 0,
+      "z": -2.8,
+      "yaw": 16,
+      "size": [
+        0.3196,
+        0.38,
+        0.3196
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "办公室西北角受潮",
+      "id": "room/watch/aftermath/leak-bucket-1"
+    },
+    {
+      "asset": "book",
+      "name": "书",
+      "room": "watch",
+      "parent": "site",
+      "profile": "prop",
+      "x": 13.7,
+      "y": 0,
+      "z": -2.12,
+      "yaw": -23,
+      "size": [
+        0.16,
+        0.039,
+        0.23
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "办公室西北角受潮",
+      "id": "room/watch/aftermath/book-1"
+    },
+    {
+      "asset": "ruined-crate",
+      "name": "开裂补给木箱",
+      "room": "foyer",
+      "parent": "site",
+      "profile": "prop",
+      "x": 12.94,
+      "y": 0,
+      "z": 2.36,
+      "yaw": 0,
+      "size": [
+        0.6,
+        0.4158,
+        0.45
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "入口急救分发结束后的遗留物",
+      "id": "room/foyer/aftermath/ruined-crate-1"
+    },
+    {
+      "asset": "empty-aid-tray",
+      "name": "拆封急救补给托盘",
+      "room": "foyer",
+      "parent": "site",
+      "profile": "prop",
+      "x": 12.94,
+      "y": 0,
+      "z": 2.8,
+      "yaw": 0,
+      "size": [
+        0.44,
+        0.1034,
+        0.32
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "入口急救分发结束后的遗留物",
+      "id": "room/foyer/aftermath/empty-aid-tray-1"
+    },
+    {
+      "asset": "medical-box",
+      "name": "密封补给箱",
+      "room": "foyer",
+      "parent": "site",
+      "profile": "prop",
+      "x": 12.94,
+      "y": 0,
+      "z": 3.24,
+      "yaw": -23,
+      "size": [
+        0.35,
+        0.18,
+        0.2381
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "入口急救分发结束后的遗留物",
+      "id": "room/foyer/aftermath/medical-box-1"
+    },
+    {
+      "asset": "damp-records",
+      "name": "散落受潮值勤文件",
+      "room": "foyer",
+      "parent": "site",
+      "profile": "prop",
+      "x": 11.82,
+      "y": 0,
+      "z": 3.08,
+      "yaw": 7,
+      "size": [
+        0.5395,
+        0.0251,
+        0.3803
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "入口急救分发结束后的遗留物",
+      "id": "room/foyer/aftermath/damp-records-1"
+    },
+    {
+      "asset": "plaster-fall",
+      "name": "脱落抹灰残片",
+      "room": "foyer",
+      "parent": "site",
+      "profile": "prop",
+      "x": 19.8,
+      "y": 0,
+      "z": 7.1,
+      "yaw": -8,
+      "size": [
+        0.7378,
+        0.2375,
+        0.5196
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "候车者未带走的行李与杂物",
+      "id": "room/foyer/aftermath/plaster-fall-1"
+    },
+    {
+      "asset": "abandoned-duffel",
+      "name": "遗留布包",
+      "room": "foyer",
+      "parent": "site",
+      "profile": "prop",
+      "x": 20.12,
+      "y": 0,
+      "z": 7.7928,
+      "yaw": 16,
+      "size": [
+        0.5044,
+        0.2772,
+        0.2931
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "候车者未带走的行李与杂物",
+      "id": "room/foyer/aftermath/abandoned-duffel-1"
+    },
+    {
+      "asset": "magazine",
+      "name": "杂志",
+      "room": "foyer",
+      "parent": "site",
+      "profile": "prop",
+      "x": 19.64,
+      "y": 0,
+      "z": 8.0571,
+      "yaw": -23,
+      "size": [
+        0.21,
+        0.015,
+        0.28
+      ],
+      "solid": false,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "候车者未带走的行李与杂物",
+      "id": "room/foyer/aftermath/magazine-1"
+    },
+    {
+      "asset": "food-can",
+      "name": "罐头",
+      "room": "foyer",
+      "parent": "site",
+      "profile": "prop",
+      "x": 20.52,
+      "y": 0,
+      "z": 7.78,
+      "yaw": 7,
+      "size": [
+        0.084,
+        0.11,
+        0.084
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "候车者未带走的行李与杂物",
+      "id": "room/foyer/aftermath/food-can-1"
+    },
+    {
+      "asset": "bowl",
+      "name": "碗",
+      "room": "kitchen",
+      "parent": "table",
+      "profile": "semantic",
+      "x": 5.04,
+      "y": 0.73,
+      "z": -6.5672,
+      "yaw": -9,
+      "size": [
+        0.16,
+        0.078,
+        0.16
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/kitchen/aftermath/bowl-1"
+    },
+    {
+      "asset": "food-can",
+      "name": "罐头",
+      "room": "kitchen",
+      "parent": "table",
+      "profile": "semantic",
+      "x": 5.232,
+      "y": 0.73,
+      "z": -6.5672,
+      "yaw": 0,
+      "size": [
+        0.084,
+        0.11,
+        0.084
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/kitchen/aftermath/food-can-2"
+    },
+    {
+      "asset": "food-can",
+      "name": "罐头",
+      "room": "kitchen",
+      "parent": "table",
+      "profile": "semantic",
+      "x": 5.4239999999999995,
+      "y": 0.73,
+      "z": -6.5672,
+      "yaw": 9,
+      "size": [
+        0.084,
+        0.11,
+        0.084
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/kitchen/aftermath/food-can-3"
+    },
+    {
+      "asset": "mug",
+      "name": "马克杯",
+      "room": "kitchen",
+      "parent": "table",
+      "profile": "semantic",
+      "x": 5.616,
+      "y": 0.73,
+      "z": -6.5672,
+      "yaw": -9,
+      "size": [
+        0.1235,
+        0.1,
+        0.095
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/kitchen/aftermath/mug-1"
+    },
+    {
+      "asset": "dishcloth",
+      "name": "抹布",
+      "room": "kitchen",
+      "parent": "table",
+      "profile": "semantic",
+      "x": 6,
+      "y": 0.73,
+      "z": -6.5672,
+      "yaw": 9,
+      "size": [
+        0.245,
+        0.0282,
+        0.2058
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/kitchen/aftermath/dishcloth-2"
+    },
+    {
+      "asset": "cutting-board",
+      "name": "砧板",
+      "room": "kitchen",
+      "parent": "table",
+      "profile": "semantic",
+      "x": 6.96,
+      "y": 0.73,
+      "z": -6.444799999999999,
+      "yaw": 9,
+      "size": [
+        0.37,
+        0.023,
+        0.26
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/kitchen/aftermath/cutting-board-1"
+    },
+    {
+      "asset": "napkins",
+      "name": "纸巾座",
+      "room": "kitchen",
+      "parent": "table",
+      "profile": "semantic",
+      "x": 6.384,
+      "y": 0.73,
+      "z": -6.5672,
+      "yaw": 0,
+      "size": [
+        0.14,
+        0.11,
+        0.06
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/kitchen/aftermath/napkins-1"
+    },
+    {
+      "asset": "clipboard",
+      "name": "记录夹",
+      "room": "meeting",
+      "parent": "conference",
+      "profile": "semantic",
+      "x": 5.856,
+      "y": 0.73,
+      "z": 7.9244,
+      "yaw": -9,
+      "size": [
+        0.23,
+        0.018,
+        0.32
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/meeting/aftermath/clipboard-1"
+    },
+    {
+      "asset": "radio",
+      "name": "电台",
+      "room": "meeting",
+      "parent": "conference",
+      "profile": "semantic",
+      "x": 6.576,
+      "y": 0.73,
+      "z": 7.8488,
+      "yaw": 0,
+      "size": [
+        0.27,
+        0.0913,
+        0.1882
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/meeting/aftermath/radio-1"
+    },
+    {
+      "asset": "cup",
+      "name": "床头水杯",
+      "room": "meeting",
+      "parent": "conference",
+      "profile": "semantic",
+      "x": 5.28,
+      "y": 0.73,
+      "z": 7.7732,
+      "yaw": -9,
+      "size": [
+        0.081,
+        0.115,
+        0.081
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/meeting/aftermath/cup-1"
+    },
+    {
+      "asset": "stationery",
+      "name": "文具盘",
+      "room": "meeting",
+      "parent": "conference",
+      "profile": "semantic",
+      "x": 6.72,
+      "y": 0.73,
+      "z": 8.0756,
+      "yaw": 9,
+      "size": [
+        0.25,
+        0.0237,
+        0.17
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/meeting/aftermath/stationery-1"
+    },
+    {
+      "asset": "pen",
+      "name": "记录笔",
+      "room": "meeting",
+      "parent": "conference",
+      "profile": "semantic",
+      "x": 5.712,
+      "y": 0.73,
+      "z": 7.8488,
+      "yaw": 0,
+      "size": [
+        0.0099,
+        0.0117,
+        0.14
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/meeting/aftermath/pen-1"
+    },
+    {
+      "asset": "mug",
+      "name": "马克杯",
+      "room": "watch",
+      "parent": "desk",
+      "profile": "semantic",
+      "x": 17.12,
+      "y": 0.75,
+      "z": -1.7628,
+      "yaw": -9,
+      "size": [
+        0.1235,
+        0.1,
+        0.095
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/watch/aftermath/mug-1"
+    },
+    {
+      "asset": "radio",
+      "name": "电台",
+      "room": "watch",
+      "parent": "desk",
+      "profile": "semantic",
+      "x": 17.12,
+      "y": 0.75,
+      "z": -1.5,
+      "yaw": -9,
+      "size": [
+        0.27,
+        0.0913,
+        0.1882
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/watch/aftermath/radio-1"
+    },
+    {
+      "asset": "pen",
+      "name": "记录笔",
+      "room": "watch",
+      "parent": "desk",
+      "profile": "semantic",
+      "x": 16.4,
+      "y": 0.75,
+      "z": -1.7628,
+      "yaw": -9,
+      "size": [
+        0.0099,
+        0.0117,
+        0.14
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/watch/aftermath/pen-1"
+    },
+    {
+      "asset": "coupling",
+      "name": "水带接口",
+      "room": "workshop",
+      "parent": "worktable",
+      "profile": "semantic",
+      "x": -16.72,
+      "y": 0.9,
+      "z": -7.088000000000001,
+      "yaw": -9,
+      "size": [
+        0.11,
+        0.1,
+        0.1
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/workshop/aftermath/coupling-2"
+    },
+    {
+      "asset": "nozzle",
+      "name": "喷嘴",
+      "room": "workshop",
+      "parent": "worktable",
+      "profile": "semantic",
+      "x": -16.432,
+      "y": 0.9,
+      "z": -7.088000000000001,
+      "yaw": 9,
+      "size": [
+        0.32,
+        0.1,
+        0.1
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/workshop/aftermath/nozzle-2"
+    },
+    {
+      "asset": "rag",
+      "name": "擦布",
+      "room": "workshop",
+      "parent": "worktable",
+      "profile": "semantic",
+      "x": -15.424,
+      "y": 0.9,
+      "z": -6.992000000000001,
+      "yaw": 0,
+      "size": [
+        0.2646,
+        0.0376,
+        0.2058
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/workshop/aftermath/rag-2"
+    },
+    {
+      "asset": "seal-box",
+      "name": "密封圈盒",
+      "room": "workshop",
+      "parent": "worktable",
+      "profile": "semantic",
+      "x": -16.288,
+      "y": 0.9,
+      "z": -6.896000000000001,
+      "yaw": 9,
+      "size": [
+        0.17,
+        0.042,
+        0.12
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/workshop/aftermath/seal-box-1"
+    },
+    {
+      "asset": "coupling",
+      "name": "水带接口",
+      "room": "workshop",
+      "parent": "bench",
+      "profile": "semantic",
+      "x": -9.976,
+      "y": 0.9,
+      "z": -5.338000000000001,
+      "yaw": 0,
+      "size": [
+        0.11,
+        0.1,
+        0.1
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/workshop/aftermath/coupling-3"
+    },
+    {
+      "asset": "hose-cap",
+      "name": "接口盖",
+      "room": "workshop",
+      "parent": "bench",
+      "profile": "semantic",
+      "x": -10.120000000000001,
+      "y": 0.9,
+      "z": -5.338000000000001,
+      "yaw": -9,
+      "size": [
+        0.095,
+        0.0884,
+        0.035
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/workshop/aftermath/hose-cap-1"
+    },
+    {
+      "asset": "spanner",
+      "name": "接头扳手",
+      "room": "workshop",
+      "parent": "bench",
+      "profile": "semantic",
+      "x": -9.832,
+      "y": 0.9,
+      "z": -5.338000000000001,
+      "yaw": 9,
+      "size": [
+        0.075,
+        0.28,
+        0.026
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/workshop/aftermath/spanner-1"
+    },
+    {
+      "asset": "wash-gloves",
+      "name": "厚手套",
+      "room": "decon",
+      "parent": "sink",
+      "profile": "semantic",
+      "x": -2.1079999999999997,
+      "y": 0.88,
+      "z": 9.7656,
+      "yaw": 180,
+      "size": [
+        0.1196,
+        0.021,
+        0.2842
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/decon/aftermath/wash-gloves-2"
+    },
+    {
+      "asset": "spray",
+      "name": "冲洗喷头",
+      "room": "decon",
+      "parent": "sink",
+      "profile": "semantic",
+      "x": -2.3,
+      "y": 0.88,
+      "z": 9.8484,
+      "yaw": 189,
+      "size": [
+        0.0688,
+        0.192,
+        0.043
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/decon/aftermath/spray-1"
+    },
+    {
+      "asset": "scrub-brush",
+      "name": "刷具",
+      "room": "decon",
+      "parent": "sink",
+      "profile": "semantic",
+      "x": -2.492,
+      "y": 0.88,
+      "z": 9.8484,
+      "yaw": 180,
+      "size": [
+        0.0768,
+        0.2208,
+        0.0565
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/decon/aftermath/scrub-brush-1"
+    },
+    {
+      "asset": "torch",
+      "name": "手电",
+      "room": "gear",
+      "parent": "lockers",
+      "profile": "semantic",
+      "x": -3.66,
+      "y": 0.45,
+      "z": -0.24399999999999963,
+      "yaw": -9,
+      "size": [
+        0.055,
+        0.1496,
+        0.055
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/gear/aftermath/torch-1"
+    },
+    {
+      "asset": "goggles",
+      "name": "护目镜",
+      "room": "gear",
+      "parent": "lockers",
+      "profile": "semantic",
+      "x": -3.132,
+      "y": 0.45,
+      "z": -0.24399999999999963,
+      "yaw": 0,
+      "size": [
+        0.1764,
+        0.0704,
+        0.0604
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/gear/aftermath/goggles-1"
+    },
+    {
+      "asset": "food-can",
+      "name": "罐头",
+      "room": "lounge",
+      "parent": "room/lounge/coffee-table-1",
+      "profile": "semantic",
+      "x": 14.564,
+      "y": 0.42,
+      "z": -8.4924,
+      "yaw": -9,
+      "size": [
+        0.084,
+        0.11,
+        0.084
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/lounge/aftermath/food-can-2"
+    },
+    {
+      "asset": "cup",
+      "name": "床头水杯",
+      "room": "lounge",
+      "parent": "room/lounge/coffee-table-1",
+      "profile": "semantic",
+      "x": 14.7384,
+      "y": 0.42,
+      "z": -8.4924,
+      "yaw": 9,
+      "size": [
+        0.081,
+        0.115,
+        0.081
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/lounge/aftermath/cup-2"
+    },
+    {
+      "asset": "book",
+      "name": "书",
+      "room": "lounge",
+      "parent": "room/lounge/coffee-table-1",
+      "profile": "semantic",
+      "x": 15,
+      "y": 0.42,
+      "z": -8.3508,
+      "yaw": 0,
+      "size": [
+        0.16,
+        0.039,
+        0.23
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/lounge/aftermath/book-2"
+    },
+    {
+      "asset": "food-can",
+      "name": "罐头",
+      "room": "kitchen",
+      "parent": "room/kitchen/base-cab-1",
+      "profile": "semantic",
+      "x": 5.956,
+      "y": 0.9,
+      "z": -10.005999999999998,
+      "yaw": -9,
+      "size": [
+        0.084,
+        0.11,
+        0.084
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/kitchen/aftermath/food-can-4"
+    },
+    {
+      "asset": "dish-soap",
+      "name": "洗洁精",
+      "room": "kitchen",
+      "parent": "room/kitchen/base-cab-1",
+      "profile": "semantic",
+      "x": 6.0856,
+      "y": 0.9,
+      "z": -10.005999999999998,
+      "yaw": 9,
+      "size": [
+        0.078,
+        0.23,
+        0.061
+      ],
+      "solid": false,
+      "socket": "支撑面",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "FUR-PAIR-01 / ART-SNAP-01",
+      "story": "中断使用后遗留，按实际台面安装",
+      "id": "room/kitchen/aftermath/dish-soap-1"
+    },
+    {
+      "asset": "parts-rack",
+      "name": "备件架",
+      "room": "workshop",
+      "parent": "site",
+      "profile": "prop",
+      "x": -7,
+      "y": 0,
+      "z": -8.8,
+      "yaw": -90,
+      "size": [
+        1.3,
+        1.9,
+        0.55
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "拆泵备件架，处于试泵台可视范围",
+      "id": "room/workshop/aftermath/parts-rack-1"
+    },
+    {
+      "asset": "workbench",
+      "name": "工作台",
+      "room": "workshop",
+      "parent": "site",
+      "profile": "prop",
+      "x": -14.2157,
+      "y": 0,
+      "z": -4.84,
+      "yaw": 270,
+      "size": [
+        1.8,
+        0.9,
+        0.8
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "靠南的拆修工作站",
+      "id": "room/workshop/aftermath/workbench-1"
+    },
+    {
+      "asset": "toolbox-cart",
+      "name": "工具柜",
+      "room": "workshop",
+      "parent": "site",
+      "profile": "prop",
+      "x": -10.1,
+      "y": 0,
+      "z": -8.1,
+      "yaw": 0,
+      "size": [
+        0.69,
+        0.84,
+        0.4969
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "试泵待修工具车",
+      "id": "room/workshop/aftermath/toolbox-cart-1"
+    },
+    {
+      "asset": "compressor",
+      "name": "空压机外壳",
+      "room": "workshop",
+      "parent": "site",
+      "profile": "prop",
+      "x": -14.9636,
+      "y": 0,
+      "z": -5.3758,
+      "yaw": 90,
+      "size": [
+        0.8526,
+        0.8059,
+        0.572
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "工作站旁断电压缩机",
+      "id": "room/workshop/aftermath/compressor-1"
+    },
+    {
+      "asset": "parts-drawers",
+      "name": "紧固件抽屉柜",
+      "room": "workshop",
+      "parent": "site",
+      "profile": "prop",
+      "x": -7,
+      "y": 0,
+      "z": -7.6,
+      "yaw": -90,
+      "size": [
+        0.43,
+        0.32,
+        0.2028
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "工坊分类零件箱",
+      "id": "room/workshop/aftermath/parts-drawers-1"
+    },
+    {
+      "asset": "supply-rack",
+      "name": "耗材架",
+      "room": "garage",
+      "parent": "site",
+      "profile": "prop",
+      "x": -8.1,
+      "y": 0,
+      "z": -2.8,
+      "yaw": 180,
+      "size": [
+        0.9227,
+        1.56,
+        0.45
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "车厅北侧应急耗材整备带",
+      "id": "room/garage/aftermath/supply-rack-1"
+    },
+    {
+      "asset": "fill-cabinet",
+      "name": "充装柜",
+      "room": "garage",
+      "parent": "site",
+      "profile": "prop",
+      "x": -19,
+      "y": 0,
+      "z": -2.7,
+      "yaw": 0,
+      "size": [
+        0.88,
+        1.34,
+        0.6895
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "消防呼吸瓶充装柜",
+      "id": "room/garage/aftermath/fill-cabinet-1"
+    },
+    {
+      "asset": "utility-cart",
+      "name": "搬运车",
+      "room": "garage",
+      "parent": "site",
+      "profile": "prop",
+      "x": -19.8,
+      "y": 0,
+      "z": 5.7,
+      "yaw": 90,
+      "size": [
+        0.61,
+        0.9,
+        1.03
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "水带检修周转车，停靠墙边",
+      "id": "room/garage/aftermath/utility-cart-1"
+    },
+    {
+      "asset": "cylinder-cart",
+      "name": "气瓶车",
+      "room": "garage",
+      "parent": "site",
+      "profile": "prop",
+      "x": -7.9,
+      "y": 0,
+      "z": 6.7,
+      "yaw": 0,
+      "size": [
+        0.51,
+        1.1,
+        0.65
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "待换气瓶车",
+      "id": "room/garage/aftermath/cylinder-cart-1"
+    },
+    {
+      "asset": "supply-rack",
+      "name": "耗材架",
+      "room": "storage",
+      "parent": "site",
+      "profile": "prop",
+      "x": -2.64,
+      "y": 0,
+      "z": -8.9,
+      "yaw": 0,
+      "size": [
+        0.9227,
+        1.56,
+        0.45
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "临时扩展急救消耗品架",
+      "id": "room/storage/aftermath/supply-rack-1"
+    },
+    {
+      "asset": "mask-cubby",
+      "name": "面罩格架",
+      "room": "gear",
+      "parent": "site",
+      "profile": "prop",
+      "x": -1.8131,
+      "y": 0,
+      "z": -5.6131,
+      "yaw": 0,
+      "size": [
+        0.8839,
+        1.5,
+        0.41
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "面罩与呼吸器附件格架",
+      "id": "room/gear/aftermath/mask-cubby-1"
+    },
+    {
+      "asset": "drying-rack",
+      "name": "晾架",
+      "room": "decon",
+      "parent": "site",
+      "profile": "prop",
+      "x": -5.2,
+      "y": 0,
+      "z": 7,
+      "yaw": 90,
+      "size": [
+        1.1,
+        1.6,
+        0.49
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "停止运作的晾干装备架",
+      "id": "room/decon/aftermath/drying-rack-1"
+    },
+    {
+      "asset": "laundry-table",
+      "name": "叠衣台",
+      "room": "decon",
+      "parent": "site",
+      "profile": "prop",
+      "x": -2.32,
+      "y": 0,
+      "z": 1.2457,
+      "yaw": 0,
+      "size": [
+        1.1,
+        0.89,
+        0.63
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "湿区分拣工作台",
+      "id": "room/decon/aftermath/laundry-table-1"
+    },
+    {
+      "asset": "supply-rack",
+      "name": "耗材架",
+      "room": "kitchen",
+      "parent": "site",
+      "profile": "prop",
+      "x": 8,
+      "y": 0,
+      "z": -4.4,
+      "yaw": 180,
+      "size": [
+        0.9227,
+        1.56,
+        0.45
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "应急食品与净水储备架",
+      "id": "room/kitchen/aftermath/supply-rack-1"
+    },
+    {
+      "asset": "bookcase",
+      "name": "书架",
+      "room": "lounge",
+      "parent": "site",
+      "profile": "prop",
+      "x": 15.9,
+      "y": 0,
+      "z": -4.2,
+      "yaw": 180,
+      "size": [
+        1.0096,
+        1.71,
+        0.32
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "临时借阅和遗留记录书架",
+      "id": "room/lounge/aftermath/bookcase-1"
+    },
+    {
+      "asset": "end-table",
+      "name": "边几",
+      "room": "lounge",
+      "parent": "site",
+      "profile": "prop",
+      "x": 12.2636,
+      "y": 0,
+      "z": -9.0758,
+      "yaw": 0,
+      "size": [
+        0.46,
+        0.54,
+        0.43
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "地铺旁应急生活台",
+      "id": "room/lounge/aftermath/end-table-1"
+    },
+    {
+      "asset": "linen-rack",
+      "name": "织物架",
+      "room": "dorm",
+      "parent": "site",
+      "profile": "prop",
+      "x": 7.88,
+      "y": 0,
+      "z": -3.1114,
+      "yaw": 90,
+      "size": [
+        0.92,
+        1.52,
+        0.42
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "寝具与个人补给收纳架",
+      "id": "room/dorm/aftermath/linen-rack-1"
+    },
+    {
+      "asset": "linen-rack",
+      "name": "织物架",
+      "room": "bath",
+      "parent": "site",
+      "profile": "prop",
+      "x": 6.4,
+      "y": 0,
+      "z": 3.65,
+      "yaw": 180,
+      "size": [
+        0.92,
+        1.52,
+        0.42
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "湿区备用清洁织物架",
+      "id": "room/bath/aftermath/linen-rack-1"
+    },
+    {
+      "asset": "supply-rack",
+      "name": "耗材架",
+      "room": "meeting",
+      "parent": "site",
+      "profile": "prop",
+      "x": 2.44,
+      "y": 0,
+      "z": 7.1157,
+      "yaw": 180,
+      "size": [
+        0.9227,
+        1.56,
+        0.45
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "避难点临时补给架",
+      "id": "room/meeting/aftermath/supply-rack-1"
+    },
+    {
+      "asset": "files",
+      "name": "文件柜",
+      "room": "meeting",
+      "parent": "site",
+      "profile": "prop",
+      "x": 9.3,
+      "y": 0,
+      "z": 8.2,
+      "yaw": -90,
+      "size": [
+        0.49,
+        1.22,
+        0.6287
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "撤离登记档案柜",
+      "id": "room/meeting/aftermath/files-1"
+    },
+    {
+      "asset": "open-shelf",
+      "name": "开放搁架",
+      "room": "watch",
+      "parent": "site",
+      "profile": "prop",
+      "x": 14.2,
+      "y": 0,
+      "z": -3.3,
+      "yaw": 0,
+      "size": [
+        0.72,
+        0.66,
+        0.24
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "值守通信附件架",
+      "id": "room/watch/aftermath/open-shelf-1"
+    },
+    {
+      "asset": "files",
+      "name": "文件柜",
+      "room": "watch",
+      "parent": "site",
+      "profile": "prop",
+      "x": 19.3,
+      "y": 0,
+      "z": -0.1,
+      "yaw": 180,
+      "size": [
+        0.49,
+        1.22,
+        0.6287
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "失联人员和设备档案",
+      "id": "room/watch/aftermath/files-1"
+    },
+    {
+      "asset": "display-case",
+      "name": "展示柜",
+      "room": "foyer",
+      "parent": "site",
+      "profile": "prop",
+      "x": 17.8,
+      "y": 0,
+      "z": 2,
+      "yaw": 0,
+      "size": [
+        0.89,
+        1.65,
+        0.4664
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "站史与遗留告示柜",
+      "id": "room/foyer/aftermath/display-case-1"
+    },
+    {
+      "asset": "supply-rack",
+      "name": "耗材架",
+      "room": "foyer",
+      "parent": "site",
+      "profile": "prop",
+      "x": 18.66,
+      "y": 0,
+      "z": 7.7,
+      "yaw": 270,
+      "size": [
+        0.9227,
+        1.56,
+        0.45
+      ],
+      "solid": true,
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "PLACE / ART-SNAP-01–04",
+      "story": "入口急救与配给补给架",
+      "id": "room/foyer/aftermath/supply-rack-1"
+    },
+    {
+      "asset": "seal-box",
+      "name": "密封圈盒",
+      "room": "workshop",
+      "parent": "room/workshop/parts-rack-1",
+      "profile": "semantic",
+      "x": -13.1055,
+      "y": 0.1197,
+      "z": -9.975,
+      "yaw": 0,
+      "size": [
+        0.17,
+        0.042,
+        0.12
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/workshop/aftermath/seal-box-2"
+    },
+    {
+      "asset": "parts-pan",
+      "name": "零件盘",
+      "room": "workshop",
+      "parent": "room/workshop/parts-rack-1",
+      "profile": "semantic",
+      "x": -12.4945,
+      "y": 0.1197,
+      "z": -9.975,
+      "yaw": 0,
+      "size": [
+        0.34,
+        0.055,
+        0.19
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/workshop/aftermath/parts-pan-1"
+    },
+    {
+      "asset": "tote",
+      "name": "周转箱",
+      "room": "workshop",
+      "parent": "room/workshop/parts-rack-1",
+      "profile": "semantic",
+      "x": -13.1055,
+      "y": 0.6897,
+      "z": -9.975,
+      "yaw": 0,
+      "size": [
+        0.46,
+        0.28,
+        0.3312
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/workshop/aftermath/tote-1"
+    },
+    {
+      "asset": "coupling",
+      "name": "水带接口",
+      "room": "workshop",
+      "parent": "room/workshop/parts-rack-1",
+      "profile": "semantic",
+      "x": -12.4945,
+      "y": 0.6897,
+      "z": -9.975,
+      "yaw": 0,
+      "size": [
+        0.11,
+        0.1,
+        0.1
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/workshop/aftermath/coupling-4"
+    },
+    {
+      "asset": "medical-box",
+      "name": "密封补给箱",
+      "room": "workshop",
+      "parent": "room/workshop/parts-rack-1",
+      "profile": "semantic",
+      "x": -13.1055,
+      "y": 1.2597,
+      "z": -9.975,
+      "yaw": 0,
+      "size": [
+        0.35,
+        0.18,
+        0.2381
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/workshop/aftermath/medical-box-1"
+    },
+    {
+      "asset": "nozzle",
+      "name": "喷嘴",
+      "room": "workshop",
+      "parent": "room/workshop/parts-rack-1",
+      "profile": "semantic",
+      "x": -12.4945,
+      "y": 1.2597,
+      "z": -9.975,
+      "yaw": 0,
+      "size": [
+        0.32,
+        0.1,
+        0.1
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/workshop/aftermath/nozzle-3"
+    },
+    {
+      "asset": "medical-box",
+      "name": "密封补给箱",
+      "room": "storage",
+      "parent": "shelf",
+      "profile": "semantic",
+      "x": -3.6945,
+      "y": 0.1197,
+      "z": -9.985,
+      "yaw": 0,
+      "size": [
+        0.35,
+        0.18,
+        0.2381
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/storage/aftermath/medical-box-2"
+    },
+    {
+      "asset": "food-bag",
+      "name": "食品袋",
+      "room": "storage",
+      "parent": "shelf",
+      "profile": "semantic",
+      "x": -4.3055,
+      "y": 0.6897,
+      "z": -9.985,
+      "yaw": 0,
+      "size": [
+        0.1598,
+        0.2646,
+        0.0948
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/storage/aftermath/food-bag-2"
+    },
+    {
+      "asset": "food-can",
+      "name": "罐头",
+      "room": "storage",
+      "parent": "shelf",
+      "profile": "semantic",
+      "x": -4,
+      "y": 0.6897,
+      "z": -9.985,
+      "yaw": 0,
+      "size": [
+        0.084,
+        0.11,
+        0.084
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/storage/aftermath/food-can-2"
+    },
+    {
+      "asset": "glove-box",
+      "name": "手套盒",
+      "room": "storage",
+      "parent": "shelf",
+      "profile": "semantic",
+      "x": -4.3055,
+      "y": 1.2597,
+      "z": -9.985,
+      "yaw": 0,
+      "size": [
+        0.23,
+        0.1284,
+        0.09
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/storage/aftermath/glove-box-1"
+    },
+    {
+      "asset": "masks",
+      "name": "口罩盒",
+      "room": "storage",
+      "parent": "shelf",
+      "profile": "semantic",
+      "x": -4,
+      "y": 1.2597,
+      "z": -9.985,
+      "yaw": 0,
+      "size": [
+        0.19,
+        0.11,
+        0.1035
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/storage/aftermath/masks-1"
+    },
+    {
+      "asset": "medical-box",
+      "name": "密封补给箱",
+      "room": "storage",
+      "parent": "room/storage/parts-rack-2",
+      "profile": "semantic",
+      "x": -2.9445,
+      "y": 0.1197,
+      "z": -6.735,
+      "yaw": 180,
+      "size": [
+        0.35,
+        0.18,
+        0.2381
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/storage/aftermath/medical-box-3"
+    },
+    {
+      "asset": "dressing",
+      "name": "敷料包",
+      "room": "storage",
+      "parent": "room/storage/parts-rack-2",
+      "profile": "semantic",
+      "x": -3.5555,
+      "y": 0.1197,
+      "z": -6.735,
+      "yaw": 180,
+      "size": [
+        0.197,
+        0.0693,
+        0.144
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/storage/aftermath/dressing-2"
+    },
+    {
+      "asset": "glove-box",
+      "name": "手套盒",
+      "room": "storage",
+      "parent": "room/storage/parts-rack-2",
+      "profile": "semantic",
+      "x": -3.25,
+      "y": 1.2597,
+      "z": -6.735,
+      "yaw": 180,
+      "size": [
+        0.23,
+        0.1284,
+        0.09
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/storage/aftermath/glove-box-2"
+    },
+    {
+      "asset": "book",
+      "name": "书",
+      "room": "lounge",
+      "parent": "room/lounge/bookcase-1",
+      "profile": "semantic",
+      "x": 17.605,
+      "y": 0.10773,
+      "z": -4.8438,
+      "yaw": -90,
+      "size": [
+        0.16,
+        0.039,
+        0.23
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/lounge/aftermath/book-3"
+    },
+    {
+      "asset": "radio",
+      "name": "电台",
+      "room": "lounge",
+      "parent": "room/lounge/bookcase-1",
+      "profile": "semantic",
+      "x": 17.605,
+      "y": 1.13373,
+      "z": -4.8438,
+      "yaw": -90,
+      "size": [
+        0.27,
+        0.0913,
+        0.1882
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/lounge/aftermath/radio-1"
+    },
+    {
+      "asset": "cup",
+      "name": "床头水杯",
+      "room": "lounge",
+      "parent": "room/lounge/bookcase-1",
+      "profile": "semantic",
+      "x": 17.605,
+      "y": 1.13373,
+      "z": -4.4162,
+      "yaw": -90,
+      "size": [
+        0.081,
+        0.115,
+        0.081
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/lounge/aftermath/cup-3"
+    },
+    {
+      "asset": "seal-box",
+      "name": "密封圈盒",
+      "room": "workshop",
+      "parent": "room/workshop/aftermath/parts-rack-1",
+      "profile": "semantic",
+      "x": -7.015,
+      "y": 0.1197,
+      "z": -9.1055,
+      "yaw": -90,
+      "size": [
+        0.17,
+        0.042,
+        0.12
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/workshop/aftermath/seal-box-3"
+    },
+    {
+      "asset": "parts-pan",
+      "name": "零件盘",
+      "room": "workshop",
+      "parent": "room/workshop/aftermath/parts-rack-1",
+      "profile": "semantic",
+      "x": -7.015,
+      "y": 0.1197,
+      "z": -8.4945,
+      "yaw": -90,
+      "size": [
+        0.34,
+        0.055,
+        0.19
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/workshop/aftermath/parts-pan-2"
+    },
+    {
+      "asset": "tote",
+      "name": "周转箱",
+      "room": "workshop",
+      "parent": "room/workshop/aftermath/parts-rack-1",
+      "profile": "semantic",
+      "x": -7.015,
+      "y": 0.6897,
+      "z": -9.1055,
+      "yaw": -90,
+      "size": [
+        0.46,
+        0.28,
+        0.3312
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/workshop/aftermath/tote-2"
+    },
+    {
+      "asset": "coupling",
+      "name": "水带接口",
+      "room": "workshop",
+      "parent": "room/workshop/aftermath/parts-rack-1",
+      "profile": "semantic",
+      "x": -7.015,
+      "y": 0.6897,
+      "z": -8.4945,
+      "yaw": -90,
+      "size": [
+        0.11,
+        0.1,
+        0.1
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/workshop/aftermath/coupling-5"
+    },
+    {
+      "asset": "medical-box",
+      "name": "密封补给箱",
+      "room": "workshop",
+      "parent": "room/workshop/aftermath/parts-rack-1",
+      "profile": "semantic",
+      "x": -7.015,
+      "y": 1.2597,
+      "z": -9.1055,
+      "yaw": -90,
+      "size": [
+        0.35,
+        0.18,
+        0.2381
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/workshop/aftermath/medical-box-2"
+    },
+    {
+      "asset": "nozzle",
+      "name": "喷嘴",
+      "room": "workshop",
+      "parent": "room/workshop/aftermath/parts-rack-1",
+      "profile": "semantic",
+      "x": -7.015,
+      "y": 1.2597,
+      "z": -8.4945,
+      "yaw": -90,
+      "size": [
+        0.32,
+        0.1,
+        0.1
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/workshop/aftermath/nozzle-4"
+    },
+    {
+      "asset": "medical-box",
+      "name": "密封补给箱",
+      "room": "garage",
+      "parent": "room/garage/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": -7.8908,
+      "y": 0.09828,
+      "z": -2.815,
+      "yaw": 180,
+      "size": [
+        0.35,
+        0.18,
+        0.2381
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/garage/aftermath/medical-box-1"
+    },
+    {
+      "asset": "food-bag",
+      "name": "食品袋",
+      "room": "garage",
+      "parent": "room/garage/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": -8.3091,
+      "y": 0.09828,
+      "z": -2.815,
+      "yaw": 180,
+      "size": [
+        0.1598,
+        0.2646,
+        0.0948
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/garage/aftermath/food-bag-1"
+    },
+    {
+      "asset": "packed-hose",
+      "name": "折叠水带",
+      "room": "garage",
+      "parent": "room/garage/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": -8.1,
+      "y": 0.56628,
+      "z": -2.815,
+      "yaw": 180,
+      "size": [
+        0.7388,
+        0.2376,
+        0.192
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/garage/aftermath/packed-hose-2"
+    },
+    {
+      "asset": "mask-bag",
+      "name": "面罩袋",
+      "room": "garage",
+      "parent": "room/garage/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": -7.8908,
+      "y": 1.03428,
+      "z": -2.815,
+      "yaw": 180,
+      "size": [
+        0.2813,
+        0.3564,
+        0.1282
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/garage/aftermath/mask-bag-1"
+    },
+    {
+      "asset": "medical-box",
+      "name": "密封补给箱",
+      "room": "storage",
+      "parent": "room/storage/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": -2.8492,
+      "y": 0.09828,
+      "z": -8.885,
+      "yaw": 0,
+      "size": [
+        0.35,
+        0.18,
+        0.2381
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/storage/aftermath/medical-box-4"
+    },
+    {
+      "asset": "dressing",
+      "name": "敷料包",
+      "room": "storage",
+      "parent": "room/storage/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": -2.4308,
+      "y": 0.09828,
+      "z": -8.885,
+      "yaw": 0,
+      "size": [
+        0.197,
+        0.0693,
+        0.144
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/storage/aftermath/dressing-3"
+    },
+    {
+      "asset": "food-bag",
+      "name": "食品袋",
+      "room": "storage",
+      "parent": "room/storage/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": -2.8492,
+      "y": 0.56628,
+      "z": -8.885,
+      "yaw": 0,
+      "size": [
+        0.1598,
+        0.2646,
+        0.0948
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/storage/aftermath/food-bag-3"
+    },
+    {
+      "asset": "food-can",
+      "name": "罐头",
+      "room": "storage",
+      "parent": "room/storage/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": -2.4308,
+      "y": 0.56628,
+      "z": -8.885,
+      "yaw": 0,
+      "size": [
+        0.084,
+        0.11,
+        0.084
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/storage/aftermath/food-can-3"
+    },
+    {
+      "asset": "glove-box",
+      "name": "手套盒",
+      "room": "storage",
+      "parent": "room/storage/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": -2.8492,
+      "y": 1.03428,
+      "z": -8.885,
+      "yaw": 0,
+      "size": [
+        0.23,
+        0.1284,
+        0.09
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/storage/aftermath/glove-box-3"
+    },
+    {
+      "asset": "masks",
+      "name": "口罩盒",
+      "room": "storage",
+      "parent": "room/storage/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": -2.4308,
+      "y": 1.03428,
+      "z": -8.885,
+      "yaw": 0,
+      "size": [
+        0.19,
+        0.11,
+        0.1035
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/storage/aftermath/masks-2"
+    },
+    {
+      "asset": "facepiece",
+      "name": "呼吸面罩",
+      "room": "gear",
+      "parent": "room/gear/aftermath/mask-cubby-1",
+      "profile": "semantic",
+      "x": -1.987,
+      "y": 0.0945,
+      "z": -5.5981,
+      "yaw": 0,
+      "size": [
+        0.1767,
+        0.2256,
+        0.1758
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/gear/aftermath/facepiece-1"
+    },
+    {
+      "asset": "mask-bag",
+      "name": "面罩袋",
+      "room": "gear",
+      "parent": "room/gear/aftermath/mask-cubby-1",
+      "profile": "semantic",
+      "x": -1.8131,
+      "y": 0.5445,
+      "z": -5.5981,
+      "yaw": 0,
+      "size": [
+        0.2813,
+        0.3564,
+        0.1282
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/gear/aftermath/mask-bag-2"
+    },
+    {
+      "asset": "gloves",
+      "name": "消防手套",
+      "room": "gear",
+      "parent": "room/gear/aftermath/mask-cubby-1",
+      "profile": "semantic",
+      "x": -1.987,
+      "y": 0.9945,
+      "z": -5.5981,
+      "yaw": 0,
+      "size": [
+        0.1104,
+        0.0273,
+        0.2548
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/gear/aftermath/gloves-2"
+    },
+    {
+      "asset": "torch",
+      "name": "手电",
+      "room": "gear",
+      "parent": "room/gear/aftermath/mask-cubby-1",
+      "profile": "semantic",
+      "x": -1.6392,
+      "y": 0.9945,
+      "z": -5.5981,
+      "yaw": 0,
+      "size": [
+        0.055,
+        0.1496,
+        0.055
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/gear/aftermath/torch-2"
+    },
+    {
+      "asset": "wash-gloves",
+      "name": "厚手套",
+      "room": "decon",
+      "parent": "room/decon/aftermath/drying-rack-1",
+      "profile": "semantic",
+      "x": -5.185,
+      "y": 0.1008,
+      "z": 7.2585,
+      "yaw": 90,
+      "size": [
+        0.1196,
+        0.021,
+        0.2842
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/decon/aftermath/wash-gloves-3"
+    },
+    {
+      "asset": "apron",
+      "name": "围裙",
+      "room": "decon",
+      "parent": "room/decon/aftermath/drying-rack-1",
+      "profile": "semantic",
+      "x": -5.185,
+      "y": 0.1008,
+      "z": 6.7415,
+      "yaw": 90,
+      "size": [
+        0.4,
+        0.0208,
+        0.3332
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/decon/aftermath/apron-2"
+    },
+    {
+      "asset": "detergent",
+      "name": "洗剂桶",
+      "room": "decon",
+      "parent": "room/decon/aftermath/drying-rack-1",
+      "profile": "semantic",
+      "x": -5.185,
+      "y": 0.5808,
+      "z": 7.2585,
+      "yaw": 90,
+      "size": [
+        0.21,
+        0.38,
+        0.15
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/decon/aftermath/detergent-2"
+    },
+    {
+      "asset": "spray",
+      "name": "冲洗喷头",
+      "room": "decon",
+      "parent": "room/decon/aftermath/drying-rack-1",
+      "profile": "semantic",
+      "x": -5.185,
+      "y": 0.5808,
+      "z": 6.7415,
+      "yaw": 90,
+      "size": [
+        0.0688,
+        0.192,
+        0.043
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/decon/aftermath/spray-2"
+    },
+    {
+      "asset": "rag",
+      "name": "擦布",
+      "room": "decon",
+      "parent": "room/decon/aftermath/drying-rack-1",
+      "profile": "semantic",
+      "x": -5.185,
+      "y": 1.0608,
+      "z": 7.2585,
+      "yaw": 90,
+      "size": [
+        0.2646,
+        0.0376,
+        0.2058
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/decon/aftermath/rag-2"
+    },
+    {
+      "asset": "glove-box",
+      "name": "手套盒",
+      "room": "decon",
+      "parent": "room/decon/aftermath/drying-rack-1",
+      "profile": "semantic",
+      "x": -5.185,
+      "y": 1.0608,
+      "z": 6.7415,
+      "yaw": 90,
+      "size": [
+        0.23,
+        0.1284,
+        0.09
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/decon/aftermath/glove-box-1"
+    },
+    {
+      "asset": "dry-food",
+      "name": "干粮箱",
+      "room": "kitchen",
+      "parent": "room/kitchen/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": 8.2091,
+      "y": 0.09828,
+      "z": -4.415,
+      "yaw": 180,
+      "size": [
+        0.29,
+        0.23,
+        0.1966
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/kitchen/aftermath/dry-food-2"
+    },
+    {
+      "asset": "food-bag",
+      "name": "食品袋",
+      "room": "kitchen",
+      "parent": "room/kitchen/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": 7.7908,
+      "y": 0.09828,
+      "z": -4.415,
+      "yaw": 180,
+      "size": [
+        0.1598,
+        0.2646,
+        0.0948
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/kitchen/aftermath/food-bag-2"
+    },
+    {
+      "asset": "food-can",
+      "name": "罐头",
+      "room": "kitchen",
+      "parent": "room/kitchen/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": 8.2091,
+      "y": 0.56628,
+      "z": -4.415,
+      "yaw": 180,
+      "size": [
+        0.084,
+        0.11,
+        0.084
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/kitchen/aftermath/food-can-5"
+    },
+    {
+      "asset": "food-can",
+      "name": "罐头",
+      "room": "kitchen",
+      "parent": "room/kitchen/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": 7.7908,
+      "y": 0.56628,
+      "z": -4.415,
+      "yaw": 180,
+      "size": [
+        0.084,
+        0.11,
+        0.084
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/kitchen/aftermath/food-can-6"
+    },
+    {
+      "asset": "drinks",
+      "name": "饮料箱",
+      "room": "kitchen",
+      "parent": "room/kitchen/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": 8,
+      "y": 1.03428,
+      "z": -4.415,
+      "yaw": 180,
+      "size": [
+        0.41,
+        0.23,
+        0.28
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/kitchen/aftermath/drinks-1"
+    },
+    {
+      "asset": "book",
+      "name": "书",
+      "room": "lounge",
+      "parent": "room/lounge/aftermath/bookcase-1",
+      "profile": "semantic",
+      "x": 16.1138,
+      "y": 0.10773,
+      "z": -4.215,
+      "yaw": 180,
+      "size": [
+        0.16,
+        0.039,
+        0.23
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/lounge/aftermath/book-4"
+    },
+    {
+      "asset": "book",
+      "name": "书",
+      "room": "lounge",
+      "parent": "room/lounge/aftermath/bookcase-1",
+      "profile": "semantic",
+      "x": 15.6861,
+      "y": 0.62073,
+      "z": -4.215,
+      "yaw": 180,
+      "size": [
+        0.16,
+        0.039,
+        0.23
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/lounge/aftermath/book-5"
+    },
+    {
+      "asset": "radio",
+      "name": "电台",
+      "room": "lounge",
+      "parent": "room/lounge/aftermath/bookcase-1",
+      "profile": "semantic",
+      "x": 16.1138,
+      "y": 1.13373,
+      "z": -4.215,
+      "yaw": 180,
+      "size": [
+        0.27,
+        0.0913,
+        0.1882
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/lounge/aftermath/radio-2"
+    },
+    {
+      "asset": "cup",
+      "name": "床头水杯",
+      "room": "lounge",
+      "parent": "room/lounge/aftermath/bookcase-1",
+      "profile": "semantic",
+      "x": 15.6861,
+      "y": 1.13373,
+      "z": -4.215,
+      "yaw": 180,
+      "size": [
+        0.081,
+        0.115,
+        0.081
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/lounge/aftermath/cup-4"
+    },
+    {
+      "asset": "sheets",
+      "name": "床单",
+      "room": "dorm",
+      "parent": "room/dorm/aftermath/linen-rack-1",
+      "profile": "semantic",
+      "x": 7.895,
+      "y": 0.09576,
+      "z": -3.1114,
+      "yaw": 90,
+      "size": [
+        0.4508,
+        0.0545,
+        0.3332
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/dorm/aftermath/sheets-1"
+    },
+    {
+      "asset": "book",
+      "name": "书",
+      "room": "dorm",
+      "parent": "room/dorm/aftermath/linen-rack-1",
+      "profile": "semantic",
+      "x": 7.895,
+      "y": 0.55176,
+      "z": -3.3276,
+      "yaw": 90,
+      "size": [
+        0.16,
+        0.039,
+        0.23
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/dorm/aftermath/book-1"
+    },
+    {
+      "asset": "earplug-case",
+      "name": "耳塞盒",
+      "room": "dorm",
+      "parent": "room/dorm/aftermath/linen-rack-1",
+      "profile": "semantic",
+      "x": 7.895,
+      "y": 1.00776,
+      "z": -2.8952,
+      "yaw": 90,
+      "size": [
+        0.066,
+        0.036,
+        0.0466
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/dorm/aftermath/earplug-case-2"
+    },
+    {
+      "asset": "cup",
+      "name": "床头水杯",
+      "room": "dorm",
+      "parent": "room/dorm/aftermath/linen-rack-1",
+      "profile": "semantic",
+      "x": 7.895,
+      "y": 1.00776,
+      "z": -3.3276,
+      "yaw": 90,
+      "size": [
+        0.081,
+        0.115,
+        0.081
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/dorm/aftermath/cup-1"
+    },
+    {
+      "asset": "sheets",
+      "name": "床单",
+      "room": "bath",
+      "parent": "room/bath/aftermath/linen-rack-1",
+      "profile": "semantic",
+      "x": 6.4,
+      "y": 0.09576,
+      "z": 3.635,
+      "yaw": 180,
+      "size": [
+        0.4508,
+        0.0545,
+        0.3332
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/bath/aftermath/sheets-1"
+    },
+    {
+      "asset": "rag",
+      "name": "擦布",
+      "room": "bath",
+      "parent": "room/bath/aftermath/linen-rack-1",
+      "profile": "semantic",
+      "x": 6.6162,
+      "y": 0.55176,
+      "z": 3.635,
+      "yaw": 180,
+      "size": [
+        0.2646,
+        0.0376,
+        0.2058
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/bath/aftermath/rag-1"
+    },
+    {
+      "asset": "spray",
+      "name": "冲洗喷头",
+      "room": "bath",
+      "parent": "room/bath/aftermath/linen-rack-1",
+      "profile": "semantic",
+      "x": 6.1838,
+      "y": 0.55176,
+      "z": 3.635,
+      "yaw": 180,
+      "size": [
+        0.0688,
+        0.192,
+        0.043
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/bath/aftermath/spray-1"
+    },
+    {
+      "asset": "glove-box",
+      "name": "手套盒",
+      "room": "bath",
+      "parent": "room/bath/aftermath/linen-rack-1",
+      "profile": "semantic",
+      "x": 6.6162,
+      "y": 1.00776,
+      "z": 3.635,
+      "yaw": 180,
+      "size": [
+        0.23,
+        0.1284,
+        0.09
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/bath/aftermath/glove-box-1"
+    },
+    {
+      "asset": "wash-gloves",
+      "name": "厚手套",
+      "room": "bath",
+      "parent": "room/bath/aftermath/linen-rack-1",
+      "profile": "semantic",
+      "x": 6.1838,
+      "y": 1.00776,
+      "z": 3.635,
+      "yaw": 180,
+      "size": [
+        0.1196,
+        0.021,
+        0.2842
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/bath/aftermath/wash-gloves-1"
+    },
+    {
+      "asset": "medical-box",
+      "name": "密封补给箱",
+      "room": "meeting",
+      "parent": "room/meeting/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": 2.6492,
+      "y": 0.09828,
+      "z": 7.1007,
+      "yaw": 180,
+      "size": [
+        0.35,
+        0.18,
+        0.2381
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/meeting/aftermath/medical-box-1"
+    },
+    {
+      "asset": "food-bag",
+      "name": "食品袋",
+      "room": "meeting",
+      "parent": "room/meeting/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": 2.2308,
+      "y": 0.09828,
+      "z": 7.1007,
+      "yaw": 180,
+      "size": [
+        0.1598,
+        0.2646,
+        0.0948
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/meeting/aftermath/food-bag-1"
+    },
+    {
+      "asset": "masks",
+      "name": "口罩盒",
+      "room": "meeting",
+      "parent": "room/meeting/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": 2.6492,
+      "y": 0.56628,
+      "z": 7.1007,
+      "yaw": 180,
+      "size": [
+        0.19,
+        0.11,
+        0.1035
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/meeting/aftermath/masks-1"
+    },
+    {
+      "asset": "dressing",
+      "name": "敷料包",
+      "room": "meeting",
+      "parent": "room/meeting/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": 2.2308,
+      "y": 0.56628,
+      "z": 7.1007,
+      "yaw": 180,
+      "size": [
+        0.197,
+        0.0693,
+        0.144
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/meeting/aftermath/dressing-1"
+    },
+    {
+      "asset": "book",
+      "name": "书",
+      "room": "meeting",
+      "parent": "room/meeting/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": 2.6492,
+      "y": 1.03428,
+      "z": 7.1007,
+      "yaw": 180,
+      "size": [
+        0.16,
+        0.039,
+        0.23
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/meeting/aftermath/book-2"
+    },
+    {
+      "asset": "food-can",
+      "name": "罐头",
+      "room": "meeting",
+      "parent": "room/meeting/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": 2.2308,
+      "y": 1.03428,
+      "z": 7.1007,
+      "yaw": 180,
+      "size": [
+        0.084,
+        0.11,
+        0.084
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/meeting/aftermath/food-can-2"
+    },
+    {
+      "asset": "medical-box",
+      "name": "密封补给箱",
+      "room": "foyer",
+      "parent": "room/foyer/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": 18.645,
+      "y": 0.09828,
+      "z": 7.4909,
+      "yaw": 270,
+      "size": [
+        0.35,
+        0.18,
+        0.2381
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/foyer/aftermath/medical-box-2"
+    },
+    {
+      "asset": "dressing",
+      "name": "敷料包",
+      "room": "foyer",
+      "parent": "room/foyer/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": 18.645,
+      "y": 0.09828,
+      "z": 7.9092,
+      "yaw": 270,
+      "size": [
+        0.197,
+        0.0693,
+        0.144
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/foyer/aftermath/dressing-1"
+    },
+    {
+      "asset": "food-bag",
+      "name": "食品袋",
+      "room": "foyer",
+      "parent": "room/foyer/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": 18.645,
+      "y": 0.56628,
+      "z": 7.4909,
+      "yaw": 270,
+      "size": [
+        0.1598,
+        0.2646,
+        0.0948
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/foyer/aftermath/food-bag-1"
+    },
+    {
+      "asset": "masks",
+      "name": "口罩盒",
+      "room": "foyer",
+      "parent": "room/foyer/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": 18.645,
+      "y": 0.56628,
+      "z": 7.9092,
+      "yaw": 270,
+      "size": [
+        0.19,
+        0.11,
+        0.1035
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/foyer/aftermath/masks-1"
+    },
+    {
+      "asset": "glove-box",
+      "name": "手套盒",
+      "room": "foyer",
+      "parent": "room/foyer/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": 18.645,
+      "y": 1.03428,
+      "z": 7.4909,
+      "yaw": 270,
+      "size": [
+        0.23,
+        0.1284,
+        0.09
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/foyer/aftermath/glove-box-1"
+    },
+    {
+      "asset": "food-can",
+      "name": "罐头",
+      "room": "foyer",
+      "parent": "room/foyer/aftermath/supply-rack-1",
+      "profile": "semantic",
+      "x": 18.645,
+      "y": 1.03428,
+      "z": 7.9092,
+      "yaw": 270,
+      "size": [
+        0.084,
+        0.11,
+        0.084
+      ],
+      "solid": false,
+      "socket": "shelf_surface",
+      "sourceClass": "LEVEL_ART_DESIGN",
+      "metricsRef": "ART-SNAP-01–04",
+      "story": "功能组合中的实际层板支撑物，非随机地面散件",
+      "id": "room/foyer/aftermath/food-can-2"
     }
   ]
 }

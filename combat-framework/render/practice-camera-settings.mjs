@@ -1,5 +1,6 @@
 import {projectSetting,saveProjectSettings} from './project-action-settings.mjs';
 import {shoulderDefaults} from '../../src/demo/station-shoulder-camera.js';
+import {autoShoulderDefaults} from '../src/camera/auto-shoulder.mjs';
 
 const storageKey='ra2.practice.shoulder-camera.v1';
 const fields=[
@@ -9,17 +10,24 @@ const fields=[
   ['shoulderOffset','肩侧距离（米）',0,.7,.01],
   ['horizontal','人物横向偏移（画宽 %）',-15,15,.5],
   ['vertical','人物纵向偏移（画高 %）',-15,15,.5],
-  ['response','跟随响应（每秒）',2,18,.5]
+  ['response','跟随响应（每秒）',2,18,.5],
+  ['autoShoulder','瞄准自动换肩（0 关 / 1 开）',0,1,1],
+  ['shoulderProbe','换肩视线检测（米）',1,6,.1],
+  ['shoulderDelay','遮挡确认时间（秒）',.05,.6,.01],
+  ['shoulderCooldown','换肩冷却（秒）',.2,2,.05],
+  ['shoulderResponse','换肩过渡响应（每秒）',3,18,.1],
+  ['aimLean','瞄准换肩侧倾（度）',0,10,.5]
 ];
 
-export const practiceCameraSettings={...shoulderDefaults};
+const defaults={...shoulderDefaults,...autoShoulderDefaults};
+export const practiceCameraSettings={...defaults};
 function load(){
   let saved;
   try{saved=JSON.parse(localStorage.getItem(storageKey));}catch{}
   for(const [key,,min,max] of fields){
     const project=projectSetting('camera.'+key);
     const value=import.meta.env.DEV?project??saved?.[key]:saved?.[key]??project;
-    practiceCameraSettings[key]=Number.isFinite(value)?Math.max(min,Math.min(max,value)):shoulderDefaults[key];
+    practiceCameraSettings[key]=Number.isFinite(value)?Math.max(min,Math.min(max,value)):defaults[key];
   }
 }
 load();
@@ -55,7 +63,7 @@ export function bindPracticeCameraPanel(panel){
     row.append(text,slider,number);panel.append(row);
   }
   const reset=document.createElement('button');reset.textContent='恢复消防站默认值';
-  reset.onclick=()=>{Object.assign(practiceCameraSettings,shoulderDefaults);refresh.forEach(fn=>fn());save(fields.map(([key])=>key));};
+  reset.onclick=()=>{Object.assign(practiceCameraSettings,defaults);refresh.forEach(fn=>fn());save(fields.map(([key])=>key));};
   panel.append(reset);
   window.addEventListener('project-action-settings',()=>refresh.forEach(fn=>fn()));
   window.addEventListener('storage',e=>{if(e.key===storageKey||e.key===null)refresh.forEach(fn=>fn());});

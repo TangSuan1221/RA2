@@ -223,6 +223,7 @@ renderer.setAnimationLoop(now=>{
 async function init(){
  const [gltf,skeleton,clips,raw]=await Promise.all([new GLTFLoader().loadAsync('/assets/combat/character-female.glb'),fetchAsset('/data/combat/bones.json','json'),gameClips(),fetchAsset('/data/action-lab/accad/index.json','json')]);
  rig=skeleton;model=gltf.scene;bones=rig.bones.map(b=>model.getObjectByName(b.name));
+ model.traverse(o=>{if(o.isMesh&&o.name.startsWith('Combat_Hair'))o.visible=false;});
  const box=new T.Box3().setFromObject(model);model.scale.setScalar(1.78/(box.max.y-box.min.y));model.position.y=-box.min.y*model.scale.y;
  const [pistolAim,rifleAim]=await Promise.all(['Pistol_Aim_Neutral','TPS_LongGun_Aim_Center'].map(id=>loadGameClip(id)));
  pistol=createPistol();rifle=createPracticeLongGun(false);

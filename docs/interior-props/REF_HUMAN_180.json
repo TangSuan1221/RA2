@@ -1,0 +1,28 @@
+{
+  "id": "REF_HUMAN_180",
+  "purpose": "editor_only_reference_not_runtime_actor",
+  "unit": "mm",
+  "up_axis": "+Y",
+  "forward_axis": "+Z",
+  "height_mm": 1800,
+  "shoulder_width_mm": 450,
+  "pivot": "foot_bottom_center",
+  "instance_scale": [1, 1, 1],
+  "appearance": "半透明灰蓝；配色只用于识别，不参与尺寸验收",
+  "visible_in_editor": true,
+  "visible_in_game": false,
+  "collidable": false,
+  "reference_lines": [
+    {"height_mm":450,"color":"green","label":"坐面"},
+    {"height_mm":730,"color":"yellow","label":"坐用桌面"},
+    {"height_mm":900,"color":"orange","label":"独立台面／掩体高度分档／参考窗台"},
+    {"height_mm":1250,"color":"cyan","label":"参考坐姿眼高"},
+    {"height_mm":1680,"color":"red","label":"参考站立眼高"}
+  ],
+  "source_class": "A",
+  "source_ref": "用户提供提示词 §3 与 §4 步骤1；仅参考人体，不替代当前1780mm角色",
+  "construction": "复制项目角色的站立静态网格为独立编辑器道具；源文件归一到1800mm后烘焙变换，实例scale保持1。肩宽450mm单独用参考线标注，不声称角色网格已满足此肩宽。其他人体比例保留当前网格并标记未核实。",
+  "runtime_comparison": {"actor_height_mm":1780,"capsule_radius_mm":320,"stand_height_mm":1780,"crouch_height_mm":1050,"prone_height_mm":550},
+  "reference_variants_mm": [1650, 1850],
+  "variant_note": "双端身高仅供参考；实际肩宽、肢长、握持、动画扫掠范围需角色团队提供，禁止按身高比例推定碰撞与触及能力。"
+}

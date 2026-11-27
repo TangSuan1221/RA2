@@ -42,7 +42,11 @@ export async function furnishStation(scene,meshes){
     if(id==='south-shutter'&&!/^(leaf-slat|bottom-bar)/.test(mesh.name))return;
     const g=mesh.geometry.index?mesh.geometry.toNonIndexed():mesh.geometry.clone();g.applyMatrix4(mesh.matrixWorld);
     let m=mesh.material;
-    if(traced.has(id)||surfaces[m.name]||['rubber','cloth'].includes(m.name)){
+    if(m.userData.assetRevision==='aftermath-v2'){
+     const key='v2:'+m.name+':'+m.userData.surfaceIdentity;
+     if(materials.has(key))m=materials.get(key);else materials.set(key,m);
+    }
+    if(m.userData.assetRevision!=='aftermath-v2'&&(traced.has(id)||surfaces[m.name]||['rubber','cloth'].includes(m.name))){
      const original=m;m=surface(m.name,original);
      if(traced.has(id)&&m===original)m=surface('paper',original);
      projectedUV(g);
@@ -58,7 +62,7 @@ export async function furnishStation(scene,meshes){
    const group=new T.Group();
    for(const [material,geoms] of groups){const merged=mergeGeometries(geoms);const node=new T.Mesh(merged,material);node.castShadow=node.receiveShadow=true;group.add(node);geoms.forEach(g=>g.dispose())}
    const unused=new Set();source.traverse(o=>{if(o.isMesh){o.geometry.dispose();if(!groups.has(o.material))unused.add(o.material)}});
-   const oldMaps=new Set();for(const m of unused){if(m.map)oldMaps.add(m.map);m.dispose()}for(const t of oldMaps){t.dispose();t.source.data?.close?.()}
+   const oldMaps=new Set();for(const m of unused){for(const key of ['map','normalMap','metalnessMap','roughnessMap'])if(m[key])oldMaps.add(m[key]);m.dispose()}for(const t of oldMaps){t.dispose();t.source.data?.close?.()}
    return group;
   });cache.set(id,job);return job;
  }
@@ -76,7 +80,7 @@ export async function furnishStation(scene,meshes){
   const originalHeight=host.geometry.parameters.height;
   const bodyHeight=entry.id==='reception'?.98:h;
   host.geometry=new T.BoxGeometry(w,bodyHeight,d);
-  host.position.y+=(bodyHeight-originalHeight)/2+.012;host.material=invisible;
+  host.position.y+=(bodyHeight-originalHeight)/2;host.material=invisible;
   // Bound props inherit the editor's saved yaw, plus the asset's front-axis correction.
   if(entry.bind)host.rotation.y+=entry.yaw*Math.PI/180;
   node.position.y=-bodyHeight/2;node.name=entry.asset;host.add(node);host.visible=true;host.castShadow=false;

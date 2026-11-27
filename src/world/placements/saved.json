@@ -1935,7 +1935,7 @@
       "profile": "semantic",
       "transform": {
         "x": 6,
-        "y": 0.76,
+        "y": 0.73,
         "z": -6.199999999999999,
         "yaw": 0
       },
@@ -1946,7 +1946,7 @@
       "profile": "semantic",
       "transform": {
         "x": 5.38,
-        "y": 0.76,
+        "y": 0.73,
         "z": -5.989999999999999,
         "yaw": 0
       },
@@ -1957,7 +1957,7 @@
       "profile": "semantic",
       "transform": {
         "x": 6.65,
-        "y": 0.76,
+        "y": 0.73,
         "z": -6.379999999999999,
         "yaw": 0
       },
@@ -2268,7 +2268,7 @@
       "profile": "semantic",
       "transform": {
         "x": 5.53,
-        "y": 0.74,
+        "y": 0.73,
         "z": 8,
         "yaw": 0
       },
@@ -2279,7 +2279,7 @@
       "profile": "semantic",
       "transform": {
         "x": 6.49,
-        "y": 0.74,
+        "y": 0.73,
         "z": 8,
         "yaw": 0
       },
@@ -2704,7 +2704,7 @@
       "profile": "semantic",
       "transform": {
         "x": 6.55,
-        "y": 0.76,
+        "y": 0.73,
         "z": -5.969999999999999,
         "yaw": 0
       },
@@ -2715,7 +2715,7 @@
       "profile": "semantic",
       "transform": {
         "x": 5.55,
-        "y": 0.76,
+        "y": 0.73,
         "z": -6.43,
         "yaw": 0
       },
@@ -2834,7 +2834,7 @@
       "profile": "semantic",
       "transform": {
         "x": 6.17,
-        "y": 0.74,
+        "y": 0.73,
         "z": 8.04,
         "yaw": 0
       },
@@ -2906,6 +2906,2246 @@
       },
       "parent": "wall/x/1.4/12.75/20.75/0/3.5",
       "anchorId": "wall/x/1.4/12.75/20.75/0/3.5/room/foyer/clock-1"
+    },
+    "room/workshop/aftermath/dead-generator-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -19,
+        "y": 0,
+        "z": -9.4,
+        "yaw": -8
+      },
+      "parent": "site"
+    },
+    "room/workshop/aftermath/stripped-parts-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -18.12,
+        "y": 0,
+        "z": -9.4,
+        "yaw": 16
+      },
+      "parent": "site"
+    },
+    "room/workshop/aftermath/ruined-crate-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -19,
+        "y": 0,
+        "z": -8.72,
+        "yaw": -23
+      },
+      "parent": "site"
+    },
+    "room/workshop/aftermath/rotten-planks-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -17.96,
+        "y": 0,
+        "z": -8.72,
+        "yaw": 7
+      },
+      "parent": "site"
+    },
+    "room/workshop/aftermath/plaster-fall-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -19,
+        "y": 0,
+        "z": -5,
+        "yaw": -8
+      },
+      "parent": "site"
+    },
+    "room/workshop/aftermath/brick-fall-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -18.12,
+        "y": 0,
+        "z": -5,
+        "yaw": 16
+      },
+      "parent": "site"
+    },
+    "room/workshop/aftermath/leak-bucket-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -19,
+        "y": 0,
+        "z": -4.32,
+        "yaw": -23
+      },
+      "parent": "site"
+    },
+    "room/workshop/aftermath/rag-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -18.28,
+        "y": 0,
+        "z": -4.32,
+        "yaw": 7
+      },
+      "parent": "site"
+    },
+    "room/workshop/aftermath/coupling-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -13.5,
+        "y": 0,
+        "z": -9.1,
+        "yaw": -8
+      },
+      "parent": "site"
+    },
+    "room/workshop/aftermath/nozzle-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -12.78,
+        "y": 0,
+        "z": -9.1,
+        "yaw": 16
+      },
+      "parent": "site"
+    },
+    "room/workshop/aftermath/food-can-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -13.5,
+        "y": 0,
+        "z": -8.42,
+        "yaw": -23
+      },
+      "parent": "site"
+    },
+    "room/workshop/aftermath/damp-records-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -12.78,
+        "y": 0,
+        "z": -8.42,
+        "yaw": 7
+      },
+      "parent": "site"
+    },
+    "room/garage/aftermath/scba-reserve-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -19.9,
+        "y": 0,
+        "z": -0.7,
+        "yaw": -8
+      },
+      "parent": "site"
+    },
+    "room/garage/aftermath/loose-hose-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -18.7,
+        "y": 0,
+        "z": -0.7,
+        "yaw": 16
+      },
+      "parent": "site"
+    },
+    "room/garage/aftermath/packed-hose-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -19.9,
+        "y": 0,
+        "z": -0.02,
+        "yaw": -23
+      },
+      "parent": "site"
+    },
+    "room/garage/aftermath/chock-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -19.18,
+        "y": 0,
+        "z": -0.02,
+        "yaw": 7
+      },
+      "parent": "site"
+    },
+    "room/garage/aftermath/dead-generator-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -7,
+        "y": 0,
+        "z": -2.6,
+        "yaw": -8
+      },
+      "parent": "site"
+    },
+    "room/garage/aftermath/ruined-crate-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -6.68,
+        "y": 0,
+        "z": -1.9072,
+        "yaw": 16
+      },
+      "parent": "site"
+    },
+    "room/garage/aftermath/rotten-planks-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -6.8889,
+        "y": 0,
+        "z": -1.2897,
+        "yaw": -23
+      },
+      "parent": "site"
+    },
+    "room/garage/aftermath/plaster-fall-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -19.9,
+        "y": 0,
+        "z": 7,
+        "yaw": -8
+      },
+      "parent": "site"
+    },
+    "room/garage/aftermath/leak-bucket-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -19.18,
+        "y": 0,
+        "z": 7,
+        "yaw": 16
+      },
+      "parent": "site"
+    },
+    "room/garage/aftermath/coupling-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -19.9,
+        "y": 0,
+        "z": 7.68,
+        "yaw": -23
+      },
+      "parent": "site"
+    },
+    "room/garage/aftermath/nozzle-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -19.18,
+        "y": 0,
+        "z": 7.68,
+        "yaw": 7
+      },
+      "parent": "site"
+    },
+    "room/storage/aftermath/ruined-crate-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -5.3,
+        "y": 0,
+        "z": -8.2,
+        "yaw": -8
+      },
+      "parent": "site"
+    },
+    "room/storage/aftermath/empty-aid-tray-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -4.58,
+        "y": 0,
+        "z": -8.2,
+        "yaw": 16
+      },
+      "parent": "site"
+    },
+    "room/storage/aftermath/medical-box-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -5.3,
+        "y": 0,
+        "z": -7.52,
+        "yaw": -23
+      },
+      "parent": "site"
+    },
+    "room/storage/aftermath/damp-records-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -4.58,
+        "y": 0,
+        "z": -7.52,
+        "yaw": 7
+      },
+      "parent": "site"
+    },
+    "room/storage/aftermath/plaster-fall-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -2,
+        "y": 0,
+        "z": -9.6,
+        "yaw": -8
+      },
+      "parent": "site"
+    },
+    "room/storage/aftermath/food-bag-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -1.28,
+        "y": 0,
+        "z": -9.6,
+        "yaw": 16
+      },
+      "parent": "site"
+    },
+    "room/storage/aftermath/food-can-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -2,
+        "y": 0,
+        "z": -8.92,
+        "yaw": -23
+      },
+      "parent": "site"
+    },
+    "room/storage/aftermath/dressing-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -1.28,
+        "y": 0,
+        "z": -8.92,
+        "yaw": 7
+      },
+      "parent": "site"
+    },
+    "room/gear/aftermath/scba-reserve-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -4.3,
+        "y": 0,
+        "z": -5.3,
+        "yaw": -8
+      },
+      "parent": "site"
+    },
+    "room/gear/aftermath/mask-bag-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -3.5,
+        "y": 0,
+        "z": -5.51,
+        "yaw": 16
+      },
+      "parent": "site"
+    },
+    "room/gear/aftermath/boots-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -4.3,
+        "y": 0,
+        "z": -4.62,
+        "yaw": -23
+      },
+      "parent": "site"
+    },
+    "room/gear/aftermath/helmet-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -3.94,
+        "y": 0,
+        "z": -4.19,
+        "yaw": 7
+      },
+      "parent": "site"
+    },
+    "room/gear/aftermath/abandoned-duffel-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -4.3,
+        "y": 0,
+        "z": -1.1,
+        "yaw": -8
+      },
+      "parent": "site"
+    },
+    "room/gear/aftermath/trousers-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -3.58,
+        "y": 0,
+        "z": -1.1,
+        "yaw": 16
+      },
+      "parent": "site"
+    },
+    "room/gear/aftermath/gloves-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -4.3,
+        "y": 0,
+        "z": -0.42,
+        "yaw": -23
+      },
+      "parent": "site"
+    },
+    "room/gear/aftermath/loose-hose-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -4.3154,
+        "y": 0,
+        "z": 0.1971,
+        "yaw": 7
+      },
+      "parent": "site"
+    },
+    "room/decon/aftermath/leak-bucket-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -4.38,
+        "y": 0,
+        "z": 3.47,
+        "yaw": -8
+      },
+      "parent": "site"
+    },
+    "room/decon/aftermath/laundry-bag-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -3.28,
+        "y": 0,
+        "z": 3.25,
+        "yaw": 16
+      },
+      "parent": "site"
+    },
+    "room/decon/aftermath/wash-gloves-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -4.5,
+        "y": 0,
+        "z": 3.08,
+        "yaw": -23
+      },
+      "parent": "site"
+    },
+    "room/decon/aftermath/rag-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -3.78,
+        "y": 0,
+        "z": 3.08,
+        "yaw": 7
+      },
+      "parent": "site"
+    },
+    "room/decon/aftermath/empty-aid-tray-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -2.18,
+        "y": 0,
+        "z": 8.31,
+        "yaw": -8
+      },
+      "parent": "site"
+    },
+    "room/decon/aftermath/plaster-fall-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -1.68,
+        "y": 0,
+        "z": 8.7928,
+        "yaw": 16
+      },
+      "parent": "site"
+    },
+    "room/decon/aftermath/detergent-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -2.2451,
+        "y": 0,
+        "z": 8.9857,
+        "yaw": -23
+      },
+      "parent": "site"
+    },
+    "room/decon/aftermath/apron-1": {
+      "profile": "prop",
+      "transform": {
+        "x": -1.3911,
+        "y": 0,
+        "z": 9.4103,
+        "yaw": 7
+      },
+      "parent": "site"
+    },
+    "room/kitchen/aftermath/ruined-crate-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 8.8,
+        "y": 0,
+        "z": -8.4,
+        "yaw": -8
+      },
+      "parent": "site"
+    },
+    "room/kitchen/aftermath/food-bag-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 9.52,
+        "y": 0,
+        "z": -8.4,
+        "yaw": 16
+      },
+      "parent": "site"
+    },
+    "room/kitchen/aftermath/food-can-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 8.8,
+        "y": 0,
+        "z": -7.72,
+        "yaw": -23
+      },
+      "parent": "site"
+    },
+    "room/kitchen/aftermath/plaster-fall-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 9.3974,
+        "y": 0,
+        "z": -7.6172,
+        "yaw": 7
+      },
+      "parent": "site"
+    },
+    "room/kitchen/aftermath/leak-bucket-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 2.2,
+        "y": 0,
+        "z": -5.1,
+        "yaw": -8
+      },
+      "parent": "site"
+    },
+    "room/kitchen/aftermath/dishcloth-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 2.92,
+        "y": 0,
+        "z": -5.1,
+        "yaw": 16
+      },
+      "parent": "site"
+    },
+    "room/kitchen/aftermath/damp-records-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 2.2,
+        "y": 0,
+        "z": -4.42,
+        "yaw": -23
+      },
+      "parent": "site"
+    },
+    "room/kitchen/aftermath/dry-food-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 2.92,
+        "y": 0,
+        "z": -4.42,
+        "yaw": 7
+      },
+      "parent": "site"
+    },
+    "room/lounge/aftermath/floor-bedroll-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 11.08,
+        "y": 0,
+        "z": -9.3614,
+        "yaw": -8
+      },
+      "parent": "site"
+    },
+    "room/lounge/aftermath/abandoned-duffel-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 11.88,
+        "y": 0,
+        "z": -9.5,
+        "yaw": 16
+      },
+      "parent": "site"
+    },
+    "room/lounge/aftermath/food-can-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 11.64,
+        "y": 0,
+        "z": -8.82,
+        "yaw": -23
+      },
+      "parent": "site"
+    },
+    "room/lounge/aftermath/cup-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 11.88,
+        "y": 0,
+        "z": -8.82,
+        "yaw": 7
+      },
+      "parent": "site"
+    },
+    "room/lounge/aftermath/plaster-fall-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 17.3,
+        "y": 0,
+        "z": -6,
+        "yaw": -8
+      },
+      "parent": "site"
+    },
+    "room/lounge/aftermath/damp-records-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 17.62,
+        "y": 0,
+        "z": -6.6928,
+        "yaw": 16
+      },
+      "parent": "site"
+    },
+    "room/lounge/aftermath/book-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 17.3,
+        "y": 0,
+        "z": -5.32,
+        "yaw": -23
+      },
+      "parent": "site"
+    },
+    "room/lounge/aftermath/magazine-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 17.94,
+        "y": 0,
+        "z": -5.1814,
+        "yaw": 7
+      },
+      "parent": "site"
+    },
+    "room/dorm/aftermath/abandoned-duffel-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 6.86,
+        "y": 0,
+        "z": -2.7229,
+        "yaw": -8
+      },
+      "parent": "site"
+    },
+    "room/dorm/aftermath/boots-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 7.42,
+        "y": 0,
+        "z": -3,
+        "yaw": 16
+      },
+      "parent": "site"
+    },
+    "room/dorm/aftermath/uniform-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 7.1511,
+        "y": 0,
+        "z": -2.1558,
+        "yaw": -23
+      },
+      "parent": "site"
+    },
+    "room/dorm/aftermath/damp-records-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 7.82,
+        "y": 0,
+        "z": -1.6272,
+        "yaw": 7
+      },
+      "parent": "site"
+    },
+    "room/dorm/aftermath/leak-bucket-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 2.2,
+        "y": 0,
+        "z": -2.7,
+        "yaw": -8
+      },
+      "parent": "site"
+    },
+    "room/dorm/aftermath/plaster-fall-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 2.92,
+        "y": 0,
+        "z": -2.7,
+        "yaw": 16
+      },
+      "parent": "site"
+    },
+    "room/dorm/aftermath/blanket-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 2.24,
+        "y": 0,
+        "z": -3.23,
+        "yaw": -23
+      },
+      "parent": "site"
+    },
+    "room/dorm/aftermath/earplug-case-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 2.92,
+        "y": 0,
+        "z": -2.02,
+        "yaw": 7
+      },
+      "parent": "site"
+    },
+    "room/bath/aftermath/leak-bucket-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 8.8,
+        "y": 0,
+        "z": 1.3,
+        "yaw": -8
+      },
+      "parent": "site"
+    },
+    "room/bath/aftermath/plaster-fall-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 7.96,
+        "y": 0,
+        "z": 1.49,
+        "yaw": 0
+      },
+      "parent": "site"
+    },
+    "room/bath/aftermath/dishcloth-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 8.64,
+        "y": 0,
+        "z": 2.2571,
+        "yaw": -23
+      },
+      "parent": "site"
+    },
+    "room/meeting/aftermath/floor-bedroll-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 8.84,
+        "y": 0,
+        "z": 4.99,
+        "yaw": 90
+      },
+      "parent": "site"
+    },
+    "room/meeting/aftermath/damp-records-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 8.06,
+        "y": 0,
+        "z": 5.88,
+        "yaw": -23
+      },
+      "parent": "site"
+    },
+    "room/meeting/aftermath/food-can-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 9.5,
+        "y": 0,
+        "z": 5.65,
+        "yaw": 7
+      },
+      "parent": "site"
+    },
+    "room/meeting/aftermath/ruined-crate-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 2.3,
+        "y": 0,
+        "z": 9.6,
+        "yaw": -8
+      },
+      "parent": "site"
+    },
+    "room/meeting/aftermath/rotten-planks-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 3.18,
+        "y": 0,
+        "z": 9.6,
+        "yaw": 16
+      },
+      "parent": "site"
+    },
+    "room/meeting/aftermath/book-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 2.1774,
+        "y": 0,
+        "z": 10.1772,
+        "yaw": -23
+      },
+      "parent": "site"
+    },
+    "room/watch/aftermath/damp-records-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 19.3774,
+        "y": 0,
+        "z": -2.8972,
+        "yaw": -8
+      },
+      "parent": "site"
+    },
+    "room/watch/aftermath/empty-aid-tray-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 20.1922,
+        "y": 0,
+        "z": -3.1576,
+        "yaw": 16
+      },
+      "parent": "site"
+    },
+    "room/watch/aftermath/abandoned-duffel-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 19.58,
+        "y": 0,
+        "z": -2.1814,
+        "yaw": -23
+      },
+      "parent": "site"
+    },
+    "room/watch/aftermath/food-can-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 20.3704,
+        "y": 0,
+        "z": -2.2653,
+        "yaw": 7
+      },
+      "parent": "site"
+    },
+    "room/watch/aftermath/plaster-fall-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 13.7,
+        "y": 0,
+        "z": -2.8,
+        "yaw": -8
+      },
+      "parent": "site"
+    },
+    "room/watch/aftermath/leak-bucket-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 14.42,
+        "y": 0,
+        "z": -2.8,
+        "yaw": 16
+      },
+      "parent": "site"
+    },
+    "room/watch/aftermath/book-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 13.7,
+        "y": 0,
+        "z": -2.12,
+        "yaw": -23
+      },
+      "parent": "site"
+    },
+    "room/foyer/aftermath/ruined-crate-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 12.94,
+        "y": 0,
+        "z": 2.36,
+        "yaw": 0
+      },
+      "parent": "site"
+    },
+    "room/foyer/aftermath/empty-aid-tray-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 12.94,
+        "y": 0,
+        "z": 2.8,
+        "yaw": 0
+      },
+      "parent": "site"
+    },
+    "room/foyer/aftermath/medical-box-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 12.94,
+        "y": 0,
+        "z": 3.24,
+        "yaw": -23
+      },
+      "parent": "site"
+    },
+    "room/foyer/aftermath/damp-records-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 11.82,
+        "y": 0,
+        "z": 3.08,
+        "yaw": 7
+      },
+      "parent": "site"
+    },
+    "room/foyer/aftermath/plaster-fall-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 19.8,
+        "y": 0,
+        "z": 7.1,
+        "yaw": -8
+      },
+      "parent": "site"
+    },
+    "room/foyer/aftermath/abandoned-duffel-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 20.12,
+        "y": 0,
+        "z": 7.7928,
+        "yaw": 16
+      },
+      "parent": "site"
+    },
+    "room/foyer/aftermath/magazine-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 19.64,
+        "y": 0,
+        "z": 8.0571,
+        "yaw": -23
+      },
+      "parent": "site"
+    },
+    "room/foyer/aftermath/food-can-1": {
+      "profile": "prop",
+      "transform": {
+        "x": 20.52,
+        "y": 0,
+        "z": 7.78,
+        "yaw": 7
+      },
+      "parent": "site"
+    },
+    "room/kitchen/aftermath/bowl-1": {
+      "profile": "semantic",
+      "transform": {
+        "x": 5.04,
+        "y": 0.73,
+        "z": -6.5672,
+        "yaw": -9
+      },
+      "parent": "table"
+    },
+    "room/kitchen/aftermath/food-can-2": {
+      "profile": "semantic",
+      "transform": {
+        "x": 5.232,
+        "y": 0.73,
+        "z": -6.5672,
+        "yaw": 0
+      },
+      "parent": "table"
+    },
+    "room/kitchen/aftermath/food-can-3": {
+      "profile": "semantic",
+      "transform": {
+        "x": 5.4239999999999995,
+        "y": 0.73,
+        "z": -6.5672,
+        "yaw": 9
+      },
+      "parent": "table"
+    },
+    "room/kitchen/aftermath/mug-1": {
+      "profile": "semantic",
+      "transform": {
+        "x": 5.616,
+        "y": 0.73,
+        "z": -6.5672,
+        "yaw": -9
+      },
+      "parent": "table"
+    },
+    "room/kitchen/aftermath/dishcloth-2": {
+      "profile": "semantic",
+      "transform": {
+        "x": 6,
+        "y": 0.73,
+        "z": -6.5672,
+        "yaw": 9
+      },
+      "parent": "table"
+    },
+    "room/kitchen/aftermath/cutting-board-1": {
+      "profile": "semantic",
+      "transform": {
+        "x": 6.96,
+        "y": 0.73,
+        "z": -6.444799999999999,
+        "yaw": 9
+      },
+      "parent": "table"
+    },
+    "room/kitchen/aftermath/napkins-1": {
+      "profile": "semantic",
+      "transform": {
+        "x": 6.384,
+        "y": 0.73,
+        "z": -6.5672,
+        "yaw": 0
+      },
+      "parent": "table"
+    },
+    "room/meeting/aftermath/clipboard-1": {
+      "profile": "semantic",
+      "transform": {
+        "x": 5.856,
+        "y": 0.73,
+        "z": 7.9244,
+        "yaw": -9
+      },
+      "parent": "conference"
+    },
+    "room/meeting/aftermath/radio-1": {
+      "profile": "semantic",
+      "transform": {
+        "x": 6.576,
+        "y": 0.73,
+        "z": 7.8488,
+        "yaw": 0
+      },
+      "parent": "conference"
+    },
+    "room/meeting/aftermath/cup-1": {
+      "profile": "semantic",
+      "transform": {
+        "x": 5.28,
+        "y": 0.73,
+        "z": 7.7732,
+        "yaw": -9
+      },
+      "parent": "conference"
+    },
+    "room/meeting/aftermath/stationery-1": {
+      "profile": "semantic",
+      "transform": {
+        "x": 6.72,
+        "y": 0.73,
+        "z": 8.0756,
+        "yaw": 9
+      },
+      "parent": "conference"
+    },
+    "room/meeting/aftermath/pen-1": {
+      "profile": "semantic",
+      "transform": {
+        "x": 5.712,
+        "y": 0.73,
+        "z": 7.8488,
+        "yaw": 0
+      },
+      "parent": "conference"
+    },
+    "room/watch/aftermath/mug-1": {
+      "profile": "semantic",
+      "transform": {
+        "x": 17.12,
+        "y": 0.75,
+        "z": -1.7628,
+        "yaw": -9
+      },
+      "parent": "desk"
+    },
+    "room/watch/aftermath/radio-1": {
+      "profile": "semantic",
+      "transform": {
+        "x": 17.12,
+        "y": 0.75,
+        "z": -1.5,
+        "yaw": -9
+      },
+      "parent": "desk"
+    },
+    "room/watch/aftermath/pen-1": {
+      "profile": "semantic",
+      "transform": {
+        "x": 16.4,
+        "y": 0.75,
+        "z": -1.7628,
+        "yaw": -9
+      },
+      "parent": "desk"
+    },
+    "room/workshop/aftermath/coupling-2": {
+      "profile": "semantic",
+      "transform": {
+        "x": -16.72,
+        "y": 0.9,
+        "z": -7.088000000000001,
+        "yaw": -9
+      },
+      "parent": "worktable"
+    },
+    "room/workshop/aftermath/nozzle-2": {
+      "profile": "semantic",
+      "transform": {
+        "x": -16.432,
+        "y": 0.9,
+        "z": -7.088000000000001,
+        "yaw": 9
+      },
+      "parent": "worktable"
+    },
+    "room/workshop/aftermath/rag-2": {
+      "profile": "semantic",
+      "transform": {
+        "x": -15.424,
+        "y": 0.9,
+        "z": -6.992000000000001,
+        "yaw": 0
+      },
+      "parent": "worktable"
+    },
+    "room/workshop/aftermath/seal-box-1": {
+      "profile": "semantic",
+      "transform": {
+        "x": -16.288,
+        "y": 0.9,
+        "z": -6.896000000000001,
+        "yaw": 9
+      },
+      "parent": "worktable"
+    },
+    "room/workshop/aftermath/coupling-3": {
+      "profile": "semantic",
+      "transform": {
+        "x": -9.976,
+        "y": 0.9,
+        "z": -5.338000000000001,
+        "yaw": 0
+      },
+      "parent": "bench"
+    },
+    "room/workshop/aftermath/hose-cap-1": {
+      "profile": "semantic",
+      "transform": {
+        "x": -10.120000000000001,
+        "y": 0.9,
+        "z": -5.338000000000001,
+        "yaw": -9
+      },
+      "parent": "bench"
+    },
+    "room/workshop/aftermath/spanner-1": {
+      "profile": "semantic",
+      "transform": {
+        "x": -9.832,
+        "y": 0.9,
+        "z": -5.338000000000001,
+        "yaw": 9
+      },
+      "parent": "bench"
+    },
+    "room/decon/aftermath/wash-gloves-2": {
+      "profile": "semantic",
+      "transform": {
+        "x": -2.1079999999999997,
+        "y": 0.88,
+        "z": 9.7656,
+        "yaw": 180
+      },
+      "parent": "sink"
+    },
+    "room/decon/aftermath/spray-1": {
+      "profile": "semantic",
+      "transform": {
+        "x": -2.3,
+        "y": 0.88,
+        "z": 9.8484,
+        "yaw": 189
+      },
+      "parent": "sink"
+    },
+    "room/decon/aftermath/scrub-brush-1": {
+      "profile": "semantic",
+      "transform": {
+        "x": -2.492,
+        "y": 0.88,
+        "z": 9.8484,
+        "yaw": 180
+      },
+      "parent": "sink"
+    },
+    "room/gear/aftermath/torch-1": {
+      "profile": "semantic",
+      "transform": {
+        "x": -3.66,
+        "y": 0.45,
+        "z": -0.24399999999999963,
+        "yaw": -9
+      },
+      "parent": "lockers"
+    },
+    "room/gear/aftermath/goggles-1": {
+      "profile": "semantic",
+      "transform": {
+        "x": -3.132,
+        "y": 0.45,
+        "z": -0.24399999999999963,
+        "yaw": 0
+      },
+      "parent": "lockers"
+    },
+    "room/lounge/aftermath/food-can-2": {
+      "profile": "semantic",
+      "transform": {
+        "x": 14.564,
+        "y": 0.42,
+        "z": -8.4924,
+        "yaw": -9
+      },
+      "parent": "room/lounge/coffee-table-1"
+    },
+    "room/lounge/aftermath/cup-2": {
+      "profile": "semantic",
+      "transform": {
+        "x": 14.7384,
+        "y": 0.42,
+        "z": -8.4924,
+        "yaw": 9
+      },
+      "parent": "room/lounge/coffee-table-1"
+    },
+    "room/lounge/aftermath/book-2": {
+      "profile": "semantic",
+      "transform": {
+        "x": 15,
+        "y": 0.42,
+        "z": -8.3508,
+        "yaw": 0
+      },
+      "parent": "room/lounge/coffee-table-1"
+    },
+    "room/kitchen/aftermath/food-can-4": {
+      "profile": "semantic",
+      "transform": {
+        "x": 5.956,
+        "y": 0.9,
+        "z": -10.005999999999998,
+        "yaw": -9
+      },
+      "parent": "room/kitchen/base-cab-1"
+    },
+    "room/kitchen/aftermath/dish-soap-1": {
+      "profile": "semantic",
+      "transform": {
+        "x": 6.0856,
+        "y": 0.9,
+        "z": -10.005999999999998,
+        "yaw": 9
+      },
+      "parent": "room/kitchen/base-cab-1"
+    },
+    "room/workshop/aftermath/parts-rack-1": {
+      "profile": "prop",
+      "parent": "site",
+      "transform": {
+        "x": -7,
+        "y": 0,
+        "z": -8.8,
+        "yaw": -90
+      }
+    },
+    "room/workshop/aftermath/workbench-1": {
+      "profile": "prop",
+      "parent": "site",
+      "transform": {
+        "x": -14.2157,
+        "y": 0,
+        "z": -4.84,
+        "yaw": 270
+      }
+    },
+    "room/workshop/aftermath/toolbox-cart-1": {
+      "profile": "prop",
+      "parent": "site",
+      "transform": {
+        "x": -10.1,
+        "y": 0,
+        "z": -8.1,
+        "yaw": 0
+      }
+    },
+    "room/workshop/aftermath/compressor-1": {
+      "profile": "prop",
+      "parent": "site",
+      "transform": {
+        "x": -14.9636,
+        "y": 0,
+        "z": -5.3758,
+        "yaw": 90
+      }
+    },
+    "room/workshop/aftermath/parts-drawers-1": {
+      "profile": "prop",
+      "parent": "site",
+      "transform": {
+        "x": -7,
+        "y": 0,
+        "z": -7.6,
+        "yaw": -90
+      }
+    },
+    "room/garage/aftermath/supply-rack-1": {
+      "profile": "prop",
+      "parent": "site",
+      "transform": {
+        "x": -8.1,
+        "y": 0,
+        "z": -2.8,
+        "yaw": 180
+      }
+    },
+    "room/garage/aftermath/fill-cabinet-1": {
+      "profile": "prop",
+      "parent": "site",
+      "transform": {
+        "x": -19,
+        "y": 0,
+        "z": -2.7,
+        "yaw": 0
+      }
+    },
+    "room/garage/aftermath/utility-cart-1": {
+      "profile": "prop",
+      "parent": "site",
+      "transform": {
+        "x": -19.8,
+        "y": 0,
+        "z": 5.7,
+        "yaw": 90
+      }
+    },
+    "room/garage/aftermath/cylinder-cart-1": {
+      "profile": "prop",
+      "parent": "site",
+      "transform": {
+        "x": -7.9,
+        "y": 0,
+        "z": 6.7,
+        "yaw": 0
+      }
+    },
+    "room/storage/aftermath/supply-rack-1": {
+      "profile": "prop",
+      "parent": "site",
+      "transform": {
+        "x": -2.64,
+        "y": 0,
+        "z": -8.9,
+        "yaw": 0
+      }
+    },
+    "room/gear/aftermath/mask-cubby-1": {
+      "profile": "prop",
+      "parent": "site",
+      "transform": {
+        "x": -1.8131,
+        "y": 0,
+        "z": -5.6131,
+        "yaw": 0
+      }
+    },
+    "room/decon/aftermath/drying-rack-1": {
+      "profile": "prop",
+      "parent": "site",
+      "transform": {
+        "x": -5.2,
+        "y": 0,
+        "z": 7,
+        "yaw": 90
+      }
+    },
+    "room/decon/aftermath/laundry-table-1": {
+      "profile": "prop",
+      "parent": "site",
+      "transform": {
+        "x": -2.32,
+        "y": 0,
+        "z": 1.2457,
+        "yaw": 0
+      }
+    },
+    "room/kitchen/aftermath/supply-rack-1": {
+      "profile": "prop",
+      "parent": "site",
+      "transform": {
+        "x": 8,
+        "y": 0,
+        "z": -4.4,
+        "yaw": 180
+      }
+    },
+    "room/lounge/aftermath/bookcase-1": {
+      "profile": "prop",
+      "parent": "site",
+      "transform": {
+        "x": 15.9,
+        "y": 0,
+        "z": -4.2,
+        "yaw": 180
+      }
+    },
+    "room/lounge/aftermath/end-table-1": {
+      "profile": "prop",
+      "parent": "site",
+      "transform": {
+        "x": 12.2636,
+        "y": 0,
+        "z": -9.0758,
+        "yaw": 0
+      }
+    },
+    "room/dorm/aftermath/linen-rack-1": {
+      "profile": "prop",
+      "parent": "site",
+      "transform": {
+        "x": 7.88,
+        "y": 0,
+        "z": -3.1114,
+        "yaw": 90
+      }
+    },
+    "room/bath/aftermath/linen-rack-1": {
+      "profile": "prop",
+      "parent": "site",
+      "transform": {
+        "x": 6.4,
+        "y": 0,
+        "z": 3.65,
+        "yaw": 180
+      }
+    },
+    "room/meeting/aftermath/supply-rack-1": {
+      "profile": "prop",
+      "parent": "site",
+      "transform": {
+        "x": 2.44,
+        "y": 0,
+        "z": 7.1157,
+        "yaw": 180
+      }
+    },
+    "room/meeting/aftermath/files-1": {
+      "profile": "prop",
+      "parent": "site",
+      "transform": {
+        "x": 9.3,
+        "y": 0,
+        "z": 8.2,
+        "yaw": -90
+      }
+    },
+    "room/watch/aftermath/open-shelf-1": {
+      "profile": "prop",
+      "parent": "site",
+      "transform": {
+        "x": 14.2,
+        "y": 0,
+        "z": -3.3,
+        "yaw": 0
+      }
+    },
+    "room/watch/aftermath/files-1": {
+      "profile": "prop",
+      "parent": "site",
+      "transform": {
+        "x": 19.3,
+        "y": 0,
+        "z": -0.1,
+        "yaw": 180
+      }
+    },
+    "room/foyer/aftermath/display-case-1": {
+      "profile": "prop",
+      "parent": "site",
+      "transform": {
+        "x": 17.8,
+        "y": 0,
+        "z": 2,
+        "yaw": 0
+      }
+    },
+    "room/foyer/aftermath/supply-rack-1": {
+      "profile": "prop",
+      "parent": "site",
+      "transform": {
+        "x": 18.66,
+        "y": 0,
+        "z": 7.7,
+        "yaw": 270
+      }
+    },
+    "room/workshop/aftermath/seal-box-2": {
+      "profile": "semantic",
+      "parent": "room/workshop/parts-rack-1",
+      "transform": {
+        "x": -13.1055,
+        "y": 0.1197,
+        "z": -9.975,
+        "yaw": 0
+      }
+    },
+    "room/workshop/aftermath/parts-pan-1": {
+      "profile": "semantic",
+      "parent": "room/workshop/parts-rack-1",
+      "transform": {
+        "x": -12.4945,
+        "y": 0.1197,
+        "z": -9.975,
+        "yaw": 0
+      }
+    },
+    "room/workshop/aftermath/tote-1": {
+      "profile": "semantic",
+      "parent": "room/workshop/parts-rack-1",
+      "transform": {
+        "x": -13.1055,
+        "y": 0.6897,
+        "z": -9.975,
+        "yaw": 0
+      }
+    },
+    "room/workshop/aftermath/coupling-4": {
+      "profile": "semantic",
+      "parent": "room/workshop/parts-rack-1",
+      "transform": {
+        "x": -12.4945,
+        "y": 0.6897,
+        "z": -9.975,
+        "yaw": 0
+      }
+    },
+    "room/workshop/aftermath/medical-box-1": {
+      "profile": "semantic",
+      "parent": "room/workshop/parts-rack-1",
+      "transform": {
+        "x": -13.1055,
+        "y": 1.2597,
+        "z": -9.975,
+        "yaw": 0
+      }
+    },
+    "room/workshop/aftermath/nozzle-3": {
+      "profile": "semantic",
+      "parent": "room/workshop/parts-rack-1",
+      "transform": {
+        "x": -12.4945,
+        "y": 1.2597,
+        "z": -9.975,
+        "yaw": 0
+      }
+    },
+    "room/storage/aftermath/medical-box-2": {
+      "profile": "semantic",
+      "parent": "shelf",
+      "transform": {
+        "x": -3.6945,
+        "y": 0.1197,
+        "z": -9.985,
+        "yaw": 0
+      }
+    },
+    "room/storage/aftermath/food-bag-2": {
+      "profile": "semantic",
+      "parent": "shelf",
+      "transform": {
+        "x": -4.3055,
+        "y": 0.6897,
+        "z": -9.985,
+        "yaw": 0
+      }
+    },
+    "room/storage/aftermath/food-can-2": {
+      "profile": "semantic",
+      "parent": "shelf",
+      "transform": {
+        "x": -4,
+        "y": 0.6897,
+        "z": -9.985,
+        "yaw": 0
+      }
+    },
+    "room/storage/aftermath/glove-box-1": {
+      "profile": "semantic",
+      "parent": "shelf",
+      "transform": {
+        "x": -4.3055,
+        "y": 1.2597,
+        "z": -9.985,
+        "yaw": 0
+      }
+    },
+    "room/storage/aftermath/masks-1": {
+      "profile": "semantic",
+      "parent": "shelf",
+      "transform": {
+        "x": -4,
+        "y": 1.2597,
+        "z": -9.985,
+        "yaw": 0
+      }
+    },
+    "room/storage/aftermath/medical-box-3": {
+      "profile": "semantic",
+      "parent": "room/storage/parts-rack-2",
+      "transform": {
+        "x": -2.9445,
+        "y": 0.1197,
+        "z": -6.735,
+        "yaw": 180
+      }
+    },
+    "room/storage/aftermath/dressing-2": {
+      "profile": "semantic",
+      "parent": "room/storage/parts-rack-2",
+      "transform": {
+        "x": -3.5555,
+        "y": 0.1197,
+        "z": -6.735,
+        "yaw": 180
+      }
+    },
+    "room/storage/aftermath/glove-box-2": {
+      "profile": "semantic",
+      "parent": "room/storage/parts-rack-2",
+      "transform": {
+        "x": -3.25,
+        "y": 1.2597,
+        "z": -6.735,
+        "yaw": 180
+      }
+    },
+    "room/lounge/aftermath/book-3": {
+      "profile": "semantic",
+      "parent": "room/lounge/bookcase-1",
+      "transform": {
+        "x": 17.605,
+        "y": 0.10773,
+        "z": -4.8438,
+        "yaw": -90
+      }
+    },
+    "room/lounge/aftermath/radio-1": {
+      "profile": "semantic",
+      "parent": "room/lounge/bookcase-1",
+      "transform": {
+        "x": 17.605,
+        "y": 1.13373,
+        "z": -4.8438,
+        "yaw": -90
+      }
+    },
+    "room/lounge/aftermath/cup-3": {
+      "profile": "semantic",
+      "parent": "room/lounge/bookcase-1",
+      "transform": {
+        "x": 17.605,
+        "y": 1.13373,
+        "z": -4.4162,
+        "yaw": -90
+      }
+    },
+    "room/workshop/aftermath/seal-box-3": {
+      "profile": "semantic",
+      "parent": "room/workshop/aftermath/parts-rack-1",
+      "transform": {
+        "x": -7.015,
+        "y": 0.1197,
+        "z": -9.1055,
+        "yaw": -90
+      }
+    },
+    "room/workshop/aftermath/parts-pan-2": {
+      "profile": "semantic",
+      "parent": "room/workshop/aftermath/parts-rack-1",
+      "transform": {
+        "x": -7.015,
+        "y": 0.1197,
+        "z": -8.4945,
+        "yaw": -90
+      }
+    },
+    "room/workshop/aftermath/tote-2": {
+      "profile": "semantic",
+      "parent": "room/workshop/aftermath/parts-rack-1",
+      "transform": {
+        "x": -7.015,
+        "y": 0.6897,
+        "z": -9.1055,
+        "yaw": -90
+      }
+    },
+    "room/workshop/aftermath/coupling-5": {
+      "profile": "semantic",
+      "parent": "room/workshop/aftermath/parts-rack-1",
+      "transform": {
+        "x": -7.015,
+        "y": 0.6897,
+        "z": -8.4945,
+        "yaw": -90
+      }
+    },
+    "room/workshop/aftermath/medical-box-2": {
+      "profile": "semantic",
+      "parent": "room/workshop/aftermath/parts-rack-1",
+      "transform": {
+        "x": -7.015,
+        "y": 1.2597,
+        "z": -9.1055,
+        "yaw": -90
+      }
+    },
+    "room/workshop/aftermath/nozzle-4": {
+      "profile": "semantic",
+      "parent": "room/workshop/aftermath/parts-rack-1",
+      "transform": {
+        "x": -7.015,
+        "y": 1.2597,
+        "z": -8.4945,
+        "yaw": -90
+      }
+    },
+    "room/garage/aftermath/medical-box-1": {
+      "profile": "semantic",
+      "parent": "room/garage/aftermath/supply-rack-1",
+      "transform": {
+        "x": -7.8908,
+        "y": 0.09828,
+        "z": -2.815,
+        "yaw": 180
+      }
+    },
+    "room/garage/aftermath/food-bag-1": {
+      "profile": "semantic",
+      "parent": "room/garage/aftermath/supply-rack-1",
+      "transform": {
+        "x": -8.3091,
+        "y": 0.09828,
+        "z": -2.815,
+        "yaw": 180
+      }
+    },
+    "room/garage/aftermath/packed-hose-2": {
+      "profile": "semantic",
+      "parent": "room/garage/aftermath/supply-rack-1",
+      "transform": {
+        "x": -8.1,
+        "y": 0.56628,
+        "z": -2.815,
+        "yaw": 180
+      }
+    },
+    "room/garage/aftermath/mask-bag-1": {
+      "profile": "semantic",
+      "parent": "room/garage/aftermath/supply-rack-1",
+      "transform": {
+        "x": -7.8908,
+        "y": 1.03428,
+        "z": -2.815,
+        "yaw": 180
+      }
+    },
+    "room/storage/aftermath/medical-box-4": {
+      "profile": "semantic",
+      "parent": "room/storage/aftermath/supply-rack-1",
+      "transform": {
+        "x": -2.8492,
+        "y": 0.09828,
+        "z": -8.885,
+        "yaw": 0
+      }
+    },
+    "room/storage/aftermath/dressing-3": {
+      "profile": "semantic",
+      "parent": "room/storage/aftermath/supply-rack-1",
+      "transform": {
+        "x": -2.4308,
+        "y": 0.09828,
+        "z": -8.885,
+        "yaw": 0
+      }
+    },
+    "room/storage/aftermath/food-bag-3": {
+      "profile": "semantic",
+      "parent": "room/storage/aftermath/supply-rack-1",
+      "transform": {
+        "x": -2.8492,
+        "y": 0.56628,
+        "z": -8.885,
+        "yaw": 0
+      }
+    },
+    "room/storage/aftermath/food-can-3": {
+      "profile": "semantic",
+      "parent": "room/storage/aftermath/supply-rack-1",
+      "transform": {
+        "x": -2.4308,
+        "y": 0.56628,
+        "z": -8.885,
+        "yaw": 0
+      }
+    },
+    "room/storage/aftermath/glove-box-3": {
+      "profile": "semantic",
+      "parent": "room/storage/aftermath/supply-rack-1",
+      "transform": {
+        "x": -2.8492,
+        "y": 1.03428,
+        "z": -8.885,
+        "yaw": 0
+      }
+    },
+    "room/storage/aftermath/masks-2": {
+      "profile": "semantic",
+      "parent": "room/storage/aftermath/supply-rack-1",
+      "transform": {
+        "x": -2.4308,
+        "y": 1.03428,
+        "z": -8.885,
+        "yaw": 0
+      }
+    },
+    "room/gear/aftermath/facepiece-1": {
+      "profile": "semantic",
+      "parent": "room/gear/aftermath/mask-cubby-1",
+      "transform": {
+        "x": -1.987,
+        "y": 0.0945,
+        "z": -5.5981,
+        "yaw": 0
+      }
+    },
+    "room/gear/aftermath/mask-bag-2": {
+      "profile": "semantic",
+      "parent": "room/gear/aftermath/mask-cubby-1",
+      "transform": {
+        "x": -1.8131,
+        "y": 0.5445,
+        "z": -5.5981,
+        "yaw": 0
+      }
+    },
+    "room/gear/aftermath/gloves-2": {
+      "profile": "semantic",
+      "parent": "room/gear/aftermath/mask-cubby-1",
+      "transform": {
+        "x": -1.987,
+        "y": 0.9945,
+        "z": -5.5981,
+        "yaw": 0
+      }
+    },
+    "room/gear/aftermath/torch-2": {
+      "profile": "semantic",
+      "parent": "room/gear/aftermath/mask-cubby-1",
+      "transform": {
+        "x": -1.6392,
+        "y": 0.9945,
+        "z": -5.5981,
+        "yaw": 0
+      }
+    },
+    "room/decon/aftermath/wash-gloves-3": {
+      "profile": "semantic",
+      "parent": "room/decon/aftermath/drying-rack-1",
+      "transform": {
+        "x": -5.185,
+        "y": 0.1008,
+        "z": 7.2585,
+        "yaw": 90
+      }
+    },
+    "room/decon/aftermath/apron-2": {
+      "profile": "semantic",
+      "parent": "room/decon/aftermath/drying-rack-1",
+      "transform": {
+        "x": -5.185,
+        "y": 0.1008,
+        "z": 6.7415,
+        "yaw": 90
+      }
+    },
+    "room/decon/aftermath/detergent-2": {
+      "profile": "semantic",
+      "parent": "room/decon/aftermath/drying-rack-1",
+      "transform": {
+        "x": -5.185,
+        "y": 0.5808,
+        "z": 7.2585,
+        "yaw": 90
+      }
+    },
+    "room/decon/aftermath/spray-2": {
+      "profile": "semantic",
+      "parent": "room/decon/aftermath/drying-rack-1",
+      "transform": {
+        "x": -5.185,
+        "y": 0.5808,
+        "z": 6.7415,
+        "yaw": 90
+      }
+    },
+    "room/decon/aftermath/rag-2": {
+      "profile": "semantic",
+      "parent": "room/decon/aftermath/drying-rack-1",
+      "transform": {
+        "x": -5.185,
+        "y": 1.0608,
+        "z": 7.2585,
+        "yaw": 90
+      }
+    },
+    "room/decon/aftermath/glove-box-1": {
+      "profile": "semantic",
+      "parent": "room/decon/aftermath/drying-rack-1",
+      "transform": {
+        "x": -5.185,
+        "y": 1.0608,
+        "z": 6.7415,
+        "yaw": 90
+      }
+    },
+    "room/kitchen/aftermath/dry-food-2": {
+      "profile": "semantic",
+      "parent": "room/kitchen/aftermath/supply-rack-1",
+      "transform": {
+        "x": 8.2091,
+        "y": 0.09828,
+        "z": -4.415,
+        "yaw": 180
+      }
+    },
+    "room/kitchen/aftermath/food-bag-2": {
+      "profile": "semantic",
+      "parent": "room/kitchen/aftermath/supply-rack-1",
+      "transform": {
+        "x": 7.7908,
+        "y": 0.09828,
+        "z": -4.415,
+        "yaw": 180
+      }
+    },
+    "room/kitchen/aftermath/food-can-5": {
+      "profile": "semantic",
+      "parent": "room/kitchen/aftermath/supply-rack-1",
+      "transform": {
+        "x": 8.2091,
+        "y": 0.56628,
+        "z": -4.415,
+        "yaw": 180
+      }
+    },
+    "room/kitchen/aftermath/food-can-6": {
+      "profile": "semantic",
+      "parent": "room/kitchen/aftermath/supply-rack-1",
+      "transform": {
+        "x": 7.7908,
+        "y": 0.56628,
+        "z": -4.415,
+        "yaw": 180
+      }
+    },
+    "room/kitchen/aftermath/drinks-1": {
+      "profile": "semantic",
+      "parent": "room/kitchen/aftermath/supply-rack-1",
+      "transform": {
+        "x": 8,
+        "y": 1.03428,
+        "z": -4.415,
+        "yaw": 180
+      }
+    },
+    "room/lounge/aftermath/book-4": {
+      "profile": "semantic",
+      "parent": "room/lounge/aftermath/bookcase-1",
+      "transform": {
+        "x": 16.1138,
+        "y": 0.10773,
+        "z": -4.215,
+        "yaw": 180
+      }
+    },
+    "room/lounge/aftermath/book-5": {
+      "profile": "semantic",
+      "parent": "room/lounge/aftermath/bookcase-1",
+      "transform": {
+        "x": 15.6861,
+        "y": 0.62073,
+        "z": -4.215,
+        "yaw": 180
+      }
+    },
+    "room/lounge/aftermath/radio-2": {
+      "profile": "semantic",
+      "parent": "room/lounge/aftermath/bookcase-1",
+      "transform": {
+        "x": 16.1138,
+        "y": 1.13373,
+        "z": -4.215,
+        "yaw": 180
+      }
+    },
+    "room/lounge/aftermath/cup-4": {
+      "profile": "semantic",
+      "parent": "room/lounge/aftermath/bookcase-1",
+      "transform": {
+        "x": 15.6861,
+        "y": 1.13373,
+        "z": -4.215,
+        "yaw": 180
+      }
+    },
+    "room/dorm/aftermath/sheets-1": {
+      "profile": "semantic",
+      "parent": "room/dorm/aftermath/linen-rack-1",
+      "transform": {
+        "x": 7.895,
+        "y": 0.09576,
+        "z": -3.1114,
+        "yaw": 90
+      }
+    },
+    "room/dorm/aftermath/book-1": {
+      "profile": "semantic",
+      "parent": "room/dorm/aftermath/linen-rack-1",
+      "transform": {
+        "x": 7.895,
+        "y": 0.55176,
+        "z": -3.3276,
+        "yaw": 90
+      }
+    },
+    "room/dorm/aftermath/earplug-case-2": {
+      "profile": "semantic",
+      "parent": "room/dorm/aftermath/linen-rack-1",
+      "transform": {
+        "x": 7.895,
+        "y": 1.00776,
+        "z": -2.8952,
+        "yaw": 90
+      }
+    },
+    "room/dorm/aftermath/cup-1": {
+      "profile": "semantic",
+      "parent": "room/dorm/aftermath/linen-rack-1",
+      "transform": {
+        "x": 7.895,
+        "y": 1.00776,
+        "z": -3.3276,
+        "yaw": 90
+      }
+    },
+    "room/bath/aftermath/sheets-1": {
+      "profile": "semantic",
+      "parent": "room/bath/aftermath/linen-rack-1",
+      "transform": {
+        "x": 6.4,
+        "y": 0.09576,
+        "z": 3.635,
+        "yaw": 180
+      }
+    },
+    "room/bath/aftermath/rag-1": {
+      "profile": "semantic",
+      "parent": "room/bath/aftermath/linen-rack-1",
+      "transform": {
+        "x": 6.6162,
+        "y": 0.55176,
+        "z": 3.635,
+        "yaw": 180
+      }
+    },
+    "room/bath/aftermath/spray-1": {
+      "profile": "semantic",
+      "parent": "room/bath/aftermath/linen-rack-1",
+      "transform": {
+        "x": 6.1838,
+        "y": 0.55176,
+        "z": 3.635,
+        "yaw": 180
+      }
+    },
+    "room/bath/aftermath/glove-box-1": {
+      "profile": "semantic",
+      "parent": "room/bath/aftermath/linen-rack-1",
+      "transform": {
+        "x": 6.6162,
+        "y": 1.00776,
+        "z": 3.635,
+        "yaw": 180
+      }
+    },
+    "room/bath/aftermath/wash-gloves-1": {
+      "profile": "semantic",
+      "parent": "room/bath/aftermath/linen-rack-1",
+      "transform": {
+        "x": 6.1838,
+        "y": 1.00776,
+        "z": 3.635,
+        "yaw": 180
+      }
+    },
+    "room/meeting/aftermath/medical-box-1": {
+      "profile": "semantic",
+      "parent": "room/meeting/aftermath/supply-rack-1",
+      "transform": {
+        "x": 2.6492,
+        "y": 0.09828,
+        "z": 7.1007,
+        "yaw": 180
+      }
+    },
+    "room/meeting/aftermath/food-bag-1": {
+      "profile": "semantic",
+      "parent": "room/meeting/aftermath/supply-rack-1",
+      "transform": {
+        "x": 2.2308,
+        "y": 0.09828,
+        "z": 7.1007,
+        "yaw": 180
+      }
+    },
+    "room/meeting/aftermath/masks-1": {
+      "profile": "semantic",
+      "parent": "room/meeting/aftermath/supply-rack-1",
+      "transform": {
+        "x": 2.6492,
+        "y": 0.56628,
+        "z": 7.1007,
+        "yaw": 180
+      }
+    },
+    "room/meeting/aftermath/dressing-1": {
+      "profile": "semantic",
+      "parent": "room/meeting/aftermath/supply-rack-1",
+      "transform": {
+        "x": 2.2308,
+        "y": 0.56628,
+        "z": 7.1007,
+        "yaw": 180
+      }
+    },
+    "room/meeting/aftermath/book-2": {
+      "profile": "semantic",
+      "parent": "room/meeting/aftermath/supply-rack-1",
+      "transform": {
+        "x": 2.6492,
+        "y": 1.03428,
+        "z": 7.1007,
+        "yaw": 180
+      }
+    },
+    "room/meeting/aftermath/food-can-2": {
+      "profile": "semantic",
+      "parent": "room/meeting/aftermath/supply-rack-1",
+      "transform": {
+        "x": 2.2308,
+        "y": 1.03428,
+        "z": 7.1007,
+        "yaw": 180
+      }
+    },
+    "room/foyer/aftermath/medical-box-2": {
+      "profile": "semantic",
+      "parent": "room/foyer/aftermath/supply-rack-1",
+      "transform": {
+        "x": 18.645,
+        "y": 0.09828,
+        "z": 7.4909,
+        "yaw": 270
+      }
+    },
+    "room/foyer/aftermath/dressing-1": {
+      "profile": "semantic",
+      "parent": "room/foyer/aftermath/supply-rack-1",
+      "transform": {
+        "x": 18.645,
+        "y": 0.09828,
+        "z": 7.9092,
+        "yaw": 270
+      }
+    },
+    "room/foyer/aftermath/food-bag-1": {
+      "profile": "semantic",
+      "parent": "room/foyer/aftermath/supply-rack-1",
+      "transform": {
+        "x": 18.645,
+        "y": 0.56628,
+        "z": 7.4909,
+        "yaw": 270
+      }
+    },
+    "room/foyer/aftermath/masks-1": {
+      "profile": "semantic",
+      "parent": "room/foyer/aftermath/supply-rack-1",
+      "transform": {
+        "x": 18.645,
+        "y": 0.56628,
+        "z": 7.9092,
+        "yaw": 270
+      }
+    },
+    "room/foyer/aftermath/glove-box-1": {
+      "profile": "semantic",
+      "parent": "room/foyer/aftermath/supply-rack-1",
+      "transform": {
+        "x": 18.645,
+        "y": 1.03428,
+        "z": 7.4909,
+        "yaw": 270
+      }
+    },
+    "room/foyer/aftermath/food-can-2": {
+      "profile": "semantic",
+      "parent": "room/foyer/aftermath/supply-rack-1",
+      "transform": {
+        "x": 18.645,
+        "y": 1.03428,
+        "z": 7.9092,
+        "yaw": 270
+      }
     }
   }
 }

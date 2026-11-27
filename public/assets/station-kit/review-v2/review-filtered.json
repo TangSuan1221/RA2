@@ -1,0 +1,2539 @@
+{
+  "generatedAt": "2026-11-23T07:55:47.059Z",
+  "origin": "http://127.0.0.1:5173",
+  "filter": [
+    "dining-table",
+    "dining-chair",
+    "engine",
+    "sofa",
+    "scba-reserve",
+    "pump-test-bench",
+    "radio",
+    "printer",
+    "photo"
+  ],
+  "manifestSha256": "222d495c80c8a02ad725744db25e597d94f0b92e5e944dad9c5ec16e157a2311",
+  "scope": "Independent exported GLB technical checks and model projections. Visual approval must be supplied by a separate reviewer.",
+  "assets": [
+    {
+      "id": "dining-chair",
+      "label": "餐椅",
+      "sizeWHD_m": [
+        0.46,
+        0.88,
+        0.466
+      ],
+      "bottom_m": 0,
+      "meshCount": 24,
+      "triangles": 2752,
+      "nonFinitePositions": 0,
+      "materials": [
+        {
+          "name": "iron",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "rubber",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "oak",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "steel",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "findings": [],
+      "visualStatus": "NEEDS_REVIEW",
+      "manifestDelta_m": 0,
+      "technicalStatus": "PASS",
+      "modelSha256": "cdbf7c389c13ff77732d5b1f453134705ad0e8b5cf49b8f18bc96368b8636b43",
+      "designSha256": "1d2bb67479a499977eb855a48ae30197b3c931934059218727454ca7ca9dd9a2",
+      "designSource": "design-v2/views/dining-chair.svg",
+      "usedInRooms": true,
+      "projection": "models/dining-chair.png"
+    },
+    {
+      "id": "dining-table",
+      "label": "长餐桌",
+      "sizeWHD_m": [
+        2.4,
+        0.73,
+        1.018
+      ],
+      "bottom_m": 0,
+      "meshCount": 29,
+      "triangles": 3372,
+      "nonFinitePositions": 0,
+      "materials": [
+        {
+          "name": "oak",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "iron",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "steel",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "findings": [],
+      "visualStatus": "NEEDS_REVIEW",
+      "manifestDelta_m": 0,
+      "technicalStatus": "PASS",
+      "modelSha256": "1ca11006d867d2d85704dafd4f29f8d4ff2148e51f132de5e6bc89dc4d6d6c76",
+      "designSha256": "1c0460f0e659401010a4c5e18e0f17b715b00e9068aebb82f8ce5a9f60acfc82",
+      "designSource": "design-v2/views/dining-table.svg",
+      "usedInRooms": true,
+      "projection": "models/dining-table.png"
+    },
+    {
+      "id": "engine",
+      "label": "消防车",
+      "sizeWHD_m": [
+        2.883408,
+        3.1488,
+        8.364
+      ],
+      "bottom_m": 0,
+      "meshCount": 256,
+      "triangles": 28628,
+      "nonFinitePositions": 0,
+      "materials": [
+        {
+          "name": "iron",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "red",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "rubber",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "black",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "glass",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": true,
+          "opacity": 0.44,
+          "maps": {
+            "map": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "steel",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "amber",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "white",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "blue",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "paper",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "findings": [],
+      "visualStatus": "NEEDS_REVIEW",
+      "manifestDelta_m": 0.000008000000000230045,
+      "technicalStatus": "PASS",
+      "modelSha256": "2dc3fd986dfac6d179f70e8913ae0f9abcd7b4e1c06736a8570f68a43005bbeb",
+      "designSha256": "b70a62dcc401dbc19036ed2b95ff1cd24db1c972f26e5d8aba0c5ef6d9a6f5fa",
+      "designSource": "design-v2/views/engine.svg",
+      "usedInRooms": true,
+      "projection": "models/engine.png"
+    },
+    {
+      "id": "photo",
+      "label": "历史照片框",
+      "sizeWHD_m": [
+        0.34,
+        0.27,
+        0.02835
+      ],
+      "bottom_m": 0,
+      "meshCount": 7,
+      "triangles": 756,
+      "nonFinitePositions": 0,
+      "materials": [
+        {
+          "name": "oak",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "paper",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "photo/graphic-face",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 1448,
+              "height": 1086,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "findings": [],
+      "visualStatus": "NEEDS_REVIEW",
+      "manifestDelta_m": 0.00005000000000000143,
+      "technicalStatus": "PASS",
+      "modelSha256": "e6d1dc527780f35449518438fe38bd5487a43a7bbc8658d3d1c473d22fe07aa0",
+      "designSha256": "61130b1bcbfeefae6db2fb68f7ccd93b6ff74267fecbe50ffa4be6ff4a4a044d",
+      "designSource": "design-v2/views/photo.svg",
+      "usedInRooms": true,
+      "projection": "models/photo.png"
+    },
+    {
+      "id": "printer",
+      "label": "打印机",
+      "sizeWHD_m": [
+        0.43,
+        0.2475,
+        0.3762
+      ],
+      "bottom_m": 0,
+      "meshCount": 13,
+      "triangles": 1444,
+      "nonFinitePositions": 0,
+      "materials": [
+        {
+          "name": "gray",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "white",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "black",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "paper",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "printer/graphic-face",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 512,
+              "height": 512,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "iron",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "rubber",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "findings": [],
+      "visualStatus": "NEEDS_REVIEW",
+      "manifestDelta_m": 0,
+      "technicalStatus": "PASS",
+      "modelSha256": "b4eff296b980ef80ce6632660bd54d5037e663d9b7159d5782f171cbd8ce5531",
+      "designSha256": "4989a216b7daa3f9e9d917953dbd7dfdbb086c231abeee095a43ea29f7892da0",
+      "designSource": "design-v2/views/printer.svg",
+      "usedInRooms": true,
+      "projection": "models/printer.png"
+    },
+    {
+      "id": "pump-test-bench",
+      "label": "双表试泵台",
+      "sizeWHD_m": [
+        1.7969231009483337,
+        1.7384614944458008,
+        0.8164948523044586
+      ],
+      "bottom_m": 0,
+      "meshCount": 51,
+      "triangles": 14948,
+      "nonFinitePositions": 0,
+      "materials": [
+        {
+          "name": "steel",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "iron",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "red",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "black",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "brass",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "pump-test-bench/gauge-face",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 512,
+              "height": 512,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "findings": [],
+      "visualStatus": "NEEDS_REVIEW",
+      "manifestDelta_m": 0.000038505554199153025,
+      "technicalStatus": "PASS",
+      "modelSha256": "de620248d5055cf0f10cb6457e3f8370e4e9d68fb2720f85ce2960a261254117",
+      "designSha256": "f9ea078b6847ef6aae88878b80356ed45089f317cfec13d8cb36107d4ee000d9",
+      "designSource": "design-v2/views/pump-test-bench.svg",
+      "usedInRooms": true,
+      "projection": "models/pump-test-bench.png"
+    },
+    {
+      "id": "radio",
+      "label": "电台",
+      "sizeWHD_m": [
+        0.27,
+        0.0912975,
+        0.188195
+      ],
+      "bottom_m": 0,
+      "meshCount": 27,
+      "triangles": 2976,
+      "nonFinitePositions": 0,
+      "materials": [
+        {
+          "name": "black",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "iron",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "radio/graphic-face",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 512,
+              "height": 512,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "white",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "rubber",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "findings": [],
+      "visualStatus": "NEEDS_REVIEW",
+      "manifestDelta_m": 0.0000050000000000050004,
+      "technicalStatus": "PASS",
+      "modelSha256": "1bf9a05be54cc81b2e43e9be23ede93224a223c11a04a3495f9753611adf06db",
+      "designSha256": "b5eba3331196f678e4cfe81f79c5489f6231236e02e7f1f51c8761f170f3d346",
+      "designSource": "design-v2/views/radio.svg",
+      "usedInRooms": true,
+      "projection": "models/radio.png"
+    },
+    {
+      "id": "scba-reserve",
+      "label": "备用呼吸器瓶架",
+      "sizeWHD_m": [
+        1.1700000000000002,
+        1,
+        0.41175
+      ],
+      "bottom_m": 0,
+      "meshCount": 46,
+      "triangles": 10404,
+      "nonFinitePositions": 0,
+      "materials": [
+        {
+          "name": "iron",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "red",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "steel",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "amber",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "brass",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "scba-reserve/gauge-face",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 512,
+              "height": 512,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "rubber",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "white",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "findings": [],
+      "visualStatus": "NEEDS_REVIEW",
+      "manifestDelta_m": 0.00004999999999999449,
+      "technicalStatus": "PASS",
+      "modelSha256": "ec7c92aefa664f1651127957258c1ba250dbbb7b8722055f20f6b23f224bd82c",
+      "designSha256": "b6c2ae1e2f9ef0281954f47af4d85f1cd4bdc509bb0fcf91c66794472164016f",
+      "designSource": "design-v2/views/scba-reserve.svg",
+      "usedInRooms": true,
+      "projection": "models/scba-reserve.png"
+    },
+    {
+      "id": "sofa",
+      "label": "沙发",
+      "sizeWHD_m": [
+        2.04015,
+        0.8499999822676181,
+        0.8624
+      ],
+      "bottom_m": 0,
+      "meshCount": 20,
+      "triangles": 10696,
+      "nonFinitePositions": 0,
+      "materials": [
+        {
+          "name": "oak",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 1024,
+              "height": 1024,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "fabric-blue",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "cloth",
+          "type": "MeshStandardMaterial",
+          "color": "ffffff",
+          "roughness": 1,
+          "metalness": 1,
+          "transparent": false,
+          "opacity": 1,
+          "maps": {
+            "map": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "srgb",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "normalMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "roughnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            },
+            "metalnessMap": {
+              "width": 256,
+              "height": 256,
+              "colorSpace": "",
+              "repeat": [
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "findings": [],
+      "visualStatus": "NEEDS_REVIEW",
+      "manifestDelta_m": 0.00004999999999988347,
+      "technicalStatus": "PASS",
+      "modelSha256": "84098e7250fc909eb504b26e8e0665c7508f6e0c2a88836097b9a1853c299902",
+      "designSha256": "f04a9c3dabb533e688abe04fde12a66b003b656663e6fc06b93b85475a612fa0",
+      "designSource": "design-v2/views/sofa.svg",
+      "usedInRooms": true,
+      "projection": "models/sofa.png"
+    }
+  ],
+  "errors": []
+}

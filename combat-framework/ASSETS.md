@@ -19,7 +19,7 @@
 
 派生资源 `public/assets/combat/character-female.glb`：UAL1 → Superhero_Female_FullBody；65 同名骨映射、休止姿态旋转差修正、30Hz 采样。逐片段长度见 `assets-source/retarget-report.json`。生成器 `tools/retarget.py` 需在已载入源和目标的 Blender `CombatAssetLab` 场景中运行。
 
-追加 UAL2 重定向后，共 85 段不重复动作、4193 帧。`retarget-report-ual2.json` 记录新增 42 段；重复 A_TPose 不计入。角色头发来自同包 Hair_Buns，衣裤鞋由 CC0 基体的权重网格派生，制作脚本 `tools/outfit.py`；属于原型美术。
+追加 UAL2 重定向后，共 85 段不重复动作、4193 帧。`retarget-report-ual2.json` 记录新增 42 段；重复 A_TPose 不计入。角色现采用无头发外观，共享 GLB 已解除 Combat_Hair 网格挂载，导出脚本也排除该网格；原 Hair_Buns 来自同包。衣裤鞋由 CC0 基体的权重网格派生，制作脚本 `tools/outfit.py`；属于原型美术。
 
 ## CMU 动捕
 
@@ -58,3 +58,19 @@
 - SHA256：左 `e1bcf172a436a742512aac9645d7cbe586d1f6d17864a0b1b123ec1ac40134e6`；右 `c61698f7844175372cf4600df6f2f60776dda1ed252fb50c7fc0ce20fc0be302`。
 - Blender脚本 `tools/retarget-turn.py` 将其适配65骨架，并把逐帧pelvis yaw分离到headings，避免角色控制器与动作重复旋转。每段51帧，共102帧，未计入移动MMDB。
 - 运行清单现有160段；这两段已烘焙但尚未接入转身动作调度，不能据此宣称转身脚滑已修复。完整复现顺序：retarget-extra.py → retarget-turn.py → bake-mm.mjs。
+
+## 角色外观调整（2026-11-23）
+
+按使用者要求，运行角色不显示头发与白色眉毛。GLB 保留骨架、动作与其余网格，仅移除头发和 Eyebrows 节点的网格绑定；outfit.py 导出时排除对应网格，避免重建后恢复。所有使用该共享角色的页面生效。
+
+## 八方向步行替换（2026-11-23）
+
+使用 Quaternius Universal Animation Library 2 的八段真实方向循环，由 KinemIQ 公开分发（CC0 1.0）：https://kinemiq.app/free-walk-cycle-animations/ 。左、右横移动作介绍：https://kinemiq.app/animations/walk-sideways-right/ 。
+
+下载路径 `https://kinemiq.app/wp-content/kinemiq-app/library/clips/{id}.glb`，id 为 walk_fwd_loop、walk_fwd_l_loop、walk_fwd_r_loop、walk_l_loop、walk_r_loop、walk_bwd_loop、walk_bwd_l_loop、walk_bwd_r_loop。源文件保存在 assets-source/KinemIQ；逐文件 SHA256、嵌入版权、原始来源和根轨迹在 public/data/combat/eight-way.json。
+
+`tools/retarget-eight-way.py` 用 Blender 后台打开归档骨架，转换至项目 65 骨、30 Hz，每段 41 帧，共 328 帧。水平位移由控制器负责，根轨迹仅用于步频标定，不加入 MMDB。八段可在动作验收台按 EightWay 搜索并调倍率，沿用共享 rateFor 配置；消防局和角色练习台读取同一组资源。持枪上半身使用已有 TPS 瞄准姿态叠层。
+
+本次替换站立八方向步行；前向冲刺保留原跑步片段，侧向加速复用方向步行循环，不宣称新增八方向跑步或蹲行动捕。按 ART-SNAP-01 至 04，动态角色不属于静态放置清单；宿主为角色骨架，安装依据为同名骨映射，未修改建筑、交互物安装点或静态吸附关系。
+
+验收：`node --test combat-framework/tests/eight-way.test.mjs combat-framework/tests/root-motion.test.mjs` 7 项通过；`node tools/check-eight-way.mjs` 验证已打开/新开页面倍率同步、练习台和消防局 A/D 真实按键选片及 yaw 不变，浏览器无脚本错误。截图见 `evidence/eight-way/`。构建通过。未将本次动作验收作为整关通行或全部姿态验收。

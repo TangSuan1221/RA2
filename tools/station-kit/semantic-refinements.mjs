@@ -1,0 +1,122 @@
+import {TessellateModifier} from 'three/addons/modifiers/TessellateModifier.js';
+import {Shape,Path,ExtrudeGeometry,Vector3,BufferGeometry,Float32BufferAttribute,TubeGeometry,CatmullRomCurve3} from 'three';
+import './catalog.mjs';
+import './specials.mjs';
+import './details.mjs';
+import './variants.mjs';
+import './aftermath.mjs';
+import {designs,design,b,c,e,ring,part} from './designs.mjs';
+
+// Semantic rebuilds: authored existing design envelopes, NOT new universal metrics.
+// Metrics: unit metres, bottom pivot and scale=(1,1,1); no seat/table targets changed.
+// Construction sources: indexed apex dirt/pbr material separation; thick closed cuts
+// follow the indexed three-pinata solid-fragment principle. Object-specific dimensions
+// remain design choices/TBD; these are identifiable assemblies, not standards claims.
+export const semanticGeometries=new Map();
+const norm=g=>{g.computeBoundingBox();const mid=g.boundingBox.getCenter(new Vector3()),s=g.boundingBox.getSize(new Vector3());g.translate(-mid.x,-mid.y,-mid.z);g.scale(1/s.x,1/s.y,1/s.z);g.computeVertexNormals();g.computeBoundingBox();return g;};
+function solid(id,points,depth=.14,turn=false){const s=new Shape();s.moveTo(...points[0]);for(const p of points.slice(1))s.lineTo(...p);s.closePath();const g=new ExtrudeGeometry(s,{depth,steps:1,bevelEnabled:true,bevelThickness:.018,bevelSize:.018,bevelSegments:3});if(turn)g.rotateX(-Math.PI/2);semanticGeometries.set(id,norm(g));}
+solid('sem-glove',[[-.28,-.5],[.28,-.5],[.30,-.06],[.48,.10],[.50,.24],[.40,.28],[.26,.12],[.24,.43],[.16,.49],[.10,.43],[.08,.16],[.06,.48],[-.02,.50],[-.09,.43],[-.10,.15],[-.14,.40],[-.22,.43],[-.28,.36],[-.26,.10],[-.31,.28],[-.40,.29],[-.44,.21],[-.36,-.04]],.12,true);
+solid('sem-coat',[[-.29,-.5],[.29,-.5],[.31,.11],[.39,-.04],[.5,.02],[.47,.28],[.30,.44],[.13,.5],[.09,.42],[-.09,.42],[-.13,.5],[-.30,.44],[-.47,.28],[-.5,.02],[-.39,-.04],[-.31,.11]],.20);
+solid('sem-shirt',[[-.30,-.5],[.30,-.5],[.30,.08],[.48,.02],[.5,.29],[.20,.47],[.11,.5],[.07,.40],[-.07,.40],[-.11,.5],[-.20,.47],[-.5,.29],[-.48,.02],[-.30,.08]],.12,true);
+solid('sem-spanner',[[-.13,-.5],[.13,-.5],[.13,.1],[.38,.21],[.50,.42],[.25,.5],[.16,.28],[-.13,.20],[-.23,.38],[-.15,.5],[-.40,.47],[-.5,.30],[-.30,.1],[-.13,.05]],.10);
+const broken=[[-.5,-.5],[.5,-.5],[.5,-.28],[.37,-.19],[.43,-.05],[.28,.05],[.35,.17],[.19,.23],[.23,.34],[.06,.31],[.02,.43],[-.10,.38],[-.14,.5],[-.5,.5]];
+solid('sem-broken-wall',broken,.20);
+// Recessed, perforated circular face plate, true holes with thickness.
+{const s=new Shape();s.absarc(0,0,.5,0,Math.PI*2,false);for(const [n,r] of [[1,0],[8,.16],[14,.30],[20,.42]])for(let i=0;i<n;i++){const a=i*Math.PI*2/n,p=new Path();p.absarc(Math.cos(a)*r,Math.sin(a)*r,.021,0,Math.PI*2,true);s.holes.push(p);}semanticGeometries.set('sem-shower-face',norm(new ExtrudeGeometry(s,{depth:.035,steps:1,bevelEnabled:false,curveSegments:12})));}
+function tube(id,points,r=.035){semanticGeometries.set(id,norm(new TubeGeometry(new CatmullRomCurve3(points.map(p=>new Vector3(...p))),32,r,8,false)));}
+tube('sem-headband',[[-.43,-.40,0],[-.47,-.05,0],[-.32,.35,0],[0,.5,0],[.32,.35,0],[.47,-.05,0],[.43,-.40,0]],.034);
+tube('sem-shoulder-strap',[[-.3,-.5,0],[-.42,-.05,.18],[-.27,.4,.05],[0,.5,-.04],[.18,.25,.0],[.30,-.15,.12],[.25,-.5,.1]],.07);
+// Sloped lectern board is a solid tilted slab, not a cabinet with drawers.
+{const v=[],ix=[];for(const x of [-.5,.5])for(const z of [-.5,.5])for(const t of [-1,1])v.push(x,-z*.22+t*.025,z);
+ const faces=[[0,2,3,1],[4,5,7,6],[0,1,5,4],[2,6,7,3],[0,4,6,2],[1,3,7,5]];for(const [a,b,c,d] of faces)ix.push(a,b,c,a,c,d);const g=new BufferGeometry();g.setAttribute('position',new Float32BufferAttribute(v,3));g.setAttribute('uv',new Float32BufferAttribute(v.flatMap((_,i)=>i%3===0?[v[i]+.5,v[i+2]+.5]:[]),2));g.setIndex(ix);semanticGeometries.set('sem-lectern-top',norm(g));}
+function refine(id,recipe){const i=designs.findIndex(a=>a.id===id);if(i<0)throw Error(id);const a=designs.splice(i,1)[0];design(a.id,a.label,a.group,a.size,recipe,a.host);}
+const S=(name,shape,mat,x,y,z,w,h,d)=>part(name,shape,mat,x,y,z,w,h,d);
+refine('lectern',()=>{b('weighted-base','iron',0,.035,0,.86,.07,.88);b('column','oak',0,.44,-.05,.30,.78,.24);b('front-panel','oak',0,.56,.115,.68,.64,.045);S('sloped-reading-surface','sem-lectern-top','oak',0,.91,0,1,.18,1);b('book-stop','oak',0,.847,.45,.91,.035,.026);for(const x of [-.41,.41])c('board-screw','steel',x,.91,0,.015,.008,.018);});
+refine('alarm-clock',()=>{b('clock-body','black',0,.52,0,.97,.89,.72);c('bezel','steel',0,.54,.36,.85,.86,.11,'z');c('clock-face','paper',0,.54,.425,.78,.79,.025,'z');for(let i=0;i<12;i++){const a=i*Math.PI/6;b('hour-index','black',.33*Math.sin(a),.54+.335*Math.cos(a),.444,.022,.055,.012,-a);}b('hour-hand','black',.11*Math.sin(1.05),.54+.11*Math.cos(1.05),.455,.024,.22,.015,-1.05);b('minute-hand','black',.145*Math.sin(.30),.54+.145*Math.cos(.30),.467,.019,.29,.012,-.30);c('hands-pin','brass',0,.54,.48,.045,.045,.02,'z');for(const x of [-.32,.32])b('foot','rubber',x,.035,0,.18,.07,.54);b('snooze','iron',0,.977,0,.40,.046,.30);});
+refine('shower-head',()=>{c('rear-shell','steel',0,.5,-.05,.97,.97,.67,'z');c('dark-recess','black',0,.5,.292,.89,.89,.018,'z');S('perforated-spray-face','sem-shower-face','steel',0,.5,.39,.94,.94,.12);c('rear-connector','brass',0,.5,-.397,.24,.24,.205,'z');});
+refine('spanner',()=>S('forged-open-jaw','sem-spanner','steel',0,.5,0,1,1,1));
+refine('spray',()=>{c('bottle','white',0,.31,-.04,.86,.57,.83);e('shoulder','white',0,.60,-.04,.85,.19,.82);c('neck','white',0,.73,-.04,.38,.18,.40);c('threaded-collar','blue',0,.787,-.04,.48,.08,.48);b('pump-head','blue',0,.89,.02,.52,.19,.66);c('spray-nozzle','black',0,.91,.415,.33,.12,.17,'z');c('nozzle-hole','black',0,.91,.494,.15,.06,.012,'z');b('trigger','blue',0,.765,.27,.16,.20,.13,-.12);b('instruction','paper',0,.34,.387,.58,.26,.016);});
+refine('scrub-brush',()=>{S('brush-board','soft-back','oak',0,.50,-.20,.96,.96,.28);for(let row=0;row<11;row++)for(let col=0;col<5;col++){const x=-.36+col*.18,y=.10+row*.080;for(let k=0;k<7;k++){const a=k*Math.PI*2/7;c('individual-bristle','cloth',x+Math.cos(a)*.026,y+Math.sin(a)*.012,.15,.015,.006,.43+(k%3)*.014,'z');}}b('hand-strap','rubber',0,.50,-.39,.76,.16,.20);});
+for(const [id,mat] of [['gloves','cloth'],['wash-gloves','fabric-blue']])refine(id,()=>{S('palm-and-five-fingers','sem-glove',mat,-.025,.50,0,.92,.90,.98);b('cuff-seam','cloth',-.025,.90,.387,.48,.025,.035);});
+refine('uniform',()=>{S('folded-collared-shirt','sem-shirt','fabric-blue',0,.45,0,.98,.76,.98);for(const x of [-.11,.11])b('collar','fabric-blue',x,.89,-.33,.19,.19,.16,x<0?.25:-.25);b('button-placket','fabric-blue',0,.86,.06,.047,.035,.54);for(let i=0;i<4;i++)c('button','black',0,.895,-.10+i*.12,.018,.018,.023);b('chest-pocket','fabric-blue',-.18,.85,-.015,.20,.045,.22);});
+refine('coat',()=>{S('continuous-sleeves-and-torso','sem-coat','cloth',0,.50,0,.98,.98,.88);b('closure','black',0,.47,.454,.025,.77,.025);for(const x of [-.19,.19]){S('cargo-pocket','soft-back','cloth',x,.27,.445,.27,.19,.08);b('pocket-flap','cloth',x,.37,.493,.29,.038,.018);b('reflective-chest','fabric-amber',x,.59,.45,.30,.038,.025);}b('reflective-hem','fabric-amber',0,.12,.45,.58,.048,.025);for(const x of [-.42,.42])b('reflective-cuff','fabric-amber',x,.50,.35,.13,.045,.025);for(const x of [-.09,.09])b('collar','cloth',x,.94,.29,.15,.10,.25,x<0?.12:-.12);});
+refine('harness',()=>{S('backplate','soft-back','black',0,.51,-.30,.69,.94,.20);for(const x of [-.26,.26])S('shoulder-webbing','sem-shoulder-strap','rubber',x,.56,.04,.29,.86,.76);for(const y of [.35,.70])b('cylinder-retaining-band','black',0,y,.34,.78,.055,.15);b('waist-belt','black',0,.17,.12,.98,.09,.18);b('waist-buckle','steel',0,.17,.25,.18,.12,.09);for(const x of [-.27,.27])b('adjuster','steel',x,.35,.31,.13,.09,.08);});
+refine('headset',()=>{S('open-headband','sem-headband','black',0,.62,0,.90,.76,.27);for(const x of [-.37,.37]){S('earcup','soft-back','black',x,.24,0,.25,.43,.86);S('ear-pad','soft-seat','rubber',x*.77,.24,0,.09,.35,.75);b('slider','steel',x,.53,0,.041,.25,.19);}c('cable-outlet','black',-.36,.04,0,.054,.08,.11);});
+// variants were already built: replace their cloned clothing instead of leaving stale blobs.
+function replaceAttached(targetId,sourceId,size,position){const target=designs.find(a=>a.id===targetId),source=designs.find(a=>a.id===sourceId);if(!target||!source)return;target.parts=target.parts.filter(p=>!p.name.startsWith(sourceId+'-'));for(const p of source.parts){const q={...p,name:sourceId+'-'+p.name};for(let i=0;i<3;i++){const k=['x','y','z'][i],s=['w','h','d'][i];q[k]=(p[k]*size[i]+position[i])/target.size[i];q[s]=p[s]*size[i]/target.size[i];}target.parts.push(q);}}
+replaceAttached('locker-ready','coat',[.48,.73,.24],[0,.70,.02]);
+replaceAttached('locker-personal','uniform',[.40,.076,.32],[0,.42,.02]);
+
+// Expanded family corrections. Paper dispenser "towels" is not textile towels.
+tube('sem-carry-handle',[[-.42,-.5,0],[-.34,.28,0],[0,.5,0],[.34,.28,0],[.42,-.5,0]],.045);
+tube('sem-mop-strand',[[-.1,.5,0],[.08,.17,.06],[-.12,-.12,.02],[.12,-.39,.15],[.32,-.5,.20]],.025);
+solid('sem-apron',[[-.42,-.5],[.42,-.5],[.38,.06],[.22,.15],[.20,.5],[-.20,.5],[-.22,.15],[-.38,.06]],.08,true);
+{const s=new Shape();s.moveTo(-.40,-.5);s.quadraticCurveTo(-.5,.20,-.25,.44);s.quadraticCurveTo(0,.56,.25,.44);s.quadraticCurveTo(.5,.20,.40,-.5);s.closePath();const h=new Path();h.absellipse(0,.06,.255,.30,0,Math.PI*2,true,0);s.holes.push(h);semanticGeometries.set('sem-hood-face',norm(new ExtrudeGeometry(s,{depth:.15,bevelEnabled:true,bevelSize:.025,bevelThickness:.035,bevelSegments:3,curveSegments:24})));}
+function bag(id,mat,kind='duffel'){refine(id,()=>{
+ const sack=kind==='sack',bodyH=sack?.82:.65;
+ S('sewn-body','soft-back',mat,0,bodyH/2,0,.94,bodyH,.91);
+ for(const x of [-.45,.45])S('folded-end-gusset','soft-seat',mat,x,bodyH*.48,0,.07,bodyH*.86,.84);
+ for(const z of [-.448,.448]){b('lower-piped-seam','cloth',0,.10,z,.84,.018,.020);b('top-piped-seam','cloth',0,bodyH-.055,z,.83,.018,.020);}
+ if(sack){S('gathered-neck','soft-quilt',mat,0,.86,0,.62,.17,.60);ring('drawcord','rubber',0,.93,0,.48,.035,.44,'y');c('cord-toggle','black',.22,.89,.18,.065,.11,.07);}
+ else{b('zipper-tape','black',0,.664,0,.73,.022,.048);for(let i=0;i<16;i++)b('zipper-tooth','steel',-.34+i*.045,.679,0,.019,.011,.039);for(const z of [-.24,.24])S('attached-carry-handle','sem-carry-handle',mat,0,.82,z,.48,.34,.065);for(const x of [-.23,.23])for(const z of [-.24,.24])b('handle-anchor','cloth',x,.61,z,.08,.16,.045);}
+ if(id==='ems-bag'){b('medical-patch','white',0,.36,.47,.31,.26,.018);b('cross-upright','red',0,.36,.483,.055,.20,.008);b('cross-horizontal','red',0,.36,.484,.22,.045,.008);}
+ });}
+bag('ems-bag','fabric-red');bag('mask-bag','fabric-black');bag('abandoned-duffel','fabric-olive');bag('laundry-bag','cloth','sack');bag('linen-bag','cloth','sack');
+refine('food-bag',()=>{S('creased-paper-sack','soft-back','paper',0,.43,0,.94,.84,.94);S('folded-paper-mouth','soft-quilt','paper',0,.91,0,.91,.16,.27);for(const x of [-.38,.38])b('fold-crease','paper',x,.43,.445,.017,.72,.035);b('paper-seam','paper',0,.42,-.47,.12,.70,.016);});
+refine('hood',()=>{S('continuous-hood-face','sem-hood-face','cloth',0,.50,.28,.95,.99,.30);S('hood-back','soft-back','cloth',0,.53,-.22,.86,.90,.53);S('neck-drape','soft-quilt','cloth',0,.09,.015,.99,.16,.93);});
+refine('apron',()=>{S('cloth-bib-and-skirt','sem-apron','fabric-green',0,.43,0,.95,.65,.98);S('neck-loop','sem-carry-handle','fabric-green',0,.80,-.36,.36,.34,.10);b('patch-pocket','fabric-green',0,.79,.17,.55,.06,.29);for(const x of [-.43,.43])S('waist-tie','soft-quilt','fabric-green',x,.52,-.03,.14,.10,.32);});
+for(const id of ['blanket','blanket-bed','sheets','rag','dishcloth'])refine(id,()=>{const mat=id==='sheets'?'fabric-white':id==='dishcloth'?'cloth':'fabric-blue';S('continuous-folded-cloth','soft-quilt',mat,0,.50,0,.98,.94,.98);for(const x of [-.48,.48])b('stitched-hem',mat,x,.5,0,.012,.026,.94);});
+refine('folding-stretcher',()=>{for(const x of [-.43,.43]){c('folded-side-pole','iron',x,.49,0,.055,.15,1,'z');c('grip','rubber',x,.49,.44,.076,.20,.12,'z');}S('folded-canvas','soft-quilt','cloth',0,.49,0,.78,.85,.79);for(const z of [-.23,.23])b('retaining-webbing','black',0,.89,z,.84,.045,.09);b('buckle','steel',.24,.93,.23,.15,.09,.13);});
+refine('towels',()=>{b('dispenser-back','plastic-white',0,.52,-.42,.97,.96,.16);for(const x of [-.45,.45])b('dispenser-side','plastic-white',x,.52,0,.10,.96,.88);b('dispenser-front','plastic-white',0,.61,.39,.86,.77,.16);b('slot-recess','black',0,.17,.41,.76,.07,.08);S('pulled-paper','soft-quilt','paper',0,.075,.36,.72,.15,.27);b('lid','plastic-white',0,.98,0,1,.04,1);});
+for(const id of ['broom','wash-brush'])refine(id,()=>{c('shaft','oak',0,.57,0,.036,.86,.13);S('brush-stock','soft-back','oak',0,.11,0,.96,.075,.80);for(let j=0;j<4;j++)for(let i=0;i<21;i++)c('bristle-bundle','cloth',-.45+i*.045,.054,-.27+j*.18,.025,.102,.09);c('collar','iron',0,.17,0,.075,.07,.22);});
+refine('mop',()=>{c('shaft','oak',0,.58,0,.039,.84,.12);b('clamp','iron',0,.17,0,.45,.05,.54);for(let i=0;i<72;i++){const a=i*Math.PI*2/72;S('continuous-cotton-strand','sem-mop-strand','cloth',Math.sin(a)*(.18+(i%4)*.06),.075,Math.cos(a)*(.13+(i%3)*.045),.055,.145,.085);}});
+refine('mic',()=>{S('radio-handset','soft-back','black',0,.50,0,.94,.95,.70);for(let i=0;i<8;i++)b('speaker-grille','iron',0,.64+i*.027,.365,.63,.010,.04);b('push-to-talk','rubber',-.46,.47,0,.08,.31,.35);b('maker-plate','paper',0,.27,.365,.52,.13,.019);c('cable-socket','black',0,.027,0,.22,.054,.25);b('rear-clip','iron',0,.51,-.42,.34,.54,.13);});
+refine('wringer',()=>{for(const x of [-.39,.39])for(const z of [-.36,.36])c('caster','rubber',x,.047,z,.11,.095,.10,'x');S('open-bucket','container-sink','amber',0,.285,0,.98,.43,.96);c('drain-plug','black',0,.10,0,.12,.026,.12);for(const x of [-.36,.36])b('wringer-upright','amber',x,.57,-.17,.11,.43,.57);for(const z of [-.31,.04])c('squeeze-roller','rubber',0,.64,z,.70,.12,.13,'x');b('lever-post','steel',.40,.70,-.13,.035,.50,.07);c('lever-grip','rubber',.22,.969,-.13,.40,.055,.10,'x');b('perforated-tray','amber',0,.48,-.14,.68,.04,.47);});
+refine('valve-wheel',()=>{ring('thin-rim','red',0,.5,0,1,1,.58);for(const a of [0,Math.PI/3,Math.PI*2/3])b('wheel-spoke','red',0,.5,0,.77,.055,.32,a);c('hub','iron',0,.5,0,.20,.20,.77,'z');c('stem-socket','steel',0,.5,-.41,.11,.11,.18,'z');});
+refine('regulator',()=>{c('diaphragm-body','iron',0,.5,0,.87,.87,.68,'z');c('front-cover','black',0,.5,.36,.78,.78,.10,'z');for(let i=0;i<8;i++){const a=i*Math.PI/4;c('cover-fastener','steel',Math.cos(a)*.33,.5+Math.sin(a)*.33,.43,.055,.055,.035,'z');}c('inlet','brass',-.43,.5,0,.14,.25,.29,'x');c('outlet','brass',.43,.5,0,.14,.25,.29,'x');c('adjustment-stem','steel',0,.88,0,.17,.16,.23);b('adjustment-knob','black',0,.968,0,.40,.064,.42);});
+refine('mixer',()=>{c('wall-escutcheon','steel',0,.50,-.30,.97,.97,.22,'z');c('valve-body','steel',0,.5,0,.44,.44,.55,'z');c('lever-hub','steel',0,.5,.31,.28,.28,.13,'z');b('lever-handle','steel',.22,.58,.38,.53,.10,.15,-.24);c('hot-index','red',-.13,.70,.32,.07,.07,.02,'z');c('cold-index','blue',.13,.70,.32,.07,.07,.02,'z');});
+// Remaining open vessels (same authored design envelopes, no furniture rescaling).
+refine('pen-cup',()=>{S('open-pencil-cup','container-cup','iron',0,.5,0,1,1,1);});
+refine('pot',()=>{S('pot-inner-and-outer-wall','container-cup','iron',0,.48,0,.82,.96,.82);for(const x of [-.43,.43])S('side-handle','sem-carry-handle','black',x,.70,0,.14,.20,.46);});
+refine('eyewash',()=>{S('open-eyewash-bowl','container-bowl','ceramic',0,.45,0,.96,.84,.96);for(const x of [-.22,.22]){c('feed-stem','steel',x,.77,0,.065,.31,.07);c('spray-head','black',x,.95,0,.15,.10,.15);c('spray-outlet','steel',x,1.0,0,.07,.012,.07);}c('drain','steel',0,.08,0,.13,.025,.13);});
+refine('fountain',()=>{b('cabinet-rear','steel',0,.42,-.43,.96,.80,.10);for(const x of [-.44,.44])b('cabinet-side','steel',x,.42,0,.10,.80,.86);b('front-service-panel','steel',0,.42,.42,.79,.75,.06);S('recessed-drinking-basin','container-sink','steel',0,.88,0,.96,.16,.96);c('bubbler-neck','steel',.28,.955,.18,.07,.09,.10);c('bubbler-head','steel',.28,.992,.18,.13,.016,.17);b('push-control','black',0,.73,.475,.36,.065,.045);for(let i=0;i<9;i++)b('front-vent','black',-.31+i*.077,.22,.457,.032,.11,.008);});
+// Reclone refined garments now that this whole family has been rebuilt.
+replaceAttached('locker-ready','coat',[.48,.73,.24],[0,.70,.02]);
+replaceAttached('locker-personal','uniform',[.40,.076,.32],[0,.42,.02]);
+
+refine('work-gloves-pair',()=>{for(const x of [-.25,.25]){S('continuous-work-glove','sem-glove','cloth',x,.50,0,.46,.94,.98);b('cuff-hem','cloth',x,.87,.39,.29,.025,.025);}});
+
+// Round 3 corrections: cloth is thin curved material, never a constant-depth cookie cutter.
+function drapeShape(id,source,amount){let g=new TessellateModifier(.065,5).modify(semanticGeometries.get(source).clone());const p=g.attributes.position;
+ for(let i=0;i<p.count;i++){const x=p.getX(i),y=p.getY(i),z=p.getZ(i);const soft=.55+.45*Math.max(0,1-4*x*x);const bend=amount*(.60*Math.sin(z*5.8)+.25*Math.sin(x*7+z*3)+.15*Math.cos(z*11-x*5));p.setY(i,y*soft+bend);}
+ semanticGeometries.set(id,norm(g));}
+drapeShape('sem-draped-glove','sem-glove',.22);drapeShape('sem-draped-shirt','sem-shirt',.32);drapeShape('sem-draped-apron','sem-apron',.38);
+// Open-ended hollow cloth rings: profile [centerX, centerY, centerZ, radiusX, radiusZ].
+function garmentTube(id,profile,thickness=.018){if(profile[0][1]>profile.at(-1)[1])profile=[...profile].reverse();const N=40,positions=[],uv=[],idx=[],M=profile.length;
+ for(let layer=0;layer<2;layer++)for(let j=0;j<M;j++)for(let i=0;i<=N;i++){const a=i/N*Math.PI*2,[cx,cy,cz,rx,rz]=profile[j],wave=.007*Math.sin(a*7+j*.7);positions.push(cx+Math.cos(a)*(rx-(layer?thickness:0)+wave),cy,cz+Math.sin(a)*(rz-(layer?thickness:0)+wave));uv.push(i/N,j/(M-1));}
+ const side=M*(N+1);for(let l=0;l<2;l++)for(let j=0;j<M-1;j++)for(let i=0;i<N;i++){const a=l*side+j*(N+1)+i,b=a+1,c=a+N+1,d=c+1;idx.push(...(l?[a,b,c,b,d,c]:[a,c,b,b,c,d]));}
+ for(const row of [0,M-1])for(let i=0;i<N;i++){const a=row*(N+1)+i,b=a+1;idx.push(a,a+side,b,b,a+side,b+side);}
+ const g=new BufferGeometry();g.setAttribute('position',new Float32BufferAttribute(positions,3));g.setAttribute('uv',new Float32BufferAttribute(uv,2));g.setIndex(idx);semanticGeometries.set(id,norm(g));}
+garmentTube('sem-hollow-coat-body',[[0,-.50,0,.30,.15],[0,-.40,0,.31,.16],[0,-.2,0,.29,.17],[0,0,0,.30,.18],[0,.20,0,.32,.18],[0,.32,0,.33,.17],[0,.40,0,.25,.13],[0,.46,0,.15,.10],[0,.50,0,.13,.095]],.016);
+garmentTube('sem-hollow-sleeve-l',[[.17,.5,0,.10,.11],[.10,.38,0,.105,.11],[.01,.16,.015,.095,.10],[-.06,-.06,.025,.09,.095],[-.10,-.29,.04,.08,.085],[-.13,-.5,.05,.073,.078]],.013);
+garmentTube('sem-hollow-sleeve-r',[[-.17,.5,0,.10,.11],[-.10,.38,0,.105,.11],[-.01,.16,.015,.095,.10],[.06,-.06,.025,.09,.095],[.10,-.29,.04,.08,.085],[.13,-.5,.05,.073,.078]],.013);
+// Curved hood shell with an open face and neck; paired skins and stitched borders.
+{const N=32,M=24,positions=[],uv=[],idx=[];
+ for(let layer=0;layer<2;layer++)for(let j=0;j<=M;j++)for(let i=0;i<=N;i++){const phi=Math.PI+i/N*Math.PI,theta=.035+j/M*2.62,r=.5-(layer?.018:0),wrinkle=.004*Math.sin(phi*8+theta*5);positions.push((r+wrinkle)*Math.cos(phi)*Math.sin(theta),(r+wrinkle)*Math.cos(theta),(r+wrinkle)*Math.sin(phi)*Math.sin(theta));uv.push(i/N,j/M);}
+ const side=(N+1)*(M+1);for(let l=0;l<2;l++)for(let j=0;j<M;j++)for(let i=0;i<N;i++){const a=l*side+j*(N+1)+i,b=a+1,c=a+N+1,d=c+1;idx.push(...(l?[a,c,b,b,c,d]:[a,b,c,b,d,c]));}
+ const rim=[];for(let i=0;i<=N;i++)rim.push(i);for(let j=1;j<=M;j++)rim.push(j*(N+1)+N);for(let i=N-1;i>=0;i--)rim.push(M*(N+1)+i);for(let j=M-1;j>0;j--)rim.push(j*(N+1));for(let k=0;k<rim.length;k++){const a=rim[k],b=rim[(k+1)%rim.length];idx.push(a,b,a+side,b,b+side,a+side);}
+ const g=new BufferGeometry();g.setAttribute('position',new Float32BufferAttribute(positions,3));g.setAttribute('uv',new Float32BufferAttribute(uv,2));g.setIndex(idx);semanticGeometries.set('sem-curved-hood-shell',norm(g));}
+function sheet(id,paper=false){const positions=[],uv=[],idx=[],N=26,M=20;for(let l=0;l<2;l++)for(let j=0;j<=M;j++)for(let i=0;i<=N;i++){const x=i/N-.5,z=j/M-.5,y=paper?.015*Math.sin(x*7+z*2):-.055*(1-4*x*x)+.003*Math.sin(z*11);positions.push(x,y+(l?-.003:.003),z);uv.push(i/N,j/M);}const side=(N+1)*(M+1);for(let l=0;l<2;l++)for(let j=0;j<M;j++)for(let i=0;i<N;i++){const a=l*side+j*(N+1)+i,b=a+1,c=a+N+1,d=c+1;idx.push(...(l?[a,b,c,b,d,c]:[a,c,b,b,c,d]));}const rim=[];for(let i=0;i<=N;i++)rim.push(i);for(let j=1;j<=M;j++)rim.push(j*(N+1)+N);for(let i=N-1;i>=0;i--)rim.push(M*(N+1)+i);for(let j=M-1;j>0;j--)rim.push(j*(N+1));for(let i=0;i<rim.length;i++){const a=rim[i],b=rim[(i+1)%rim.length];idx.push(a,b,a+side,b,b+side,a+side);}const g=new BufferGeometry();g.setAttribute('position',new Float32BufferAttribute(positions,3));g.setAttribute('uv',new Float32BufferAttribute(uv,2));g.setIndex(idx);if(paper)g.rotateX(Math.PI/2);semanticGeometries.set(id,norm(g));}
+sheet('sem-tension-canvas');sheet('sem-hanging-paper',true);
+tube('sem-pot-handle-r',[[-.5,0,-.5],[.22,0,-.5],[.5,0,0],[.22,0,.5],[-.5,0,.5]],.05);
+tube('sem-pot-handle-l',[[.5,0,-.5],[-.22,0,-.5],[-.5,0,0],[-.22,0,.5],[.5,0,.5]],.05);
+refine('coat',()=>{S('hollow-draped-torso','sem-hollow-coat-body','cloth',0,.49,0,.64,.96,.66);for(const [x,shape] of [[-.355,'sem-hollow-sleeve-l'],[.355,'sem-hollow-sleeve-r']]){S('hollow-sleeve',shape,'cloth',x,.63,0,.29,.63,.54);b('reflective-cuff','fabric-amber',x*1.18,.36,.24,.12,.037,.018);}b('closure','black',0,.46,.335,.021,.76,.018);for(const x of [-.18,.18]){S('sewn-cargo-pocket','soft-back','cloth',x,.27,.31,.25,.18,.065);b('pocket-flap','cloth',x,.37,.35,.27,.026,.018);b('reflective-chest','fabric-amber',x,.59,.33,.26,.035,.018);}b('reflective-hem','fabric-amber',0,.12,.31,.55,.040,.018);});
+for(const [id,mat] of [['gloves','cloth'],['wash-gloves','fabric-blue']])refine(id,()=>{S('curved-palm-and-fingers','sem-draped-glove',mat,0,.24,0,.92,.42,.98);b('cuff-seam','cloth',0,.33,.39,.45,.018,.025);});
+refine('work-gloves-pair',()=>{for(const x of [-.25,.25]){S('curved-work-glove','sem-draped-glove','cloth',x,.30,0,.46,.52,.98);b('cuff-hem','cloth',x,.39,.39,.28,.018,.025);}});
+refine('uniform',()=>{S('curved-folded-shirt','sem-draped-shirt','fabric-blue',0,.25,0,.98,.40,.98);for(const x of [-.11,.11])b('folded-collar','fabric-blue',x,.44,-.33,.19,.10,.16,x<0?.25:-.25);b('button-placket','fabric-blue',0,.43,.06,.043,.018,.54);for(let i=0;i<4;i++)c('button','black',0,.45,-.10+i*.12,.018,.012,.023);});
+refine('apron',()=>{S('curved-thin-bib','sem-draped-apron','fabric-green',0,.24,0,.95,.35,.98);b('patch-pocket','fabric-green',0,.43,.17,.55,.025,.29);for(const x of [-.43,.43])S('waist-tie','soft-quilt','fabric-green',x,.27,-.03,.14,.06,.32);});
+refine('hood',()=>{S('curved-open-hood','sem-curved-hood-shell','cloth',0,.52,-.04,.92,.96,.87);S('thin-face-binding','sem-hood-face','cloth',0,.50,.40,.91,.94,.06);S('thin-neck-drape','soft-quilt','cloth',0,.08,0,.98,.09,.85);});
+refine('pot',()=>{S('pot-inner-and-outer-wall','container-cup','iron',0,.48,0,.82,.96,.82);for(const [x,shape] of [[-.43,'sem-pot-handle-l'],[.43,'sem-pot-handle-r']]){S('connected-side-handle',shape,'black',x,.70,0,.14,.06,.32);for(const z of [-.145,.145])b('handle-anchor','iron',x<0?-.365:.365,.70,z,.05,.07,.045);}});
+refine('folding-stretcher',()=>{for(const x of [-.43,.43]){c('folded-side-pole','iron',x,.49,0,.055,.15,1,'z');c('grip','rubber',x,.49,.44,.076,.20,.12,'z');}S('thin-tension-canvas','sem-tension-canvas','cloth',0,.48,0,.86,.10,.79);for(const z of [-.23,.23])S('canvas-webbing','sem-tension-canvas','black',0,.488,z,.86,.10,.065);b('buckle','steel',.24,.50,.23,.12,.025,.09);});
+refine('towels',()=>{b('dispenser-back','plastic-white',0,.52,-.42,.97,.96,.16);for(const x of [-.45,.45])b('dispenser-side','plastic-white',x,.52,0,.10,.96,.88);b('dispenser-front','plastic-white',0,.61,.39,.86,.77,.16);b('slot-recess','black',0,.17,.41,.76,.07,.08);S('thin-pulled-paper','sem-hanging-paper','paper',0,.09,.44,.72,.17,.012);b('lid','plastic-white',0,.98,0,1,.04,1);});
+replaceAttached('locker-ready','coat',[.48,.73,.24],[0,.70,.02]);replaceAttached('locker-personal','uniform',[.40,.076,.32],[0,.42,.02]);

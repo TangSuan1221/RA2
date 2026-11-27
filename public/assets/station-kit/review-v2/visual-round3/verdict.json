@@ -1,0 +1,5098 @@
+{
+  "iteration": "visual-round3",
+  "reviewedAt": "2026-11-23T07:58:21.013Z",
+  "verdict": "REWORK",
+  "scope": {
+    "contactSheetsViewed": 24,
+    "coarseAssets": 420,
+    "detailedModelImages": [
+      "basin",
+      "deep-sink",
+      "bowl",
+      "leak-bucket",
+      "lectern",
+      "alarm-clock",
+      "radio",
+      "printer",
+      "sink",
+      "hood",
+      "name-strip",
+      "magnet",
+      "wayfinding",
+      "pump-test-bench",
+      "pot",
+      "coat",
+      "harness",
+      "shower-head"
+    ],
+    "frozenDesignImageComparisons": [
+      "basin",
+      "deep-sink",
+      "bowl",
+      "leak-bucket",
+      "lectern",
+      "alarm-clock",
+      "radio",
+      "printer",
+      "name-strip",
+      "chemical-label",
+      "coat",
+      "harness",
+      "shower-head",
+      "pump-test-bench",
+      "photo",
+      "calendar",
+      "sink",
+      "pot"
+    ],
+    "authorRecusal": [
+      "drain-hose",
+      "lead",
+      "usb",
+      "test-hose",
+      "breached-wall",
+      "drywall-shard",
+      "rubble",
+      "dust",
+      "gear-shadow",
+      "leak",
+      "old-paint"
+    ],
+    "notReviewed": [
+      "scene character-height vehicle closeups",
+      "new PBR final images",
+      "all assets detailed design comparisons",
+      "3C playthrough"
+    ],
+    "scopedPassAssets": [
+      "basin",
+      "deep-sink",
+      "bowl",
+      "leak-bucket",
+      "lectern",
+      "printer",
+      "chemical-label",
+      "harness",
+      "shower-head",
+      "pump-test-bench",
+      "photo",
+      "calendar",
+      "sink",
+      "pot"
+    ]
+  },
+  "policy": "Engineering design consistency is necessary but not sufficient: shared design mistakes remain defects. This report closes only the named round2 defects within explicitly stated orthographic evidence. Later geometry/material changes invalidate corresponding approvals.",
+  "issues": [
+    {
+      "id": "V2-01",
+      "originalAssets": [
+        "chemical-label",
+        "chores",
+        "clipboard",
+        "name-strip",
+        "parts-label",
+        "poster",
+        "room-id",
+        "roster",
+        "wayfinding",
+        "zone-sign",
+        "bay-number",
+        "date-label",
+        "faded-label",
+        "glue",
+        "hose-id",
+        "id-card",
+        "incomplete-form",
+        "inspection",
+        "job-card",
+        "locker-number",
+        "magnet",
+        "map",
+        "pending-tag",
+        "restroom-sign",
+        "service-tag",
+        "exit"
+      ],
+      "status": "REWORK",
+      "observation": "文字方向已正，不再镜像；name-strip/magnet/wayfinding仍压扁，部分横条表单需同类检查。",
+      "remainingAssets": [
+        "name-strip",
+        "wayfinding",
+        "magnet"
+      ]
+    },
+    {
+      "id": "V2-02",
+      "originalAssets": [
+        "basin",
+        "deep-sink",
+        "sink",
+        "mop-sink",
+        "eyewash",
+        "fountain",
+        "cup",
+        "pen-cup",
+        "pot"
+      ],
+      "status": "ORIGINAL_DEFECT_CLEARED_IN_ORTHOGRAPHIC_SCOPE",
+      "observation": "盆、深槽、杯、笔筒、锅均可见内壁口沿；sink俯视较平但源码是底板加五片竖壁，不能凭正交图误判实心。内腔结构原问题已消除；斜视接触仍未签收。",
+      "remainingAssets": []
+    },
+    {
+      "id": "V2-03",
+      "originalAssets": [
+        "bowl"
+      ],
+      "status": "ORIGINAL_DEFECT_CLEARED_IN_ORTHOGRAPHIC_SCOPE",
+      "observation": "连续碗壁替代等距散热环，三视与冻结设计相符。",
+      "remainingAssets": []
+    },
+    {
+      "id": "V2-04",
+      "originalAssets": [
+        "leak-bucket"
+      ],
+      "status": "ORIGINAL_DEFECT_CLEARED_IN_ORTHOGRAPHIC_SCOPE",
+      "observation": "连续桶壁、细提手、内水面替代鸟笼肋条。",
+      "remainingAssets": []
+    },
+    {
+      "id": "V2-05",
+      "originalAssets": [
+        "floor-bedroll"
+      ],
+      "status": "ORIGINAL_DEFECT_CLEARED_IN_ORTHOGRAPHIC_SCOPE",
+      "observation": "第三轮床卷俯视不再出现睡垫穿出叶片；本轮仅正交证据。",
+      "remainingAssets": []
+    },
+    {
+      "id": "V2-06",
+      "originalAssets": [
+        "abandoned-duffel",
+        "ems-bag",
+        "food-bag",
+        "laundry-bag",
+        "linen-bag",
+        "mask-bag",
+        "harness",
+        "hood"
+      ],
+      "status": "REWORK",
+      "observation": "包袋有缝边/闭合/提带，harness已具背板、肩带、腰带；hood仍需新图确认脸孔。",
+      "remainingAssets": [
+        "hood"
+      ]
+    },
+    {
+      "id": "V2-07",
+      "originalAssets": [
+        "loose-hose",
+        "drain-hose",
+        "lead",
+        "usb",
+        "test-hose"
+      ],
+      "status": "PARTIAL_CLEAR_NEEDS_REVIEW",
+      "observation": "loose-hose路径和两端可追踪；本审查人参与制作的四件交主agent独立审批。",
+      "remainingAssets": []
+    },
+    {
+      "id": "V2-08",
+      "originalAssets": [
+        "coat",
+        "locker-ready",
+        "gloves",
+        "wash-gloves",
+        "uniform",
+        "apron",
+        "blanket",
+        "blanket-bed",
+        "towels",
+        "rag",
+        "dishcloth",
+        "folding-stretcher",
+        "sheets"
+      ],
+      "status": "PARTIAL_CLEAR_NEEDS_REVIEW",
+      "observation": "衣服/手套轮廓、纽扣、口袋、反光条与布面褶皱已可辨；厚度和近景布料感没有本轮额外批准。",
+      "remainingAssets": []
+    },
+    {
+      "id": "V2-09",
+      "originalAssets": [
+        "lectern"
+      ],
+      "status": "ORIGINAL_DEFECT_CLEARED_IN_ORTHOGRAPHIC_SCOPE",
+      "observation": "讲台有倾斜操作板、挡书条、立柱、底座，不再是三抽屉柜。",
+      "remainingAssets": []
+    },
+    {
+      "id": "V2-10",
+      "originalAssets": [
+        "spanner",
+        "spray",
+        "scrub-brush",
+        "broom",
+        "mop",
+        "mic",
+        "wash-brush",
+        "wringer"
+      ],
+      "status": "ORIGINAL_DEFECT_CLEARED_IN_ORTHOGRAPHIC_SCOPE",
+      "observation": "喷瓶、开口扳手、刷毛、拖布、手咪、绞水桶功能端可辨，原T形通用模板问题消除。",
+      "remainingAssets": []
+    },
+    {
+      "id": "V2-11",
+      "originalAssets": [
+        "alarm-clock",
+        "shower-head",
+        "regulator",
+        "mixer",
+        "headset",
+        "valve-wheel"
+      ],
+      "status": "REWORK",
+      "observation": "花洒喷孔、耳机头梁耳罩、阀轮轮辐和混水柄已补；alarm-clock针轴仍不连接。",
+      "remainingAssets": [
+        "alarm-clock"
+      ]
+    },
+    {
+      "id": "V2-12",
+      "originalAssets": [
+        "breached-wall",
+        "drywall-shard",
+        "rubble",
+        "dust",
+        "gear-shadow",
+        "leak",
+        "old-paint"
+      ],
+      "status": "AUTHOR_RECUSED",
+      "observation": "作者回避：由主agent验收decay，不自批。",
+      "remainingAssets": []
+    },
+    {
+      "id": "V2-13",
+      "originalAssets": [
+        "pump-test-bench"
+      ],
+      "status": "ORIGINAL_DEFECT_CLEARED_IN_ORTHOGRAPHIC_SCOPE",
+      "observation": "两个表盘均可见刻度和红针，原空白拼块问题消除；未验运行数值。",
+      "remainingAssets": []
+    },
+    {
+      "id": "V2-14",
+      "originalAssets": [
+        "sofa",
+        "bunk",
+        "recliner",
+        "floor-bedroll",
+        "work-gloves-pair"
+      ],
+      "status": "ORIGINAL_DEFECT_CLEARED_IN_ORTHOGRAPHIC_SCOPE",
+      "observation": "sofa/bunk/recliner/床卷/手套原矩形色块不再明显；后续材质变更必须重新看图，此结论只针对当前证据。",
+      "remainingAssets": []
+    },
+    {
+      "id": "V2-15",
+      "originalAssets": [
+        "stripped-parts",
+        "damp-records",
+        "rotten-planks",
+        "ruined-crate"
+      ],
+      "status": "REWORK",
+      "observation": "拆卸零件已有倾斜与覆盖；受潮纸与破木断端仍保留原问题，未要求新增复杂叙事。",
+      "remainingAssets": [
+        "damp-records",
+        "rotten-planks",
+        "ruined-crate"
+      ]
+    },
+    {
+      "id": "V2-16",
+      "originalAssets": [
+        "engine",
+        "ambulance"
+      ],
+      "status": "PARTIAL_CLEAR_NEEDS_REVIEW",
+      "observation": "消防车与救护车三视轮廓有区分，但车旁角色尺度近景未提供给本审查，本轮保留NEEDS_REVIEW。",
+      "remainingAssets": []
+    },
+    {
+      "id": "V2-17",
+      "originalAssets": [
+        "double-door",
+        "steel-door",
+        "wood-door",
+        "jamb"
+      ],
+      "status": "PARTIAL_CLEAR_NEEDS_REVIEW",
+      "observation": "图示门扇已2500mm、框2540mm；有效净空不能只由bbox批准，交独立metrics-gate/结构证据。",
+      "remainingAssets": []
+    },
+    {
+      "id": "V2-18",
+      "originalAssets": [
+        "radio",
+        "printer",
+        "photo",
+        "family-photo",
+        "calendar",
+        "menu",
+        "plaque",
+        "crest",
+        "sockets",
+        "stationery"
+      ],
+      "status": "REWORK",
+      "observation": "照片/日历/菜单/电台面板/打印机出纸口/文具明确；radio显示文字压扁仍待修。",
+      "remainingAssets": [
+        "radio"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "abandoned-duffel",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-001.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-06"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "alarm-clock",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-001.jpg",
+      "detailedModelViewed": true,
+      "frozenDesignCompared": true,
+      "verdict": "REWORK",
+      "originalIssueIds": [
+        "V2-11"
+      ],
+      "remaining": "两根指针根部未交于金色轴心。设计图与模型共同存在，不能用一致性豁免。"
+    },
+    {
+      "id": "ambulance",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-001.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-16"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "apron",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-001.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-08"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "base-cab",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-001.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "basin",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-001.jpg",
+      "detailedModelViewed": true,
+      "frozenDesignCompared": true,
+      "verdict": "PASS_SCOPED",
+      "originalIssueIds": [
+        "V2-02"
+      ],
+      "remaining": "Final PBR modifications and numeric metrics signoff remain owned by their specific checks; this is a geometry/design comparison approval.",
+      "approvedScope": [
+        "orthographic silhouette and key structures match frozen engineering design",
+        "original named semantic/structure defect eliminated"
+      ]
+    },
+    {
+      "id": "bath-bin",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-001.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "bath-mat",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-001.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "binder",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-001.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "blanket",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-001.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-08"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "book",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-001.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "bookcase",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-001.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "boots",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-001.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "bowl",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-001.jpg",
+      "detailedModelViewed": true,
+      "frozenDesignCompared": true,
+      "verdict": "PASS_SCOPED",
+      "originalIssueIds": [
+        "V2-03"
+      ],
+      "remaining": "Final PBR modifications and numeric metrics signoff remain owned by their specific checks; this is a geometry/design comparison approval.",
+      "approvedScope": [
+        "orthographic silhouette and key structures match frozen engineering design",
+        "original named semantic/structure defect eliminated"
+      ]
+    },
+    {
+      "id": "brick-fall",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-001.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "bulletin",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-001.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "bunk",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-001.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-14"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "carton",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-001.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "chemical-label",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-002.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": true,
+      "verdict": "PASS_SCOPED",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "Final PBR modifications and numeric metrics signoff remain owned by their specific checks; this is a geometry/design comparison approval.",
+      "approvedScope": [
+        "orthographic silhouette and key structures match frozen engineering design",
+        "original named semantic/structure defect eliminated"
+      ]
+    },
+    {
+      "id": "chock",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-002.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "chores",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-002.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "clipboard",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-002.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "clock",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-002.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "coat-hook",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-002.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "coffee",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-002.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "coffee-table",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-002.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "compressor",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-002.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "coupling",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-002.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "crest",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-002.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-18"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "cup",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-002.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-02"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "cutting-board",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-002.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "cylinder-cart",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-002.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "damp-records",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-002.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "REWORK",
+      "originalIssueIds": [
+        "V2-15"
+      ],
+      "remaining": "纸页仍呈规整直角平面，未看到原要求的受潮卷边/塌软因果。"
+    },
+    {
+      "id": "dead-generator",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-002.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "deep-sink",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-002.jpg",
+      "detailedModelViewed": true,
+      "frozenDesignCompared": true,
+      "verdict": "PASS_SCOPED",
+      "originalIssueIds": [
+        "V2-02"
+      ],
+      "remaining": "Final PBR modifications and numeric metrics signoff remain owned by their specific checks; this is a geometry/design comparison approval.",
+      "approvedScope": [
+        "orthographic silhouette and key structures match frozen engineering design",
+        "original named semantic/structure defect eliminated"
+      ]
+    },
+    {
+      "id": "desk",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-002.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "detergent",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-003.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "dining-chair",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-003.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "dining-table",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-003.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "dirty-bin",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-003.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "dish-soap",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-003.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "dishcloth",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-003.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-08"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "disinfect-tray",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-003.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "display",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-003.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "display-case",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-003.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "drain-table",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-003.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "dressing",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-003.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "drinks",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-003.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "dry-food",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-003.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "drying-cabinet",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-003.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "drying-rack",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-003.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "earplug-case",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-003.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "emergency-light",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-003.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "empty-aid-tray",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-003.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "ems-bag",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-004.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-06"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "end-table",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-004.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "engine",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-004.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-16"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "entry-mat",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-004.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "extinguisher",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-004.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "extractor-washer",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-004.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "facepiece",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-004.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "files",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-004.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "fill-cabinet",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-004.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "floor-bedroll",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-004.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-05",
+        "V2-14"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "floor-lamp",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-004.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "folding-chair",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-004.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "folding-table",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-004.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "food-bag",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-004.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-06"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "food-can",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-004.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "fridge",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-004.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "game",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-004.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "glove-box",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-004.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "gloves",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-005.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-08"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "goggles",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-005.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "helmet",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-005.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "hose-cap",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-005.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "hose-cart",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-005.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "hose-rack",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-005.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "island",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-005.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "keyboard",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-005.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "knife-block",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-005.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "laundry-bag",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-005.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-06"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "laundry-cart",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-005.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "laundry-table",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-005.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "leak-bucket",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-005.jpg",
+      "detailedModelViewed": true,
+      "frozenDesignCompared": true,
+      "verdict": "PASS_SCOPED",
+      "originalIssueIds": [
+        "V2-04"
+      ],
+      "remaining": "Final PBR modifications and numeric metrics signoff remain owned by their specific checks; this is a geometry/design comparison approval.",
+      "approvedScope": [
+        "orthographic silhouette and key structures match frozen engineering design",
+        "original named semantic/structure defect eliminated"
+      ]
+    },
+    {
+      "id": "lectern",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-005.jpg",
+      "detailedModelViewed": true,
+      "frozenDesignCompared": true,
+      "verdict": "PASS_SCOPED",
+      "originalIssueIds": [
+        "V2-09"
+      ],
+      "remaining": "Final PBR modifications and numeric metrics signoff remain owned by their specific checks; this is a geometry/design comparison approval.",
+      "approvedScope": [
+        "orthographic silhouette and key structures match frozen engineering design",
+        "original named semantic/structure defect eliminated"
+      ]
+    },
+    {
+      "id": "linen-bag",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-005.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-06"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "linen-rack",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-005.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "literature",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-005.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "locker-bench",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-005.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "locker-personal",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-006.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "locker-ready",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-006.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-08"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "locker-used",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-006.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "loose-hose",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-006.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-07"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "lunch-box",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-006.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "magazine",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-006.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "mask-bag",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-006.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-06"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "mask-cubby",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-006.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "masks",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-006.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "medical-box",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-006.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "mirror-cab",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-006.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "mouse",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-006.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "mug",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-006.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "name-strip",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-006.jpg",
+      "detailedModelViewed": true,
+      "frozenDesignCompared": true,
+      "verdict": "REWORK",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "纵向表单压到230×60mm，姓名文字成为扁线；改匹配横向比例的简短姓名排版。"
+    },
+    {
+      "id": "napkins",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-006.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "nightstand",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-006.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "nozzle",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-006.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "office-chair",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-006.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "open-shelf",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-007.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "packed-hose",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-007.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "pantry",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-007.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "partition",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-007.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "parts-drawers",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-007.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "parts-label",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-007.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "parts-pan",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-007.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "parts-rack",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-007.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "pedestal",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-007.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "pegboard",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-007.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "pen",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-007.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "pen-cup",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-007.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-02"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "photo",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-007.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": true,
+      "verdict": "PASS_SCOPED",
+      "originalIssueIds": [
+        "V2-18"
+      ],
+      "remaining": "Final PBR modifications and numeric metrics signoff remain owned by their specific checks; this is a geometry/design comparison approval.",
+      "approvedScope": [
+        "orthographic silhouette and key structures match frozen engineering design",
+        "original named semantic/structure defect eliminated"
+      ]
+    },
+    {
+      "id": "plaque",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-007.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-18"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "plaster-fall",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-007.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "poster",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-007.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "printer",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-007.jpg",
+      "detailedModelViewed": true,
+      "frozenDesignCompared": true,
+      "verdict": "PASS_SCOPED",
+      "originalIssueIds": [
+        "V2-18"
+      ],
+      "remaining": "Final PBR modifications and numeric metrics signoff remain owned by their specific checks; this is a geometry/design comparison approval.",
+      "approvedScope": [
+        "orthographic silhouette and key structures match frozen engineering design",
+        "original named semantic/structure defect eliminated"
+      ]
+    },
+    {
+      "id": "pump-a",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-007.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "pump-b",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-008.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "pump-test-bench",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-008.jpg",
+      "detailedModelViewed": true,
+      "frozenDesignCompared": true,
+      "verdict": "PASS_SCOPED",
+      "originalIssueIds": [
+        "V2-13"
+      ],
+      "remaining": "Final PBR modifications and numeric metrics signoff remain owned by their specific checks; this is a geometry/design comparison approval.",
+      "approvedScope": [
+        "orthographic silhouette and key structures match frozen engineering design",
+        "original named semantic/structure defect eliminated"
+      ]
+    },
+    {
+      "id": "radio",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-008.jpg",
+      "detailedModelViewed": true,
+      "frozenDesignCompared": true,
+      "verdict": "REWORK",
+      "originalIssueIds": [
+        "V2-18"
+      ],
+      "remaining": "显示屏文字被压成白横线；面板结构可识别，但原信息可读性要求未解决。"
+    },
+    {
+      "id": "rag",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-008.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-08"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "recliner",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-008.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-14"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "recycling",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-008.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "remote",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-008.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "room-id",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-008.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "roster",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-008.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "rotten-planks",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-008.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "REWORK",
+      "originalIssueIds": [
+        "V2-15"
+      ],
+      "remaining": "仍是近直线长板与少量斜切头；原要求的开裂断端尚不充分。"
+    },
+    {
+      "id": "ruined-crate",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-008.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "REWORK",
+      "originalIssueIds": [
+        "V2-15"
+      ],
+      "remaining": "缺板已有，但断条端部主要是平整切面，原V2-15要求仍未充分消除。"
+    },
+    {
+      "id": "safety-bar",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-008.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "scba-reserve",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-008.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "scrap-bin",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-008.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "scrub-brush",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-008.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-10"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "seal-box",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-008.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "seasoning",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-008.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "sheets",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-008.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-08"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "shoes",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-009.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "shower-head",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-009.jpg",
+      "detailedModelViewed": true,
+      "frozenDesignCompared": true,
+      "verdict": "PASS_SCOPED",
+      "originalIssueIds": [
+        "V2-11"
+      ],
+      "remaining": "Final PBR modifications and numeric metrics signoff remain owned by their specific checks; this is a geometry/design comparison approval.",
+      "approvedScope": [
+        "orthographic silhouette and key structures match frozen engineering design",
+        "original named semantic/structure defect eliminated"
+      ]
+    },
+    {
+      "id": "soap",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-009.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "sockets",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-009.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-18"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "sofa",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-009.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-14"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "south-shutter",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-009.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "spanner",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-009.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-10"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "spray",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-009.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-10"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "stationery",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-009.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-18"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "stove",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-009.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "stripped-parts",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-009.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-15"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "supply-rack",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-009.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "telephone",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-009.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "toilet",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-009.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "toilet-roll",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-009.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "toolbox-cart",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-009.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "torch",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-009.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "tote",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-009.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "towels",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-010.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-08"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "trousers",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-010.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "uniform",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-010.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-08"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "upper-cab",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-010.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "utility-cart",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-010.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "vise",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-010.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "waiting-chair",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-010.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "wardrobe",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-010.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "wash-gloves",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-010.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-08"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "wash-reel",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-010.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "watch-desk",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-010.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "wayfinding",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-010.jpg",
+      "detailedModelViewed": true,
+      "frozenDesignCompared": false,
+      "verdict": "REWORK",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "箭头可读，但EXIT/KEEP CLEAR文字明显压扁；需宽高比正确的横向版式。"
+    },
+    {
+      "id": "wet-clock",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-010.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "whiteboard",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-010.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "work-gloves-pair",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-010.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-14"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "workbench",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-010.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "wrench",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-010.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "zone-sign",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-010.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "access",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-011.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "aed",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-011.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "air-duct",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-011.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "air-grille",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-011.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "air-reel",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-011.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "alarm-pull",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-011.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "align-line",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-011.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "anti-slip",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-011.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "bag-rack",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-011.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "baseboard",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-011.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "basket",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-011.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "bath-drain",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-011.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "bay-floor",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-011.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "bay-number",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-011.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "beam",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-011.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "bell",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-011.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "belt",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-011.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "bib",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-011.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "blanket-bed",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-012.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-08"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "blockwall",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-012.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "bollard",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-012.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "bottle-cradle",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-012.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "breached-wall",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-012.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "AUTHOR_RECUSED",
+      "originalIssueIds": [
+        "V2-12"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "breaker",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-012.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "broom",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-012.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-10"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "bumper-panel",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-012.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "cable-tray",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-012.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "calendar",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-012.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": true,
+      "verdict": "PASS_SCOPED",
+      "originalIssueIds": [
+        "V2-18"
+      ],
+      "remaining": "Final PBR modifications and numeric metrics signoff remain owned by their specific checks; this is a geometry/design comparison approval.",
+      "approvedScope": [
+        "orthographic silhouette and key structures match frozen engineering design",
+        "original named semantic/structure defect eliminated"
+      ]
+    },
+    {
+      "id": "cart-empty",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-012.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "cart-latch",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-012.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "cart-loaded",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-012.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "ceiling-tile",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-012.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "chain-seat",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-012.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "chair-cart",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-012.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "charger",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-012.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "clamp",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-012.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "cleanout",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-013.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "clipboard-clip",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-013.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "closer",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-013.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "coat",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-013.jpg",
+      "detailedModelViewed": true,
+      "frozenDesignCompared": true,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-08"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "collar",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-013.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "column-shoe",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-013.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "conduit",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-013.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "coping",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-013.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "corner",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-013.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "cove",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-013.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "curtain",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-013.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "curtain-ring",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-013.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "curtain-track",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-013.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "cutaway-ceiling",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-013.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "cutlery",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-013.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "cylinder",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-013.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "date-label",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-013.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "detector",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-013.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "dishwasher",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-014.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "display-arm",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-014.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "dock-plate",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-014.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "door-light",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-014.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "double-door",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-014.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-17"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "drain-hose",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-014.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "AUTHOR_RECUSED",
+      "originalIssueIds": [
+        "V2-07"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "drain-trench",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-014.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "dryer",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-014.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "drying-bar",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-014.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "drywall-shard",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-014.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "AUTHOR_RECUSED",
+      "originalIssueIds": [
+        "V2-12"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "duct-elbow",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-014.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "dumbbell-rack",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-014.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "dust",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-014.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "AUTHOR_RECUSED",
+      "originalIssueIds": [
+        "V2-12"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "dustpan",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-014.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "duty-log",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-014.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "dutylamp",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-014.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "equipment-control",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-014.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "exercise-mat",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-014.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "exhaust-drop",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-015.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "exhaust-track",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-015.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "exit",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-015.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "expansion",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-015.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "exposed-stud",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-015.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "extinguisher-bracket",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-015.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "extractor",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-015.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "eyewash",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-015.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-02"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "face-shield",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-015.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "faded-label",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-015.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "family-photo",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-015.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-18"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "faucet",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-015.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "filter",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-015.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "firepole-guard",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-015.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "fitness-dumbbell",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-015.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "floor-drain",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-015.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "floor-patch",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-015.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "folding-stretcher",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-015.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-08"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "food-rack",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-016.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "fountain",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-016.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-02"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "freezer",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-016.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "gauge",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-016.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "gear-shadow",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-016.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "AUTHOR_RECUSED",
+      "originalIssueIds": [
+        "V2-12"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "glue",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-016.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "guard-strip",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-016.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "gusset",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-016.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "gym-bench",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-016.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "handoff-line",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-016.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "hanger",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-016.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "hanging-rail",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-016.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "harness",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-016.jpg",
+      "detailedModelViewed": true,
+      "frozenDesignCompared": true,
+      "verdict": "PASS_SCOPED",
+      "originalIssueIds": [
+        "V2-06"
+      ],
+      "remaining": "Final PBR modifications and numeric metrics signoff remain owned by their specific checks; this is a geometry/design comparison approval.",
+      "approvedScope": [
+        "orthographic silhouette and key structures match frozen engineering design",
+        "original named semantic/structure defect eliminated"
+      ]
+    },
+    {
+      "id": "headset",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-016.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-11"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "heater",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-016.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "helmet-rest",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-016.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "highbay",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-016.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "hinge",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-016.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "holding-rail",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-017.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "hood",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-017.jpg",
+      "detailedModelViewed": true,
+      "frozenDesignCompared": false,
+      "verdict": "REWORK",
+      "originalIssueIds": [
+        "V2-06"
+      ],
+      "remaining": "当前已审截图为闭合厚矩形软垫，无可读脸部开口；源码随后修改不代替新图验收。"
+    },
+    {
+      "id": "hose-id",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-017.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "hose-tail",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-017.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "id-card",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-017.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "incomplete-form",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-017.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "inspection",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-017.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "intact-wall",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-017.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "jamb",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-017.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-17"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "janitor-cart",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-017.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "job-card",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-017.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "junction",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-017.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "kickplate",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-017.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "lamp-link",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-017.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "lead",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-017.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "AUTHOR_RECUSED",
+      "originalIssueIds": [
+        "V2-07"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "leak",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-017.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "AUTHOR_RECUSED",
+      "originalIssueIds": [
+        "V2-12"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "lever",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-017.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "lid",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-017.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "locker-number",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-018.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "loose-base",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-018.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "louver",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-018.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "magnet",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-018.jpg",
+      "detailedModelViewed": true,
+      "frozenDesignCompared": false,
+      "verdict": "REWORK",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "160×38mm横条仍套多行纵向表单，字高不足。"
+    },
+    {
+      "id": "manifold",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-018.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "manikin",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-018.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "map",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-018.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "marine-rack",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-018.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "menu",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-018.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-18"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "mic",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-018.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-10"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "microwave",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-018.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "mixer",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-018.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-11"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "monitor",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-018.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "mop",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-018.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-10"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "mop-sink",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-018.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-02"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "mug-rack",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-018.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "niche",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-018.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "nosing",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-018.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "observation",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-019.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "old-paint",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-019.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "AUTHOR_RECUSED",
+      "originalIssueIds": [
+        "V2-12"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "outlet",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-019.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "oven",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-019.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "panic-bar",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-019.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "parking-line",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-019.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "peg-hook",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-019.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "pending-tag",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-019.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "pillow",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-019.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "placemat",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-019.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "plasterwall",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-019.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "plate",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-019.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "platform-trim",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-019.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "pole",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-019.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "pot",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-019.jpg",
+      "detailedModelViewed": true,
+      "frozenDesignCompared": true,
+      "verdict": "PASS_SCOPED",
+      "originalIssueIds": [
+        "V2-02"
+      ],
+      "remaining": "Final PBR modifications and numeric metrics signoff remain owned by their specific checks; this is a geometry/design comparison approval.",
+      "approvedScope": [
+        "orthographic silhouette and key structures match frozen engineering design",
+        "original named semantic/structure defect eliminated"
+      ]
+    },
+    {
+      "id": "power-reel",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-019.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "power-strip",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-019.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "projector-screen",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-019.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "purlin",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-020.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "rack-clip",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-020.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "radio-cord",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-020.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "range-hood",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-020.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "reading-light",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-020.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "reception-window",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-020.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "regulator",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-020.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-11"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "restraint",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-020.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "restroom-sign",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-020.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "reveal",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-020.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "rolled-hose",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-020.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "roof-deck",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-020.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "rubble",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-020.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "AUTHOR_RECUSED",
+      "originalIssueIds": [
+        "V2-12"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "scba-piping",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-020.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "screwdriver",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-020.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "seal",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-020.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "service-tag",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-020.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-01"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "shade-rail",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-020.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "sharps",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-021.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "sheet-pan",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-021.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "shoulder-strap",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-021.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "shower-curtain",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-021.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "shower-rail-set",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-021.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "shutter-half",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-021.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "shutter-open",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-021.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "sill",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-021.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "sink",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-021.jpg",
+      "detailedModelViewed": true,
+      "frozenDesignCompared": true,
+      "verdict": "PASS_SCOPED",
+      "originalIssueIds": [
+        "V2-02"
+      ],
+      "remaining": "Final PBR modifications and numeric metrics signoff remain owned by their specific checks; this is a geometry/design comparison approval.",
+      "approvedScope": [
+        "orthographic silhouette and key structures match frozen engineering design",
+        "original named semantic/structure defect eliminated"
+      ]
+    },
+    {
+      "id": "sleep-mattress",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-021.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "sleeve",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-021.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "speaker",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-021.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "splint",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-021.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "sprinkler",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-021.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "squeegee",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-021.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "steel-door",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-021.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-17"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "step",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-021.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "stop",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-021.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "strap",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-022.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "stretcher-cart",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-022.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "strip",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-022.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "strobe",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-022.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "supply",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-022.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "suspender",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-022.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "switch",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-022.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "tee",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-022.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "test-hose",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-022.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "AUTHOR_RECUSED",
+      "originalIssueIds": [
+        "V2-07"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "thermostat",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-022.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "threshold",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-022.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "tie",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-022.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "tilewall",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-022.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "toaster",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-022.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "torch-clip",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-022.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "towel-hook",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-022.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "trash",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-022.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "treadmill",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-022.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "troffer",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-023.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "turnout-locker",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-023.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "tv",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-023.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "tv-mount",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-023.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "uniform-hanger",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-023.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "usb",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-023.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "AUTHOR_RECUSED",
+      "originalIssueIds": [
+        "V2-07"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "valve",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-023.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "valve-wheel",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-023.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-11"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "vinyl",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-023.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "visitor-log",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-023.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "walk-band",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-023.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "wall-base",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-023.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "wash-brush",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-023.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-10"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "wash-mat",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-023.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "washer",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-023.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "waste",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-023.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "waste-bin",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-023.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "wet-ceiling",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-023.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "wet-sign",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-024.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "wet-tile",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-024.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "winder",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-024.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "wood-door",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-024.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-17"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "worklight",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-024.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    },
+    {
+      "id": "wringer",
+      "screening": "CONTACT_SHEET_VISUALLY_INSPECTED",
+      "contact": "evidence/contact-024.jpg",
+      "detailedModelViewed": false,
+      "frozenDesignCompared": false,
+      "verdict": "NEEDS_REVIEW",
+      "originalIssueIds": [
+        "V2-10"
+      ],
+      "remaining": "Only listed original-defect closure scope is approved; no overall release approval."
+    }
+  ],
+  "evidence": [
+    {
+      "path": "evidence/alarm-clock.png",
+      "sha256": "92dbf992f8cdf11b9d4bad4d6209a0008aae0908412240a68e268e0662943a19"
+    },
+    {
+      "path": "evidence/basin.png",
+      "sha256": "244a0d00f024799d0622f8e27aa67dcd034285a7a51dc4d7529972ea66263087"
+    },
+    {
+      "path": "evidence/bowl.png",
+      "sha256": "cdb34542aa3fc8bbe7942d4e2616fb1e6ba8ce7fd16ee57e856af89bbb39c8fe"
+    },
+    {
+      "path": "evidence/coat.png",
+      "sha256": "e25e807941d7775e2b3e931d2b06b3ae377e2408fc0cfb86e72ba585c3cc5aec"
+    },
+    {
+      "path": "evidence/contact-001.jpg",
+      "sha256": "40148fc4dfde48976a7ce4305ee449d304e41e253b7109dbb163439442e0899f"
+    },
+    {
+      "path": "evidence/contact-002.jpg",
+      "sha256": "557eb20216d881d3ca40594cee53526f4294aa818509aec8885277aaa5cd0b68"
+    },
+    {
+      "path": "evidence/contact-003.jpg",
+      "sha256": "54edbbabf709211be60a4f4491bd5b035cb5e10d84f91e5809e779c4c7240b14"
+    },
+    {
+      "path": "evidence/contact-004.jpg",
+      "sha256": "32cbd008dda258735e1932ebc2f8407fcf0f7cde08c9931d68ca33d0bf1f95e2"
+    },
+    {
+      "path": "evidence/contact-005.jpg",
+      "sha256": "c1aaa10e80c37180eb82cd1102e96853fda56bd3aeda85faa4ec5673f27c89f1"
+    },
+    {
+      "path": "evidence/contact-006.jpg",
+      "sha256": "1aa053d4216ca047779e0eaca6e2a3ca517ef1c33369243b762a6772eb2e59e0"
+    },
+    {
+      "path": "evidence/contact-007.jpg",
+      "sha256": "854a62ef3e1f260e4479480845e46156bb0955d1b71006dcdc5aad3722a4c703"
+    },
+    {
+      "path": "evidence/contact-008.jpg",
+      "sha256": "e845b3fcd7e96224345758b31e631ec8e76539d4b0a95302f0eb6f6d684913f0"
+    },
+    {
+      "path": "evidence/contact-009.jpg",
+      "sha256": "8d90f43e1a78c91123f28c4b61d2992c147876ec3b45ea401082f0a877ab9861"
+    },
+    {
+      "path": "evidence/contact-010.jpg",
+      "sha256": "f19b898aed6d995d9c554a5c36381fed211b9ae53c0d7a26072b226aed9a1754"
+    },
+    {
+      "path": "evidence/contact-011.jpg",
+      "sha256": "da9e3f7eea1001f0181a8706213668c79ad96a1ad5187429fabf1f22a28a628d"
+    },
+    {
+      "path": "evidence/contact-012.jpg",
+      "sha256": "83b8d10ae117e07ecf069364bee3c4f65ec38c921e8f4756d023feced9aae094"
+    },
+    {
+      "path": "evidence/contact-013.jpg",
+      "sha256": "2ae16665af4874188d05a3955e269ca1cf783ea3305359fa2b8d8079161e5b34"
+    },
+    {
+      "path": "evidence/contact-014.jpg",
+      "sha256": "15452296b58655f7a9923a80c7b526bd873bc8821270b84d5f96a7279cf6a322"
+    },
+    {
+      "path": "evidence/contact-015.jpg",
+      "sha256": "f93da1c7f4c5662f64faf4827a018d32a55f55abfd15a34492ddc8b669a7b6f6"
+    },
+    {
+      "path": "evidence/contact-016.jpg",
+      "sha256": "d940cb73fbd7c6242b99de47cbcd7e48b8b0c0c72508faf781492b4af1b44cac"
+    },
+    {
+      "path": "evidence/contact-017.jpg",
+      "sha256": "c8d9e37b4aa1cfe0cf5e2079a8fe726303bc1d5f5181f1054e893be2d6b30354"
+    },
+    {
+      "path": "evidence/contact-018.jpg",
+      "sha256": "e7d6236a8e8f6b70af7bf4aadc140a417199c14fa4cfc2434f9736912b3a3439"
+    },
+    {
+      "path": "evidence/contact-019.jpg",
+      "sha256": "ffbad7e3c3079317eabe2536f8e292d92bce2b25bfabe64af7dc5c06ba6fad32"
+    },
+    {
+      "path": "evidence/contact-020.jpg",
+      "sha256": "b86fe3f84960fdc516f26a365734662d5f6bd8d1ed02ab8d600ee0e44edc7a71"
+    },
+    {
+      "path": "evidence/contact-021.jpg",
+      "sha256": "d06a0200e5052ae5e46d68593c6c70a70123ad40b8dae3c97a013347a361c218"
+    },
+    {
+      "path": "evidence/contact-022.jpg",
+      "sha256": "41078dc05cf1a3939e89c7b94a3914fffae3e8fbf6dc0d7f6e78f919ea74e72a"
+    },
+    {
+      "path": "evidence/contact-023.jpg",
+      "sha256": "fc48f44a00f6b5afd4c4744e28dc98f5df5e5fd846d8907d3ef9b4fe26ed8d91"
+    },
+    {
+      "path": "evidence/contact-024.jpg",
+      "sha256": "09845a61aa0157979d29bcb79c54353876c962faf4501e1f74c8c7b510a26eeb"
+    },
+    {
+      "path": "evidence/deep-sink.png",
+      "sha256": "4e7716dbd69bcf87db5535b5b9fe4b9829e9b3a35c38aab9e5330e7d9d556205"
+    },
+    {
+      "path": "evidence/harness.png",
+      "sha256": "27e722349b1960d64871c68668bfc7e46ff4ef6ac24f09675afc879be453bf49"
+    },
+    {
+      "path": "evidence/hood.png",
+      "sha256": "a9b25a674d8c43d4842895f08b1076ed5c91c2d52cd14f9f20518d00944245d6"
+    },
+    {
+      "path": "evidence/leak-bucket.png",
+      "sha256": "fa4b80f1452c0a96b49797e82e4df67f2c492a79b5e3ec31906db4d928643513"
+    },
+    {
+      "path": "evidence/lectern.png",
+      "sha256": "800109250d2e72e14b9ad65e8d5bdaed786f49b3c0bb5eda579ea6d55a1aec18"
+    },
+    {
+      "path": "evidence/magnet.png",
+      "sha256": "099033fa1bf806e4054b083815fa4ca82a07f2fab2330646f348ebf4501bfed7"
+    },
+    {
+      "path": "evidence/name-strip.png",
+      "sha256": "51475ab5e3cf3037fea7314c5026cf07c38b6ea86cab0bc020fb7e5f8f6b5fcb"
+    },
+    {
+      "path": "evidence/pot.png",
+      "sha256": "744531ea20faddd2beb9f4a5c6ce5e435c450df1682632c315802e1b65f339aa"
+    },
+    {
+      "path": "evidence/printer.png",
+      "sha256": "1367b8240f62d7b8ea31d4ca5ca8ca854c8ec11dfa4a15ad728562945f3ddd4f"
+    },
+    {
+      "path": "evidence/pump-test-bench.png",
+      "sha256": "ffc363254e35ac7901ae344883310b1423bf039bff0aa97c88413257726d8b46"
+    },
+    {
+      "path": "evidence/radio.png",
+      "sha256": "76f822daffb38a37e72f51f640570a5c083583ad9d3f6e0cfe4e4e2a0002c5a6"
+    },
+    {
+      "path": "evidence/shower-head.png",
+      "sha256": "f9f0180cf62fda851334b7e7d4b14582b84960b4566c354182f007e32eb04b53"
+    },
+    {
+      "path": "evidence/sink.png",
+      "sha256": "0620cb531f1c9ae3f1475dd9b912bb1ecd78206ce7cebcb1790d83ce1c7c71bb"
+    },
+    {
+      "path": "evidence/wayfinding.png",
+      "sha256": "1f1ac9346c0b7bbae72a0a2e5de57ebd4ec994c72f32943c8aa9dbb9e4f77488"
+    },
+    {
+      "path": "design-basin.png",
+      "sha256": "08f4752747e45ac23621e66c296faf737f9979dd72f3ef8991fdff22e964ef83",
+      "sourceSvgSha256": "7709322a01ee77273b57358234c71a6cec8023a2423da19b35029036507f66cc"
+    },
+    {
+      "path": "design-deep-sink.png",
+      "sha256": "577d3a25b23c7ea65564b86382fc47be8e4dbe11e228054214c9c56ca96dab21",
+      "sourceSvgSha256": "4677ca4232ced1a77082b442cb3da0b91e225a56dbfe4a82fb9cecb2e6347d9f"
+    },
+    {
+      "path": "design-bowl.png",
+      "sha256": "25027851ad2c5f6615c27e919e31fe4a8ba1fb9d849bef6fd5df365cfb146a72",
+      "sourceSvgSha256": "eb4f525ea5bd591541aed9e6260955b024e06200b2dd00eb3134bda414673693"
+    },
+    {
+      "path": "design-leak-bucket.png",
+      "sha256": "28dca0685b08df288fc117c97f2b20b026799885b782f40fa18e0369cabf4121",
+      "sourceSvgSha256": "09ff38b8bec55e8273598040fdc872e0b5222d07f095c944a211aa1c88e886df"
+    },
+    {
+      "path": "design-lectern.png",
+      "sha256": "fbc0ccf0dd1e7455b437e38574d1dbf3829f4527b01b99e2c944133a592e6a49",
+      "sourceSvgSha256": "0f14a53a14f7ef87a2b6a83f92cd647ef031370fc0aff79021c743e9e995c224"
+    },
+    {
+      "path": "design-alarm-clock.png",
+      "sha256": "02aa22f2e4a71a39239eab31649581f26458fdb8ab6dcffbd64d168d433f2e5f",
+      "sourceSvgSha256": "9d06d026e3052e091dfb54cd6d11ea20b8ec661d4f38faa0260782708b8647e7"
+    },
+    {
+      "path": "design-radio.png",
+      "sha256": "5d7223e122501b4bb30d2b619e4c900f6b91470c73f3aa2bf54a9b0083c6efec",
+      "sourceSvgSha256": "b5eba3331196f678e4cfe81f79c5489f6231236e02e7f1f51c8761f170f3d346"
+    },
+    {
+      "path": "design-printer.png",
+      "sha256": "0088dc7a5ddd856e84752536cfe64e2ebf29da9c20555163c0aaacb3e2825c6e",
+      "sourceSvgSha256": "4989a216b7daa3f9e9d917953dbd7dfdbb086c231abeee095a43ea29f7892da0"
+    },
+    {
+      "path": "design-name-strip.png",
+      "sha256": "d9f99fea109fcac9c0e3e3784bc262d81daa1b24ed6defb1a7fa64348fd0bc0d",
+      "sourceSvgSha256": "60673f04e20fcac8958817aa9650d0066e927362e38370c5287ad5eca05b3f20"
+    },
+    {
+      "path": "design-chemical-label.png",
+      "sha256": "0940ce337e0a2e45ef12ac075f8817a189a73093b63354e3b090cf82d478024f",
+      "sourceSvgSha256": "ccb33115f04ab2f1ad54eb99332022c9f93e386e5fceb0ec3963a51567e4ce3c"
+    },
+    {
+      "path": "design-coat.png",
+      "sha256": "946800bf803904c9bf2697977c61a1bd751d971f2ce72fd96fbbf106e535a3f7",
+      "sourceSvgSha256": "07f4d73da23aab17d6b83dac6a7755a8aa99c841826c907dca1f2b83d2125b55"
+    },
+    {
+      "path": "design-harness.png",
+      "sha256": "88f9dd45d75d26f9e546c32663754f143ddd6c474b9a44903996e2f59bdd6c9c",
+      "sourceSvgSha256": "912181a487209f1107be5011cd8b50f45bd9b65b53b80c11a28120b23daf199b"
+    },
+    {
+      "path": "design-shower-head.png",
+      "sha256": "17c73f1f5e5bd4176612be6e68bac485134b2791ceba7a257868e49eb33d34bb",
+      "sourceSvgSha256": "b30b30fd8ec03a48cd9afac98ef0fce561c2763e898b93f983ad1238cc4db1aa"
+    },
+    {
+      "path": "design-pump-test-bench.png",
+      "sha256": "d04ca4eacd0a3b4b07a7ba8585701c877f3b4c6455ced9a2d3d1227f729471ed",
+      "sourceSvgSha256": "f9ea078b6847ef6aae88878b80356ed45089f317cfec13d8cb36107d4ee000d9"
+    },
+    {
+      "path": "design-photo.png",
+      "sha256": "27fb4887f6378f6504ac458753f18bd6484d7083bbe09c279425355f5a228349",
+      "sourceSvgSha256": "61130b1bcbfeefae6db2fb68f7ccd93b6ff74267fecbe50ffa4be6ff4a4a044d"
+    },
+    {
+      "path": "design-calendar.png",
+      "sha256": "8ead9b4e5ffbb93115044aa738bba98654664b22989bb16e63066a0d49e758c0",
+      "sourceSvgSha256": "8eca30effa43abc674b27d895a9811da1a3846eb40941c1b8d8d6353b338981c"
+    },
+    {
+      "path": "design-sink.png",
+      "sha256": "c02d597ac6b31b4b2d46564b4a54a26bcd4fd1c1c943ccafdda710f1d55c3d42",
+      "sourceSvgSha256": "f8e61477fc084fce0b87acd0407e2e6f9de4c0b0c7e0deddb140bab58ef2fb21"
+    },
+    {
+      "path": "design-pot.png",
+      "sha256": "9f0a4271d2cde40ff797be736c2569b8c66dcb4d02dd58cf46cfd0c07e6535c7",
+      "sourceSvgSha256": "74ce85d6b6c6cde0c614097a202095e4ceccc5e5dd6e9a58c48a29ca4d2eae19"
+    }
+  ]
+}

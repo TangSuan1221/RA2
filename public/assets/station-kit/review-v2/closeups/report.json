@@ -1,0 +1,496 @@
+{
+  "generatedAt": "2026-11-23T08:04:00.631Z",
+  "manifestSha256": "7b5deafef39822c4cc5a3aa905076ea633e3c1ccce6dff875e19d9686b5b8079",
+  "view": {
+    "yaw_deg": 45,
+    "elevation_deg": 30,
+    "resolution": [
+      896,
+      950
+    ]
+  },
+  "purpose": "Final exported GLB oblique close-ups only; no visual pass is inferred.",
+  "assets": [
+    {
+      "id": "coat",
+      "modelSha256": "c15afe2fa35bd8f2c656ee45542b2dbb1bcf56f83909ab8fb00dd820bd1b120f",
+      "png": "coat.png",
+      "sizeWHD_mm": [
+        670,
+        816,
+        186
+      ],
+      "frame": {
+        "span_m": 1.1910082605248529,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "hood",
+      "modelSha256": "cbe83562cd95da4060b27672ef3c55c46a6827970f512df2b1b2ac93790ec406",
+      "png": "hood.png",
+      "sizeWHD_mm": [
+        235,
+        262,
+        145
+      ],
+      "frame": {
+        "span_m": 0.42617156317837435,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "gloves",
+      "modelSha256": "a0e4f09b6c12c17c4d323daec9b0f792d69d75b702ade2daa80fc179c2b6e0a0",
+      "png": "gloves.png",
+      "sizeWHD_mm": [
+        110,
+        27,
+        255
+      ],
+      "frame": {
+        "span_m": 0.30471776785740606,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "apron",
+      "modelSha256": "391e04d3b98349a3693f4f30019483a02d4648ef3958ca7e187548fb86cff642",
+      "png": "apron.png",
+      "sizeWHD_mm": [
+        400,
+        21,
+        333
+      ],
+      "frame": {
+        "span_m": 0.6117718165198524,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "uniform",
+      "modelSha256": "6203e45466a33e08cea7fd97415ca1981282fb0dfe1e40a74be8d26d04be665b",
+      "png": "uniform.png",
+      "sizeWHD_mm": [
+        392,
+        43,
+        314
+      ],
+      "frame": {
+        "span_m": 0.5887427628701689,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "scrub-brush",
+      "modelSha256": "91590c3c51bdd96c58c2a16f4bbbe0069de09160c0a3b4d1bc685c9cb6521e35",
+      "png": "scrub-brush.png",
+      "sizeWHD_mm": [
+        77,
+        221,
+        56
+      ],
+      "frame": {
+        "span_m": 0.28124327847952135,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "mop",
+      "modelSha256": "e4355fe5e027c8800b78b6c0ceb74320adf775813c7e9c6956aa07f8f3d017f1",
+      "png": "mop.png",
+      "sizeWHD_mm": [
+        239,
+        1357,
+        65
+      ],
+      "frame": {
+        "span_m": 1.5132334348389074,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "pot",
+      "modelSha256": "236acac2f4fddb7a3e4221805066e75dc4c92077c891e316df0c36ec5e73a6f7",
+      "png": "pot.png",
+      "sizeWHD_mm": [
+        260,
+        173,
+        213
+      ],
+      "frame": {
+        "span_m": 0.3948314560518197,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "alarm-clock",
+      "modelSha256": "ba425d185fe6140458048106cdd87c91d80ff9dd3b43cbd3550855136a65147f",
+      "png": "alarm-clock.png",
+      "sizeWHD_mm": [
+        126,
+        120,
+        44
+      ],
+      "frame": {
+        "span_m": 0.1936771652291572,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "folding-stretcher",
+      "modelSha256": "0b6d6eedbb83bb9abc0046db846ca407c406b29ff87005e3e5249e77e2639e00",
+      "png": "folding-stretcher.png",
+      "sizeWHD_mm": [
+        515,
+        32,
+        1000
+      ],
+      "frame": {
+        "span_m": 1.2639279155268308,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "towels",
+      "modelSha256": "ae7025aa659a5e37bfdd42716e7a3ae397da13eaa050038a0780dae654836dd9",
+      "png": "towels.png",
+      "sizeWHD_mm": [
+        290,
+        338,
+        110
+      ],
+      "frame": {
+        "span_m": 0.5125893453983504,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "damp-records",
+      "modelSha256": "63a013ecc56771745dbf5110e06f4288e47bbf9ca08109b7b7aaff54d32da386",
+      "png": "damp-records.png",
+      "sizeWHD_mm": [
+        540,
+        25,
+        380
+      ],
+      "frame": {
+        "span_m": 0.767426525155666,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "rotten-planks",
+      "modelSha256": "ef819f5ec950b20b6958c80a1458625164983a044835f502779e9d22a0d486ab",
+      "png": "rotten-planks.png",
+      "sizeWHD_mm": [
+        878,
+        84,
+        280
+      ],
+      "frame": {
+        "span_m": 0.9658017970836459,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "ruined-crate",
+      "modelSha256": "01d320988aa75b6a56be85f05c32b7953a5696d0cfad7abfceea9f3ffda359c9",
+      "png": "ruined-crate.png",
+      "sizeWHD_mm": [
+        600,
+        416,
+        450
+      ],
+      "frame": {
+        "span_m": 0.8761053018901325,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "basin",
+      "modelSha256": "5d036c9fb7b56446967c226574ca3e2b8ff8ccf09d5379f29c843b535fd0175c",
+      "png": "basin.png",
+      "sizeWHD_mm": [
+        570,
+        277,
+        460
+      ],
+      "frame": {
+        "span_m": 0.8594175818541299,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "deep-sink",
+      "modelSha256": "809786a5a620d10130713f8edd599cb69003d75e1f91b7bb12a60aad968b310e",
+      "png": "deep-sink.png",
+      "sizeWHD_mm": [
+        800,
+        886,
+        620
+      ],
+      "frame": {
+        "span_m": 1.4982350644172302,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "bowl",
+      "modelSha256": "2fb4911b68b4fbb02b63f0fcb0c0fb6a61b6395ba7d66be73bbc1e3e660f811b",
+      "png": "bowl.png",
+      "sizeWHD_mm": [
+        160,
+        78,
+        160
+      ],
+      "frame": {
+        "span_m": 0.2670035205760404,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "cup",
+      "modelSha256": "95b0af96864ef5d25e781d4f91c6eae1a559cf8cbc8417f80e2812d8d11421a5",
+      "png": "cup.png",
+      "sizeWHD_mm": [
+        81,
+        115,
+        81
+      ],
+      "frame": {
+        "span_m": 0.1851049134393585,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "harness",
+      "modelSha256": "3c9867b750f6fb75dbb7bfacb6107ce72c5b4d91e7f66c2650838a9fb35f2fed",
+      "png": "harness.png",
+      "sizeWHD_mm": [
+        333,
+        541,
+        148
+      ],
+      "frame": {
+        "span_m": 0.7539506307709483,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "headset",
+      "modelSha256": "85c2c50193d10061a4b9b7f10acc578953a4e13080f7179e2eee44e8d8de7904",
+      "png": "headset.png",
+      "sizeWHD_mm": [
+        168,
+        190,
+        60
+      ],
+      "frame": {
+        "span_m": 0.2894914918363915,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "ems-bag",
+      "modelSha256": "105904187ac0c68f2df11a55ed7c0bfe0a4582fa559f1486975f8373fa156a23",
+      "png": "ems-bag.png",
+      "sizeWHD_mm": [
+        514,
+        327,
+        293
+      ],
+      "frame": {
+        "span_m": 0.6736498824133498,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "drain-hose",
+      "modelSha256": "aba6db9c5d3f060b1b3491741028793ec4c52c88a272ca572bc5644b4bbebcb3",
+      "png": "drain-hose.png",
+      "sizeWHD_mm": [
+        247,
+        34,
+        230
+      ],
+      "frame": {
+        "span_m": 0.39815711005849447,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "lead",
+      "modelSha256": "7caa9a984b3d974f618c441d1ab30d025da60a18bb7e543f23ad7b396c566347",
+      "png": "lead.png",
+      "sizeWHD_mm": [
+        237,
+        14,
+        211
+      ],
+      "frame": {
+        "span_m": 0.3745687257525043,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "usb",
+      "modelSha256": "1983821f83de785a4d7d4575a94955e1c121a23e01d749b90e8d42976bb9d464",
+      "png": "usb.png",
+      "sizeWHD_mm": [
+        113,
+        8,
+        84
+      ],
+      "frame": {
+        "span_m": 0.1636394433230441,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "test-hose",
+      "modelSha256": "965b844ba304681aefd334e51a54e5812e23a2d42d032ee66071ece09f51830c",
+      "png": "test-hose.png",
+      "sizeWHD_mm": [
+        364,
+        40,
+        282
+      ],
+      "frame": {
+        "span_m": 0.5391918740479665,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "breached-wall",
+      "modelSha256": "e1401e433333ef671445303318f41999e6d0b3e0325c9d92d1ffff6569dd75da",
+      "png": "breached-wall.png",
+      "sizeWHD_mm": [
+        1158,
+        988,
+        150
+      ],
+      "frame": {
+        "span_m": 1.555335501925332,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "drywall-shard",
+      "modelSha256": "755363e864e66b5023cc36ce8c1b60d42edece7acb9c4407f115d2eef1214582",
+      "png": "drywall-shard.png",
+      "sizeWHD_mm": [
+        383,
+        33,
+        267
+      ],
+      "frame": {
+        "span_m": 0.5423226545360512,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "rubble",
+      "modelSha256": "99319fd71669d90af33295120de4ed12dbc7806633577e8ed52416cb3c666676",
+      "png": "rubble.png",
+      "sizeWHD_mm": [
+        499,
+        101,
+        292
+      ],
+      "frame": {
+        "span_m": 0.6595663228082655,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "dust",
+      "modelSha256": "b90aa1e245dcffff3e341f0a2e3f277caec29683a97afab37e73e0ab2d635c3b",
+      "png": "dust.png",
+      "sizeWHD_mm": [
+        714,
+        1,
+        522
+      ],
+      "frame": {
+        "span_m": 1.0315048197541006,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "gear-shadow",
+      "modelSha256": "8fbf45c8c0c28df1eac1aa04edf57f459843720dbf703d4952293471b450e757",
+      "png": "gear-shadow.png",
+      "sizeWHD_mm": [
+        454,
+        660,
+        0
+      ],
+      "frame": {
+        "span_m": 0.8635451520914588,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "leak",
+      "modelSha256": "6e5c8a2d1f9ff139aac5ab8118740efb98ac2af471ab9ecc021426221d55f398",
+      "png": "leak.png",
+      "sizeWHD_mm": [
+        570,
+        817,
+        0
+      ],
+      "frame": {
+        "span_m": 1.0728511508521084,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    },
+    {
+      "id": "old-paint",
+      "modelSha256": "debe2e40ec34364dd44b98c411866872eb240e28fd0d95c7e6fd56bc20641fb4",
+      "png": "old-paint.png",
+      "sizeWHD_mm": [
+        599,
+        423,
+        0
+      ],
+      "frame": {
+        "span_m": 0.6825084043778202,
+        "cornersInside": true
+      },
+      "visualStatus": "NEEDS_REVIEW"
+    }
+  ],
+  "errors": []
+}

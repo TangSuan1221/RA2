@@ -1,0 +1,15 @@
+import fs from 'node:fs';import crypto from 'node:crypto';
+const base='public/assets/station-kit/review-v2',out=base+'/visual-round4';fs.mkdirSync(out+'/evidence',{recursive:true});
+const detailed='name-strip,magnet,wayfinding,radio,alarm-clock,hood,damp-records,rotten-planks,ruined-crate,coat,gloves,wash-gloves,apron,scrub-brush,wash-brush,broom,mop,folding-stretcher,pot'.split(',');
+const recused='drain-hose,lead,usb,test-hose,breached-wall,drywall-shard,rubble,dust,gear-shadow,leak,old-paint'.split(',');
+const tech=JSON.parse(fs.readFileSync(base+'/review.json'));const old=JSON.parse(fs.readFileSync(base+'/visual-round3/verdict.json'));
+const pending={wayfinding:'横向文本已正常，方向箭头丢失；等待修复复核。',clipboard:'朝上XZ纸面aspect及UV使字拉成长竖条；等待修复复核。','watch-desk':'同类桌上日志纸面应一起复核。'};
+for(let n=1;n<=24;n++){const p='contact-'+String(n).padStart(3,'0')+'.jpg';fs.copyFileSync(base+'/contacts/'+p,out+'/evidence/'+p)}
+for(const p of ['contact-01.jpg','contact-02.jpg'])fs.copyFileSync(base+'/closeups/'+p,out+'/evidence/closeups-'+p);
+for(const id of [...detailed,'clipboard','watch-desk'])fs.copyFileSync(base+'/models/'+id+'.png',out+'/evidence/model-'+id+'.png');
+fs.copyFileSync(base+'/review.json',out+'/evidence/technical-review.json');
+const evidence=fs.readdirSync(out+'/evidence').map(p=>({path:'evidence/'+p,sha256:crypto.createHash('sha256').update(fs.readFileSync(out+'/evidence/'+p)).digest('hex')}));
+const assets=tech.assets.map((a,i)=>({id:a.id,verdict:recused.includes(a.id)?'AUTHOR_RECUSED_PARENT_PASS_SCOPED':pending[a.id]?'REWORK':'PASS_SCOPED',depth:detailed.includes(a.id)?'individual frozen engineering design + model front/right/top comparison':'contact front/right/top regression screening',contact:'evidence/contact-'+String(Math.floor(i/18)+1).padStart(3,'0')+'.jpg',frozenDesignCompared:detailed.includes(a.id),note:pending[a.id]||'原缺陷在所列图像范围内消除；非逐件实景/交互批准。'}));
+const report={iteration:'visual-round4',reviewedAt:new Date().toISOString(),verdict:'REWORK',technicalGeneratedAt:tech.generatedAt,scope:{contactSheetsViewed:24,coarseAssets:420,individualFrozenDesignAndModelComparisons:detailed,obliqueContactSheetsViewed:2,obliqueAssets:32,authorRecusal:recused,notClaimed:['420件逐件设计细节对照','3C实操','角色同框尺度/净空由主agent专项证据负责']},remaining:pending,originalRound3Nine:{cleared:['name-strip','magnet','radio','alarm-clock','hood','damp-records','rotten-planks','ruined-crate'],remaining:['wayfinding']},material:'扫描木纹/锈蚀/织物与漆面已回归检查；未见旧矩形贴片错误。纸面UV例外仍返工。',metrics:'沿用全游戏Metrics；本轮不改采用值/关卡例外。FUR局部高度和ARCH净空以独立metrics-gate为证，ART-SNAP-01至04以主agent布局检查为证；本图审不冒充实机测量。',assets,evidence};
+fs.writeFileSync(out+'/verdict.json',JSON.stringify(report,null,2));
+fs.writeFileSync(out+'/验收记录.md','# 第四轮视觉复核\n\n实际查看24张正交接触表，覆盖420件；19件逐张对照冻结工程三视图与模型图，另看两张斜视接触表32件。19件名单、420件逐项深度及证据SHA256见verdict.json。\n\n原第三轮9项中8项已消除：横条姓名、磁贴、电台屏幕、时钟针轴、头套脸孔、受潮纸、烂木断端和破箱。衣物薄壳、手套轮廓、刷毛、拖布、担架和锅内腔在本轮范围内通过。\n\n剩余：wayfinding恢复箭头；clipboard及watch-desk朝上纸面aspect/UV回归。已直接交weathered_models修复，须看新导出图才关闭。\n\n作者制作的11件decay不自批，主agent已独立批准连续体、断口厚度与alpha过渡范围。其余PASS_SCOPED只批准所列图像深度；工程图与模型一致性不等于真实实物复刻，也不宣称AAA。3C、场景支撑、角色净空与局部尺寸由主agent独立专项证据负责。\n');console.log('saved',assets.length);

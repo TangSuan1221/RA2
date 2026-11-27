@@ -1,0 +1,171 @@
+{
+  "keyOnlyRelease": {
+    "pos": [
+      14.382222222222218,
+      0,
+      12.5
+    ],
+    "vel": [
+      0,
+      0,
+      0
+    ],
+    "clip": "Idle_Loop",
+    "state": {
+      "loaded": true,
+      "active": true,
+      "yaw": 3.141592653589793,
+      "pitch": -0.18,
+      "aim": false,
+      "keys": [],
+      "canPlay": true
+    },
+    "side": 1
+  },
+  "lostKeyup": {
+    "pos": [
+      16.133611111111087,
+      0,
+      12.5
+    ],
+    "vel": [
+      0,
+      0,
+      0
+    ],
+    "clip": "Idle_Loop",
+    "state": {
+      "loaded": true,
+      "active": true,
+      "yaw": 3.141592653589793,
+      "pitch": -0.18,
+      "aim": false,
+      "keys": [],
+      "canPlay": true
+    },
+    "side": 1
+  },
+  "blur": {
+    "pos": [
+      16.133611111111087,
+      0,
+      12.3925
+    ],
+    "vel": [
+      0,
+      0,
+      0
+    ],
+    "clip": "Idle_Loop",
+    "state": {
+      "loaded": true,
+      "active": false,
+      "yaw": 3.141592653589793,
+      "pitch": -0.18,
+      "aim": false,
+      "keys": [],
+      "canPlay": true
+    },
+    "side": 1
+  },
+  "right-a": {
+    "pos": [
+      14.601944444444406,
+      0,
+      12.3925
+    ],
+    "vel": [
+      -2.2,
+      0,
+      -2.6942229581241775e-16
+    ],
+    "clip": "EightWay_l",
+    "state": {
+      "loaded": true,
+      "active": true,
+      "yaw": 3.141592653589793,
+      "pitch": -0.18,
+      "aim": true,
+      "keys": [
+        "KeyA"
+      ],
+      "canPlay": true
+    },
+    "side": 1
+  },
+  "right-d": {
+    "pos": [
+      15.04694444444441,
+      0,
+      12.3925
+    ],
+    "vel": [
+      2.2,
+      0,
+      2.6942229581241775e-16
+    ],
+    "clip": "EightWay_r",
+    "state": {
+      "loaded": true,
+      "active": true,
+      "yaw": 3.141592653589793,
+      "pitch": -0.18,
+      "aim": true,
+      "keys": [
+        "KeyD"
+      ],
+      "canPlay": true
+    },
+    "side": 1
+  },
+  "left-a": {
+    "pos": [
+      14.635277777777738,
+      0,
+      12.3925
+    ],
+    "vel": [
+      -2.2,
+      0,
+      -2.6942229581241775e-16
+    ],
+    "clip": "EightWay_l",
+    "state": {
+      "loaded": true,
+      "active": true,
+      "yaw": 3.141592653589793,
+      "pitch": -0.18,
+      "aim": true,
+      "keys": [
+        "KeyA"
+      ],
+      "canPlay": true
+    },
+    "side": -0.9961294273347495
+  },
+  "left-d": {
+    "pos": [
+      14.97027777777774,
+      0,
+      12.3925
+    ],
+    "vel": [
+      2.2,
+      0,
+      2.6942229581241775e-16
+    ],
+    "clip": "EightWay_r",
+    "state": {
+      "loaded": true,
+      "active": true,
+      "yaw": 3.141592653589793,
+      "pitch": -0.18,
+      "aim": true,
+      "keys": [
+        "KeyD"
+      ],
+      "canPlay": true
+    },
+    "side": -0.999999533738627
+  }
+}

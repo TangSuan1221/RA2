@@ -1,0 +1,3673 @@
+{
+  "iteration": "visual-round4",
+  "reviewedAt": "2026-11-23T08:07:16.610Z",
+  "verdict": "PASS_SCOPED",
+  "technicalGeneratedAt": "2026-11-23T08:07:39.066Z",
+  "scope": {
+    "contactSheetsViewed": 24,
+    "coarseAssets": 420,
+    "individualFrozenDesignAndModelComparisons": [
+      "name-strip",
+      "magnet",
+      "wayfinding",
+      "radio",
+      "alarm-clock",
+      "hood",
+      "damp-records",
+      "rotten-planks",
+      "ruined-crate",
+      "coat",
+      "gloves",
+      "wash-gloves",
+      "apron",
+      "scrub-brush",
+      "wash-brush",
+      "broom",
+      "mop",
+      "folding-stretcher",
+      "pot",
+      "clipboard",
+      "watch-desk"
+    ],
+    "obliqueContactSheetsViewed": 2,
+    "obliqueAssets": 32,
+    "authorRecusal": [
+      "drain-hose",
+      "lead",
+      "usb",
+      "test-hose",
+      "breached-wall",
+      "drywall-shard",
+      "rubble",
+      "dust",
+      "gear-shadow",
+      "leak",
+      "old-paint"
+    ],
+    "notClaimed": [
+      "420件逐件设计细节对照",
+      "3C实操",
+      "角色同框尺度/净空由主agent专项证据负责"
+    ]
+  },
+  "remaining": {},
+  "originalRound3Nine": {
+    "cleared": [
+      "name-strip",
+      "magnet",
+      "radio",
+      "alarm-clock",
+      "hood",
+      "damp-records",
+      "rotten-planks",
+      "ruined-crate",
+      "wayfinding"
+    ],
+    "remaining": []
+  },
+  "material": "扫描PBR回归完成；纸面aspect/UV及方向箭头的3项回归已由最终GLB图关闭。",
+  "metrics": "沿用全游戏Metrics；本轮不改采用值/关卡例外。FUR局部高度和ARCH净空以独立metrics-gate为证，ART-SNAP-01至04以主agent布局检查为证；本图审不冒充实机测量。",
+  "assets": [
+    {
+      "id": "abandoned-duffel",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-001.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "alarm-clock",
+      "verdict": "PASS_SCOPED",
+      "depth": "individual frozen engineering design + model front/right/top comparison",
+      "contact": "evidence/contact-001.jpg",
+      "frozenDesignCompared": true,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "ambulance",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-001.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "apron",
+      "verdict": "PASS_SCOPED",
+      "depth": "individual frozen engineering design + model front/right/top comparison",
+      "contact": "evidence/contact-001.jpg",
+      "frozenDesignCompared": true,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "base-cab",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-001.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "basin",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-001.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "bath-bin",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-001.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "bath-mat",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-001.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "binder",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-001.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "blanket",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-001.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "book",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-001.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "bookcase",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-001.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "boots",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-001.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "bowl",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-001.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "brick-fall",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-001.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "bulletin",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-001.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "bunk",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-001.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "carton",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-001.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "chemical-label",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-002.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "chock",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-002.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "chores",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-002.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "clipboard",
+      "verdict": "PASS_SCOPED",
+      "depth": "individual current frozen design + final model orthographic comparison",
+      "contact": "evidence/contact-002.jpg",
+      "frozenDesignCompared": true,
+      "note": "原贴图回归已由新导出图关闭；证据finalDeltaReview"
+    },
+    {
+      "id": "clock",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-002.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "coat-hook",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-002.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "coffee",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-002.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "coffee-table",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-002.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "compressor",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-002.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "coupling",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-002.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "crest",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-002.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "cup",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-002.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "cutting-board",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-002.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "cylinder-cart",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-002.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "damp-records",
+      "verdict": "PASS_SCOPED",
+      "depth": "individual frozen engineering design + model front/right/top comparison",
+      "contact": "evidence/contact-002.jpg",
+      "frozenDesignCompared": true,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "dead-generator",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-002.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "deep-sink",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-002.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "desk",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-002.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "detergent",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-003.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "dining-chair",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-003.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "dining-table",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-003.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "dirty-bin",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-003.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "dish-soap",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-003.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "dishcloth",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-003.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "disinfect-tray",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-003.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "display",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-003.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "display-case",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-003.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "drain-table",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-003.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "dressing",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-003.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "drinks",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-003.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "dry-food",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-003.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "drying-cabinet",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-003.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "drying-rack",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-003.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "earplug-case",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-003.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "emergency-light",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-003.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "empty-aid-tray",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-003.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "ems-bag",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-004.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "end-table",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-004.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "engine",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-004.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "entry-mat",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-004.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "extinguisher",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-004.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "extractor-washer",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-004.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "facepiece",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-004.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "files",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-004.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "fill-cabinet",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-004.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "floor-bedroll",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-004.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "floor-lamp",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-004.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "folding-chair",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-004.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "folding-table",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-004.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "food-bag",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-004.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "food-can",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-004.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "fridge",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-004.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "game",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-004.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "glove-box",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-004.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "gloves",
+      "verdict": "PASS_SCOPED",
+      "depth": "individual frozen engineering design + model front/right/top comparison",
+      "contact": "evidence/contact-005.jpg",
+      "frozenDesignCompared": true,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "goggles",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-005.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "helmet",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-005.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "hose-cap",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-005.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "hose-cart",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-005.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "hose-rack",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-005.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "island",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-005.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "keyboard",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-005.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "knife-block",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-005.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "laundry-bag",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-005.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "laundry-cart",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-005.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "laundry-table",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-005.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "leak-bucket",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-005.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "lectern",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-005.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "linen-bag",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-005.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "linen-rack",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-005.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "literature",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-005.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "locker-bench",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-005.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "locker-personal",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-006.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "locker-ready",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-006.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "locker-used",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-006.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "loose-hose",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-006.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "lunch-box",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-006.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "magazine",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-006.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "mask-bag",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-006.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "mask-cubby",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-006.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "masks",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-006.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "medical-box",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-006.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "mirror-cab",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-006.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "mouse",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-006.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "mug",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-006.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "name-strip",
+      "verdict": "PASS_SCOPED",
+      "depth": "individual frozen engineering design + model front/right/top comparison",
+      "contact": "evidence/contact-006.jpg",
+      "frozenDesignCompared": true,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "napkins",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-006.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "nightstand",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-006.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "nozzle",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-006.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "office-chair",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-006.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "open-shelf",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-007.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "packed-hose",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-007.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "pantry",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-007.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "partition",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-007.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "parts-drawers",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-007.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "parts-label",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-007.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "parts-pan",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-007.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "parts-rack",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-007.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "pedestal",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-007.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "pegboard",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-007.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "pen",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-007.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "pen-cup",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-007.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "photo",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-007.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "plaque",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-007.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "plaster-fall",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-007.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "poster",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-007.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "printer",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-007.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "pump-a",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-007.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "pump-b",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-008.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "pump-test-bench",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-008.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "radio",
+      "verdict": "PASS_SCOPED",
+      "depth": "individual frozen engineering design + model front/right/top comparison",
+      "contact": "evidence/contact-008.jpg",
+      "frozenDesignCompared": true,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "rag",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-008.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "recliner",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-008.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "recycling",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-008.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "remote",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-008.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "room-id",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-008.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "roster",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-008.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "rotten-planks",
+      "verdict": "PASS_SCOPED",
+      "depth": "individual frozen engineering design + model front/right/top comparison",
+      "contact": "evidence/contact-008.jpg",
+      "frozenDesignCompared": true,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "ruined-crate",
+      "verdict": "PASS_SCOPED",
+      "depth": "individual frozen engineering design + model front/right/top comparison",
+      "contact": "evidence/contact-008.jpg",
+      "frozenDesignCompared": true,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "safety-bar",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-008.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "scba-reserve",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-008.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "scrap-bin",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-008.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "scrub-brush",
+      "verdict": "PASS_SCOPED",
+      "depth": "individual frozen engineering design + model front/right/top comparison",
+      "contact": "evidence/contact-008.jpg",
+      "frozenDesignCompared": true,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "seal-box",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-008.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "seasoning",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-008.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "sheets",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-008.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "shoes",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-009.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "shower-head",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-009.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "soap",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-009.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "sockets",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-009.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "sofa",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-009.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "south-shutter",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-009.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "spanner",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-009.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "spray",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-009.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "stationery",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-009.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "stove",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-009.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "stripped-parts",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-009.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "supply-rack",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-009.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "telephone",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-009.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "toilet",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-009.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "toilet-roll",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-009.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "toolbox-cart",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-009.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "torch",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-009.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "tote",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-009.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "towels",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-010.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "trousers",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-010.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "uniform",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-010.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "upper-cab",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-010.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "utility-cart",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-010.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "vise",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-010.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "waiting-chair",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-010.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "wardrobe",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-010.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "wash-gloves",
+      "verdict": "PASS_SCOPED",
+      "depth": "individual frozen engineering design + model front/right/top comparison",
+      "contact": "evidence/contact-010.jpg",
+      "frozenDesignCompared": true,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "wash-reel",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-010.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "watch-desk",
+      "verdict": "PASS_SCOPED",
+      "depth": "individual current frozen design + final model orthographic comparison",
+      "contact": "evidence/contact-010.jpg",
+      "frozenDesignCompared": true,
+      "note": "原贴图回归已由新导出图关闭；证据finalDeltaReview"
+    },
+    {
+      "id": "wayfinding",
+      "verdict": "PASS_SCOPED",
+      "depth": "individual current frozen design + final model orthographic comparison",
+      "contact": "evidence/contact-010.jpg",
+      "frozenDesignCompared": true,
+      "note": "原贴图回归已由新导出图关闭；证据finalDeltaReview"
+    },
+    {
+      "id": "wet-clock",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-010.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "whiteboard",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-010.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "work-gloves-pair",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-010.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "workbench",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-010.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "wrench",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-010.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "zone-sign",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-010.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "access",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-011.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "aed",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-011.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "air-duct",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-011.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "air-grille",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-011.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "air-reel",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-011.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "alarm-pull",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-011.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "align-line",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-011.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "anti-slip",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-011.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "bag-rack",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-011.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "baseboard",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-011.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "basket",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-011.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "bath-drain",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-011.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "bay-floor",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-011.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "bay-number",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-011.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "beam",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-011.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "bell",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-011.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "belt",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-011.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "bib",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-011.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "blanket-bed",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-012.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "blockwall",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-012.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "bollard",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-012.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "bottle-cradle",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-012.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "breached-wall",
+      "verdict": "AUTHOR_RECUSED_PARENT_PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-012.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "breaker",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-012.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "broom",
+      "verdict": "PASS_SCOPED",
+      "depth": "individual frozen engineering design + model front/right/top comparison",
+      "contact": "evidence/contact-012.jpg",
+      "frozenDesignCompared": true,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "bumper-panel",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-012.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "cable-tray",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-012.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "calendar",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-012.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "cart-empty",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-012.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "cart-latch",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-012.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "cart-loaded",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-012.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "ceiling-tile",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-012.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "chain-seat",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-012.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "chair-cart",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-012.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "charger",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-012.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "clamp",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-012.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "cleanout",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-013.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "clipboard-clip",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-013.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "closer",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-013.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "coat",
+      "verdict": "PASS_SCOPED",
+      "depth": "individual frozen engineering design + model front/right/top comparison",
+      "contact": "evidence/contact-013.jpg",
+      "frozenDesignCompared": true,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "collar",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-013.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "column-shoe",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-013.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "conduit",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-013.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "coping",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-013.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "corner",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-013.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "cove",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-013.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "curtain",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-013.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "curtain-ring",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-013.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "curtain-track",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-013.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "cutaway-ceiling",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-013.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "cutlery",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-013.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "cylinder",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-013.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "date-label",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-013.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "detector",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-013.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "dishwasher",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-014.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "display-arm",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-014.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "dock-plate",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-014.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "door-light",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-014.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "double-door",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-014.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "drain-hose",
+      "verdict": "AUTHOR_RECUSED_PARENT_PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-014.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "drain-trench",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-014.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "dryer",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-014.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "drying-bar",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-014.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "drywall-shard",
+      "verdict": "AUTHOR_RECUSED_PARENT_PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-014.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "duct-elbow",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-014.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "dumbbell-rack",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-014.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "dust",
+      "verdict": "AUTHOR_RECUSED_PARENT_PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-014.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "dustpan",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-014.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "duty-log",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-014.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "dutylamp",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-014.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "equipment-control",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-014.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "exercise-mat",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-014.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "exhaust-drop",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-015.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "exhaust-track",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-015.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "exit",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-015.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "expansion",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-015.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "exposed-stud",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-015.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "extinguisher-bracket",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-015.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "extractor",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-015.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "eyewash",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-015.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "face-shield",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-015.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "faded-label",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-015.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "family-photo",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-015.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "faucet",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-015.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "filter",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-015.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "firepole-guard",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-015.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "fitness-dumbbell",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-015.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "floor-drain",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-015.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "floor-patch",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-015.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "folding-stretcher",
+      "verdict": "PASS_SCOPED",
+      "depth": "individual frozen engineering design + model front/right/top comparison",
+      "contact": "evidence/contact-015.jpg",
+      "frozenDesignCompared": true,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "food-rack",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-016.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "fountain",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-016.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "freezer",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-016.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "gauge",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-016.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "gear-shadow",
+      "verdict": "AUTHOR_RECUSED_PARENT_PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-016.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "glue",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-016.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "guard-strip",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-016.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "gusset",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-016.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "gym-bench",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-016.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "handoff-line",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-016.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "hanger",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-016.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "hanging-rail",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-016.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "harness",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-016.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "headset",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-016.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "heater",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-016.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "helmet-rest",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-016.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "highbay",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-016.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "hinge",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-016.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "holding-rail",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-017.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "hood",
+      "verdict": "PASS_SCOPED",
+      "depth": "individual frozen engineering design + model front/right/top comparison",
+      "contact": "evidence/contact-017.jpg",
+      "frozenDesignCompared": true,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "hose-id",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-017.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "hose-tail",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-017.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "id-card",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-017.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "incomplete-form",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-017.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "inspection",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-017.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "intact-wall",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-017.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "jamb",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-017.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "janitor-cart",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-017.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "job-card",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-017.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "junction",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-017.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "kickplate",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-017.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "lamp-link",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-017.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "lead",
+      "verdict": "AUTHOR_RECUSED_PARENT_PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-017.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "leak",
+      "verdict": "AUTHOR_RECUSED_PARENT_PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-017.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "lever",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-017.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "lid",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-017.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "locker-number",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-018.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "loose-base",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-018.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "louver",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-018.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "magnet",
+      "verdict": "PASS_SCOPED",
+      "depth": "individual frozen engineering design + model front/right/top comparison",
+      "contact": "evidence/contact-018.jpg",
+      "frozenDesignCompared": true,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "manifold",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-018.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "manikin",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-018.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "map",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-018.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "marine-rack",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-018.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "menu",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-018.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "mic",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-018.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "microwave",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-018.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "mixer",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-018.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "monitor",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-018.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "mop",
+      "verdict": "PASS_SCOPED",
+      "depth": "individual frozen engineering design + model front/right/top comparison",
+      "contact": "evidence/contact-018.jpg",
+      "frozenDesignCompared": true,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "mop-sink",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-018.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "mug-rack",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-018.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "niche",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-018.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "nosing",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-018.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "observation",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-019.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "old-paint",
+      "verdict": "AUTHOR_RECUSED_PARENT_PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-019.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "outlet",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-019.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "oven",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-019.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "panic-bar",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-019.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "parking-line",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-019.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "peg-hook",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-019.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "pending-tag",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-019.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "pillow",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-019.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "placemat",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-019.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "plasterwall",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-019.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "plate",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-019.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "platform-trim",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-019.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "pole",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-019.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "pot",
+      "verdict": "PASS_SCOPED",
+      "depth": "individual frozen engineering design + model front/right/top comparison",
+      "contact": "evidence/contact-019.jpg",
+      "frozenDesignCompared": true,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "power-reel",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-019.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "power-strip",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-019.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "projector-screen",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-019.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "purlin",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-020.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "rack-clip",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-020.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "radio-cord",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-020.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "range-hood",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-020.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "reading-light",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-020.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "reception-window",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-020.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "regulator",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-020.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "restraint",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-020.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "restroom-sign",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-020.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "reveal",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-020.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "rolled-hose",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-020.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "roof-deck",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-020.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "rubble",
+      "verdict": "AUTHOR_RECUSED_PARENT_PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-020.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "scba-piping",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-020.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "screwdriver",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-020.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "seal",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-020.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "service-tag",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-020.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "shade-rail",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-020.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "sharps",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-021.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "sheet-pan",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-021.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "shoulder-strap",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-021.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "shower-curtain",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-021.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "shower-rail-set",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-021.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "shutter-half",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-021.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "shutter-open",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-021.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "sill",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-021.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "sink",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-021.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "sleep-mattress",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-021.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "sleeve",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-021.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "speaker",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-021.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "splint",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-021.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "sprinkler",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-021.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "squeegee",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-021.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "steel-door",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-021.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "step",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-021.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "stop",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-021.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "strap",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-022.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "stretcher-cart",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-022.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "strip",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-022.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "strobe",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-022.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "supply",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-022.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "suspender",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-022.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "switch",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-022.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "tee",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-022.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "test-hose",
+      "verdict": "AUTHOR_RECUSED_PARENT_PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-022.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "thermostat",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-022.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "threshold",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-022.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "tie",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-022.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "tilewall",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-022.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "toaster",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-022.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "torch-clip",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-022.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "towel-hook",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-022.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "trash",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-022.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "treadmill",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-022.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "troffer",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-023.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "turnout-locker",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-023.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "tv",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-023.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "tv-mount",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-023.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "uniform-hanger",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-023.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "usb",
+      "verdict": "AUTHOR_RECUSED_PARENT_PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-023.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "valve",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-023.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "valve-wheel",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-023.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "vinyl",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-023.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "visitor-log",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-023.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "walk-band",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-023.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "wall-base",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-023.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "wash-brush",
+      "verdict": "PASS_SCOPED",
+      "depth": "individual frozen engineering design + model front/right/top comparison",
+      "contact": "evidence/contact-023.jpg",
+      "frozenDesignCompared": true,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "wash-mat",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-023.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "washer",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-023.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "waste",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-023.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "waste-bin",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-023.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "wet-ceiling",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-023.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "wet-sign",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-024.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "wet-tile",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-024.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "winder",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-024.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "wood-door",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-024.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "worklight",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-024.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    },
+    {
+      "id": "wringer",
+      "verdict": "PASS_SCOPED",
+      "depth": "contact front/right/top regression screening",
+      "contact": "evidence/contact-024.jpg",
+      "frozenDesignCompared": false,
+      "note": "原缺陷在所列图像范围内消除；非逐件实景/交互批准。"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "evidence/closeups-contact-01.jpg",
+      "sha256": "e335029452509bc7d826a91b17f66556b1218a5f482b6d02c5e9842cdd8c66ba"
+    },
+    {
+      "path": "evidence/closeups-contact-02.jpg",
+      "sha256": "c3902cb4b719af2313f2b1dc70fe2e329ae95b9d8020cbb84ef85176c50868f2"
+    },
+    {
+      "path": "evidence/contact-001.jpg",
+      "sha256": "f73eec6f4c7fdbf4f21ad42c7c6f0b560e19bf57feb77e98abec83ca946eff9e"
+    },
+    {
+      "path": "evidence/contact-002.jpg",
+      "sha256": "4bc8307b97f3a638dd779e3ea59396b71c166f3f71cc8e54b3af4319dc6e0bf1"
+    },
+    {
+      "path": "evidence/contact-003.jpg",
+      "sha256": "7beee4a40055988ea5a2ee8ac6899e83eb8ec6f8ffcd871a63541ff1556fc1a1"
+    },
+    {
+      "path": "evidence/contact-004.jpg",
+      "sha256": "6c8c00cc3708ce0b99f724f263aeee581cfd1b726cf0a588f84f140fe1b9c313"
+    },
+    {
+      "path": "evidence/contact-005.jpg",
+      "sha256": "248fc12f3d5e4e6a60496a0b784694386a3c51c42f63f1037884a5f9dc360034"
+    },
+    {
+      "path": "evidence/contact-006.jpg",
+      "sha256": "be5a4d23f66f5f9e87b1bfa533900fbb1d0b0bb18bbfd319655d5ca50004855b"
+    },
+    {
+      "path": "evidence/contact-007.jpg",
+      "sha256": "81edd45ccf955cbec61efbce1cfaa515707ed08d389f197e0b88b8d1da7058f2"
+    },
+    {
+      "path": "evidence/contact-008.jpg",
+      "sha256": "bc21fa33b1af617627a804307ae9023b730e3bbc932f11eefdc8ef2469c4d778"
+    },
+    {
+      "path": "evidence/contact-009.jpg",
+      "sha256": "9cec88f2d1e8baaeb85591535f05fe90515bfe31967022a56990048cabc41524"
+    },
+    {
+      "path": "evidence/contact-010.jpg",
+      "sha256": "fd910f7b40b896ae9a904acc4a6e0f5c5a9d32e635f8efb585c5ff193e64f737"
+    },
+    {
+      "path": "evidence/contact-011.jpg",
+      "sha256": "41428f9d7cc90b586ca8790267ad34d0f684801e293a2b444f8b052f1c1a4b82"
+    },
+    {
+      "path": "evidence/contact-012.jpg",
+      "sha256": "b7c732a10524bee2de6b69b15359da5cbc64ef8e7b7aef8f3cfe84b12d38448c"
+    },
+    {
+      "path": "evidence/contact-013.jpg",
+      "sha256": "357eed17c19e53de9f7474b5d045fab347712e4589e0c025e2a30f8fc3c465ac"
+    },
+    {
+      "path": "evidence/contact-014.jpg",
+      "sha256": "2a08ad1eb9cc5abb31efca6ded9ad4eae3f6f7a5bb7ac6035d7748dde7d894cc"
+    },
+    {
+      "path": "evidence/contact-015.jpg",
+      "sha256": "22a97c3151d8c96b05e5c49fd6ee345f0935899d57909419181f29ccea9c1733"
+    },
+    {
+      "path": "evidence/contact-016.jpg",
+      "sha256": "5d4a03a8342027e5a979ec20828b97b14939a113408a20dbf44aabc2a8223e86"
+    },
+    {
+      "path": "evidence/contact-017.jpg",
+      "sha256": "541c412dc0f12ad0e75e07264040169818debecd6675420c1f0be6f8fa854a1d"
+    },
+    {
+      "path": "evidence/contact-018.jpg",
+      "sha256": "f3c30d8a9180874e805b177f568efb650ff4805a815a90f43cb0558af074f9ce"
+    },
+    {
+      "path": "evidence/contact-019.jpg",
+      "sha256": "74509ae26147aa5e71cb4fe641fd79b76e39474eae9cbc96e12dbf37a1583eb7"
+    },
+    {
+      "path": "evidence/contact-020.jpg",
+      "sha256": "46ca732c9c832a301446ba8cc343e8992942a01d016cacc590e5f65d4dd44c66"
+    },
+    {
+      "path": "evidence/contact-021.jpg",
+      "sha256": "d571a39d18fb7fa415929d400a8432f2e7bd75bb9b22c3ff5b247cc5716fb143"
+    },
+    {
+      "path": "evidence/contact-022.jpg",
+      "sha256": "ef962b8004190a7016f2d4b251097b5ebdd982aa3baaa6a9a83db4ef46eb6090"
+    },
+    {
+      "path": "evidence/contact-023.jpg",
+      "sha256": "70a11278ca14286e6f43ead4df7a2d5dc8bbf86850d962aff8aeaaf7346b580e"
+    },
+    {
+      "path": "evidence/contact-024.jpg",
+      "sha256": "67a32b1397a894243348d5944408ea720101a8d82b6ef1c854add2fc885513f6"
+    },
+    {
+      "path": "evidence/final-model-clipboard.png",
+      "sha256": "b660fd7b85477340ac531d34dedfcad1dac468f5c4a1a6e175e041eb9a7fe20c"
+    },
+    {
+      "path": "evidence/final-model-watch-desk.png",
+      "sha256": "7e57d96c80b394018154c2128e2ab5bac9bbd30c860caf33e81afb6308fe9073"
+    },
+    {
+      "path": "evidence/final-model-wayfinding.png",
+      "sha256": "56eecf65c7754591d10079bdda18a3efe69a577a392f86e6037c2e7290eebf14"
+    },
+    {
+      "path": "evidence/final-technical-review.json",
+      "sha256": "d7899085dd7c12dcbe1cf9b8a1d2d3547373619e2d35739579d28850bfe32892"
+    },
+    {
+      "path": "evidence/model-alarm-clock.png",
+      "sha256": "a894ef645d6b27d5ac969fd969d2870dee2d6f9aae7bc63f6f1a12ec7cce3f8f"
+    },
+    {
+      "path": "evidence/model-apron.png",
+      "sha256": "72293b685b91ba920ad504ea28c82fece874e06e0fdc5bebf8b99f43c7836a06"
+    },
+    {
+      "path": "evidence/model-broom.png",
+      "sha256": "a7653c74ee84bf83ce54b917e55e8f2d5a1aa40182f12c407ac5573516e83289"
+    },
+    {
+      "path": "evidence/model-clipboard.png",
+      "sha256": "df7a34a43bc0e633bc194fdb9a7523d2d8aeffd5ee9729ad6d9784165327f962"
+    },
+    {
+      "path": "evidence/model-coat.png",
+      "sha256": "50ab9d587cd9a72060ae4ffc959169fcf49e25abc91d29a980c91c9ecdeca5a5"
+    },
+    {
+      "path": "evidence/model-damp-records.png",
+      "sha256": "7bb8fc1fe153bbda6298e9709e954099fb8490145cb633a8c0927fc7654e61f7"
+    },
+    {
+      "path": "evidence/model-folding-stretcher.png",
+      "sha256": "69eb3c7d95e8f0ae89bed0f0e47e282b4190ab6fc9acc622d67f83fb0b7f8d5c"
+    },
+    {
+      "path": "evidence/model-gloves.png",
+      "sha256": "6244f646e17cbd0232450b4b377b3d0d63ef7ca203e0bdc6374650c5df091998"
+    },
+    {
+      "path": "evidence/model-hood.png",
+      "sha256": "39620b23b2ba53c46b8c3ed5ee46013eef18c0a70de4a27b17252a3cfb5baa28"
+    },
+    {
+      "path": "evidence/model-magnet.png",
+      "sha256": "0f7bc8ab3a8f08d8db735635372b392afb0b8a11cb2b83691c7e00f92cd5ab1d"
+    },
+    {
+      "path": "evidence/model-mop.png",
+      "sha256": "b0ada9fe23752cfe11285bc6f171d414dd3c8bfb95d03a1646b93864c47c2fe6"
+    },
+    {
+      "path": "evidence/model-name-strip.png",
+      "sha256": "16993ea55d0819073c1c76161bd68899be19c0fcbc091d4dc3b600a5f6c40f8d"
+    },
+    {
+      "path": "evidence/model-pot.png",
+      "sha256": "f4efb41de9cd9cd0709613f3d8c34c7b51d63868a272b23078bf44b94c3e3530"
+    },
+    {
+      "path": "evidence/model-radio.png",
+      "sha256": "11f287fd094d13199bca06667d9e3c72f68528c6c7397d213f95b320ee825249"
+    },
+    {
+      "path": "evidence/model-rotten-planks.png",
+      "sha256": "3a3ed8e92353c658b1e5597619882e52879aea005bf15fb632afc109ac45b770"
+    },
+    {
+      "path": "evidence/model-ruined-crate.png",
+      "sha256": "bc8c725e70bc404c97aed92017cc9e5a3b42f583c7b2f0593a1c702cc4ba42e8"
+    },
+    {
+      "path": "evidence/model-scrub-brush.png",
+      "sha256": "6e4340dbde228ff88a902a618f1f0bb99417c9049371c6de86abee811ae6ef06"
+    },
+    {
+      "path": "evidence/model-wash-brush.png",
+      "sha256": "5a42e7155ce2b3fa51026fdb90854094c0d10e560c5905d2497d7cfcb29ef86c"
+    },
+    {
+      "path": "evidence/model-wash-gloves.png",
+      "sha256": "d6beb850c13a8345431b3ae306eb6f4a6093eff8d2ba7e10baa62be20b41e2c7"
+    },
+    {
+      "path": "evidence/model-watch-desk.png",
+      "sha256": "fca9ca7167eb74daa11aee0ab7b25df69423a3d9a541a2759541a11696af3fdc"
+    },
+    {
+      "path": "evidence/model-wayfinding.png",
+      "sha256": "8c0cf82634b74563089df09bf3e3b35d5e0ddc53cbeb7b2c69169f42ba5fad68"
+    },
+    {
+      "path": "evidence/technical-review.json",
+      "sha256": "830b2bf876e70be0db96e5012b53057dacc721504ab4566edd830b1c33dc665a"
+    }
+  ],
+  "finalReviewedAt": "2026-11-23T08:08:48.595Z",
+  "finalFreeze": "2026-11-23T08-07-16-911Z",
+  "finalDeltaReview": [
+    {
+      "id": "clipboard",
+      "verdict": "PASS_SCOPED",
+      "glbSha256": "5887350ff1f4f4920e2c05d0bf4bf573cb31f4e5dadf79b6f32bb381194ab1fc",
+      "designSvgSha256": "a3381e354a6907d892168441b23292638fa00b0e99ee6d742f021e288eb118c7",
+      "modelImageSha256": "b660fd7b85477340ac531d34dedfcad1dac468f5c4a1a6e175e041eb9a7fe20c",
+      "designImageSha256": "b59034442eb9150ed9870ee3e6f9943c437bc5671c8d9cfe58f8c4b9272a0bc0",
+      "scope": "实际view_image对照当前冻结工程图与GLB正/右/俯图；轮廓和关键结构一致。纸面比例和朝向正常，薄边无重复文字；方向牌箭头与EXIT可读。工程图未规定印刷文案，文案单独作可读性检查。"
+    },
+    {
+      "id": "watch-desk",
+      "verdict": "PASS_SCOPED",
+      "glbSha256": "156b76df8593bb183da6e46488cd3ab26550f60288b7ff31cd6ff002b2b0a115",
+      "designSvgSha256": "91d379364c5e001a825f8c5342628a6e02e26742881e355827afac522f16717e",
+      "modelImageSha256": "7e57d96c80b394018154c2128e2ab5bac9bbd30c860caf33e81afb6308fe9073",
+      "designImageSha256": "20b93e028f437f0bdf7bd781a02ed61023da6e47a5f82575b5c6680ee44ee61c",
+      "scope": "实际view_image对照当前冻结工程图与GLB正/右/俯图；轮廓和关键结构一致。纸面比例和朝向正常，薄边无重复文字；方向牌箭头与EXIT可读。工程图未规定印刷文案，文案单独作可读性检查。"
+    },
+    {
+      "id": "wayfinding",
+      "verdict": "PASS_SCOPED",
+      "glbSha256": "78ea3a5e8779bddccf1f66aaa4cbb40cf5de673880ddd623ecfd42f49cfa2ef7",
+      "designSvgSha256": "b7e91e0435679fa0b6d5d73b79083fb60c300101d38402de098a0d51dd9be9d3",
+      "modelImageSha256": "56eecf65c7754591d10079bdda18a3efe69a577a392f86e6037c2e7290eebf14",
+      "designImageSha256": "5b9f1d4474c54452d4f13508c499356bf8f78c36d84bf87518511c20f6cd7ff3",
+      "scope": "实际view_image对照当前冻结工程图与GLB正/右/俯图；轮廓和关键结构一致。纸面比例和朝向正常，薄边无重复文字；方向牌箭头与EXIT可读。工程图未规定印刷文案，文案单独作可读性检查。"
+    }
+  ]
+}

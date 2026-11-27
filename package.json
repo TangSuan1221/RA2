@@ -4,6 +4,9 @@
   "version": "0.0.1",
   "type": "module",
   "scripts": {
+    "predev": "node tools/build-art-library.mjs",
+    "prebuild": "node tools/build-art-library.mjs",
+    "build:art-library": "node tools/build-art-library.mjs",
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",

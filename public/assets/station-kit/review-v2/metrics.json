@@ -1,0 +1,174 @@
+{
+  "date": "2026-11-23T08:07:25.665Z",
+  "method": "Final GLB vertices transformed through full node hierarchy; semantic tops and 685×762×480 mm knee volume, no manifest self-measurement.",
+  "numericalTolerance_mm": 0.5,
+  "scope": "Seven adopted furniture models, three pairings and four catalog door/frame models. Installed doors and other dimensions remain design choices/TBD, not automatic PASS.",
+  "checks": [
+    {
+      "id": "dining-table",
+      "metric": "FUR-TABLE-DINING-01",
+      "target_mm": 730,
+      "actual_mm": 730,
+      "underside_mm": 700,
+      "sha256": "898f7ca2d9472ae98dcb87b4c2016ac88b2fad498f88c21f0904689fa99b10f4",
+      "pass": true
+    },
+    {
+      "id": "dining-table",
+      "metric": "FUR-KNEE-01",
+      "clearance_HWD_mm": [
+        685,
+        762,
+        480
+      ],
+      "blockers": [],
+      "pass": true
+    },
+    {
+      "id": "folding-table",
+      "metric": "FUR-TABLE-MEETING-01",
+      "target_mm": 730,
+      "actual_mm": 730,
+      "underside_mm": 700,
+      "sha256": "232f6b4699d26122da556c160dda4c36d71de4fbc2b4575cbd15b0bffb14c7b4",
+      "pass": true
+    },
+    {
+      "id": "folding-table",
+      "metric": "FUR-KNEE-01",
+      "clearance_HWD_mm": [
+        685,
+        762,
+        480
+      ],
+      "blockers": [],
+      "pass": true
+    },
+    {
+      "id": "desk",
+      "metric": "FUR-DESK-OFFICE-01",
+      "target_mm": 750,
+      "actual_mm": 750,
+      "underside_mm": 720,
+      "sha256": "9da7390e789abb2d67f5c9344b07ab0810e42f652fc136259b4e82ec1e8e167c",
+      "pass": true
+    },
+    {
+      "id": "desk",
+      "metric": "FUR-KNEE-01",
+      "clearance_HWD_mm": [
+        685,
+        762,
+        480
+      ],
+      "blockers": [],
+      "pass": true
+    },
+    {
+      "id": "locker-bench",
+      "metric": "FUR-BENCH-01",
+      "target_mm": 450,
+      "actual_mm": 450,
+      "underside_mm": 420,
+      "sha256": "418fee21e6ab00ab7e887a508296becad8f4da9c33aaba1a34b42930ecae1339",
+      "pass": true
+    },
+    {
+      "id": "dining-chair",
+      "metric": "FUR-SEAT-01",
+      "target_mm": 450,
+      "actual_mm": 450,
+      "underside_mm": 422,
+      "sha256": "9b7e7e28b67acc303c57bd08d179a11418a385babc6f4e72d0564ff134da194d",
+      "pass": true
+    },
+    {
+      "id": "folding-chair",
+      "metric": "FUR-SEAT-01",
+      "target_mm": 450,
+      "actual_mm": 450,
+      "underside_mm": 422,
+      "sha256": "137b566fd78a4f66f322a6ccdb7456a98bbe3e8992efa9cc4550ab7c928a354b",
+      "pass": true
+    },
+    {
+      "id": "office-chair",
+      "metric": "FUR-SEAT-01",
+      "target_mm": 450,
+      "actual_mm": 449.99999999999994,
+      "underside_mm": 375,
+      "sha256": "f3a2507d3826cd46a5e561c88da39a7216f24a80b0511314b8b48d5e2bee04f4",
+      "pass": true
+    },
+    {
+      "id": "dining-table+dining-chair",
+      "metric": "FUR-PAIR-01",
+      "actual_mm": 280,
+      "allowed_mm": [
+        260,
+        300
+      ],
+      "pass": true
+    },
+    {
+      "id": "folding-table+folding-chair",
+      "metric": "FUR-PAIR-01",
+      "actual_mm": 280,
+      "allowed_mm": [
+        260,
+        300
+      ],
+      "pass": true
+    },
+    {
+      "id": "desk+office-chair",
+      "metric": "FUR-PAIR-01",
+      "actual_mm": 300.00000000000006,
+      "allowed_mm": [
+        260,
+        300
+      ],
+      "pass": true
+    },
+    {
+      "id": "steel-door",
+      "metric": "ARCH-DOOR-01",
+      "measurement": "leaf_height_only",
+      "actual_mm": 2500,
+      "target_mm": 2500,
+      "assemblyClearance": "TBD",
+      "pass": true
+    },
+    {
+      "id": "wood-door",
+      "metric": "ARCH-DOOR-01",
+      "measurement": "leaf_height_only",
+      "actual_mm": 2500,
+      "target_mm": 2500,
+      "assemblyClearance": "TBD",
+      "pass": true
+    },
+    {
+      "id": "double-door",
+      "metric": "ARCH-DOOR-01",
+      "measurement": "leaf_height_only",
+      "actual_mm": 2500,
+      "target_mm": 2500,
+      "assemblyClearance": "TBD",
+      "pass": true
+    },
+    {
+      "id": "jamb",
+      "metric": "ARCH-DOOR-01",
+      "measurement": "frame_clear_opening",
+      "height_mm": 2500,
+      "width_mm": 899.9999999999999,
+      "target_mm": [
+        2500,
+        900
+      ],
+      "pass": true
+    }
+  ],
+  "pass": true
+}

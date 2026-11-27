@@ -29,5 +29,5 @@ function sceneReview(){
     });
   }};
 }
-export default defineConfig({plugins:[actionSettingsApi(),sceneReview(),placementApi()],build:{rollupOptions:{input:Object.fromEntries(['motion','index','combat','review','station'].map(name=>[name,resolve(root,name+'.html')]).concat([['snapLab',resolve(root,'docs/snap-lab.html')]]))}}});
+export default defineConfig({plugins:[actionSettingsApi(),sceneReview(),placementApi()],build:{rollupOptions:{input:Object.fromEntries(['motion','index','combat','review','station','art-library'].map(name=>[name,resolve(root,name+'.html')]).concat([['snapLab',resolve(root,'docs/snap-lab.html')]]))}}});
 

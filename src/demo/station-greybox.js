@@ -1,4 +1,5 @@
 import {furnishedViews} from './station-room-views.js';
+import {createStationPlayer} from './station-player.js';
 import {isPedestrianHead} from '../world/placements/station-walls.js';
 import {createShoulderCamera} from './station-shoulder-camera.js';
 import {probeTraversal,advanceTraversal} from '../../combat-framework/src/character/traversal.mjs';
@@ -156,7 +157,13 @@ const crate=meshes.get('crate');breakables.add(crate);
 let prone=false,rollLeft=0,rollYaw=0;
 const p=new T.Vector3(14,0,12.5),keys=new Set();
 let yaw=0,pitch=-.18,overview=false,carrying=false,crouched=false,notice='',until=0;
-const walker=captureRequested?{group:new T.Group(),animate(){},trigger(){}}:createWalker();scene.add(walker.group);
+const walker=captureRequested?{group:new T.Group(),animate(){},trigger(){}}:structureMode?createStationPlayer({canvas:renderer.domElement,camera,position:p,obstacles:structureObstacles,cameraObstacles:()=>occluders.filter(m=>m.visible),nearDoor:atDoorway,canPlay:()=>artReady&&!overview&&!artView}):createWalker();scene.add(walker.group);
+if(structureMode&&!captureRequested){
+ scene.add(walker.shot);walker.ready.catch(()=>{});
+ document.querySelector('#motion-status').style.display='block';
+ document.querySelector('footer').innerHTML='点击画面开始 · WASD 八向移动 · Shift 跑 · C 蹲 · Z 趴/起身 · 空格闪避 · X 扑倒<br>1/2/3 手枪/步枪/狙击枪 · 右键瞄准 · 左键射击/轻击 · R 换弹 · V 换肩 · Q 重击 · F 招架<br>E 互动/翻越 · T 射线验收 · N 寻路 · M 俯视 · Esc 暂停';
+ const link=document.createElement('a');link.href='/art-library.html?level=station';link.textContent='美术场景资产库 ↗';link.style.cssText='color:white;background:#253338;padding:7px';document.querySelector('nav').append(link);
+}
 const heldGeometry=new T.BoxGeometry(.58,.46,.45);metricUV(heldGeometry,0,0,0);
 const held=new T.Mesh(heldGeometry,tactical);
 held.position.set(0,1,-.32);walker.group.add(held);
@@ -276,6 +283,20 @@ function obstaclesForVault(){
  cartBox.min=bounds.min.toArray();cartBox.max=bounds.max.toArray();
  return traversalBoxes.filter(b=>b.mesh.visible);
 }
+function structureObstacles(){
+ // Use authored collision hosts, not decorative GLB child bounds. In particular
+ // a raised shutter must stop blocking the opening even if its frame remains.
+ scene.updateMatrixWorld(true);
+ const boxes=solids.filter(m=>m.visible).map(mesh=>{
+  mesh.geometry.computeBoundingBox();const b=mesh.geometry.boundingBox.clone().applyMatrix4(mesh.matrixWorld);
+  return {id:mesh.uuid,min:b.min.toArray(),max:b.max.toArray()};
+ });
+ for(const [i,s] of surfaces.entries()){
+  const low=s.height(s.z-s.d/2),high=s.height(s.z+s.d/2),steps=Math.abs(high-low)>.01?Math.max(1,Math.ceil(Math.abs(high-low)/.18)):1;
+  for(let n=0;n<steps;n++){const z=s.z-s.d/2+n*s.d/steps,h=s.height(z+s.d/steps);boxes.push({id:'floor-'+i+'-'+n,min:[s.x-s.w/2,h-.15,z],max:[s.x+s.w/2,h,z+s.d/steps]});}
+ }
+ return boxes;
+}
 let vaultActor=null,vaultCameraAnchor=null,vaultCameraTime=0;
 const followPosition=new T.Vector3();
 function windowCandidate(){
@@ -328,7 +349,7 @@ function keyCode(e){
   if(e.key && e.key!=='Unidentified' && e.key!=='Process')return e.key;
   return e.keyCode>=65&&e.keyCode<=90?'Key'+String.fromCharCode(e.keyCode):'';
 }
-function resetInput(){keys.clear();heldUntil.clear();rollLeft=0;}
+function resetInput(){keys.clear();heldUntil.clear();rollLeft=0;if(structureMode)walker.reset?.();}
 function release(e){
   const code=keyCode(e);
   if(!code){resetInput();return;}
@@ -341,6 +362,15 @@ window.addEventListener('keydown',e=>{
   if(e.ctrlKey||e.altKey||e.metaKey){resetInput();return;}
   if(e.target.closest?.('input,textarea,select,[contenteditable="true"]'))return;
   if(e.target.closest?.('a,button')&&code!=='KeyM')return;
+  if(structureMode){
+   if(e.repeat)return;
+   if(code==='KeyM'){toggle();return;}
+   if(overview||document.activeElement!==canvas||!walker.active)return;
+   if(code==='KeyN')navigation();
+   if(code==='KeyT')inspectRay();
+   if(code==='KeyE'){const target=nearby();if(target)target.use();else walker.command('execute');}
+   return;
+  }
   if(continuous.has(code)){
     if(overview||document.activeElement!==canvas||e.target!==canvas||!document.hasFocus()||document.hidden)return;
     if(e.repeat&&!keys.has(code))return;
@@ -378,8 +408,10 @@ canvas.addEventListener('blur',resetInput);
 window.addEventListener('pointercancel',resetInput);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)resetInput();});
 document.addEventListener('focusin',e=>{if(e.target.closest('button,a,input,select'))resetInput();});
-canvas.onpointerdown=e=>{canvas.focus({preventScroll:true});canvas.setPointerCapture(e.pointerId);};
-canvas.onpointermove=e=>{if(e.buttons&&!overview){yaw-=e.movementX*.006;pitch=T.MathUtils.clamp(pitch-e.movementY*.005,-1.3,1.25)}};
+if(!structureMode){
+ canvas.onpointerdown=e=>{canvas.focus({preventScroll:true});canvas.setPointerCapture(e.pointerId);};
+ canvas.onpointermove=e=>{if(e.buttons&&!overview){yaw-=e.movementX*.006;pitch=T.MathUtils.clamp(pitch-e.movementY*.005,-1.3,1.25)}};
+}
 const marker=box(0,0,0,.6,.2,.6,0xff675c);let prev=performance.now();
 renderer.setAnimationLoop(now=>{
  if(keys.size){
@@ -405,7 +437,9 @@ renderer.setAnimationLoop(now=>{
  if(structureMode&&artReady&&inspection<checkpoints.length){
   const c=checkpoints[inspection];if(inspection!==1&&Math.hypot(p.x-c.x,p.z-c.z)<c.r){inspection++;objective();refreshRoute();}
  }
- if(!overview){
+ if(!overview&&structureMode){
+  if(artReady&&walker.loaded){walker.update(dt);p.copy(walker.group.position);yaw=walker.yaw;pitch=walker.pitch;prone=walker.world.player.posture==='prone';crouched=walker.world.player.posture==='crouch';}
+ }else if(!overview){
   if(jumpSpeed||jumpHeight){
    jumpSpeed-=9.81*dt;
    const next=Math.max(0,jumpHeight+jumpSpeed*dt);
